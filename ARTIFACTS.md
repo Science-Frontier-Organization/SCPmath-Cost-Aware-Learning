@@ -1,6 +1,6 @@
 # From a claim to the recorded observation
 
-[Companion dataset v1.0.0](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/tree/v1.0.0) · [Revision lock](archive_manifest/dataset.json) · [Reconstruction commands](REPRODUCIBILITY.md) · [Release checks](reports/VALIDATION.md)
+[Companion dataset v1.0.0](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/tree/4a858d87d674e7866f6332675ce1b862485deb87) · [Revision lock](archive_manifest/dataset.json) · [Reconstruction commands](REPRODUCIBILITY.md) · [Release checks](reports/VALIDATION.md)
 
 The Git repository contains the mathematical record, protocols, analysis software, machine-readable summaries, figures and lightweight checks. The dataset supplies **18,166 distinct payloads** in **115 ZIP volumes**, 16,901,105,176 bytes compressed. Results from the main 512 experiment and the separate length study must remain distinct.
 

@@ -21,6 +21,12 @@ The public restoration utility was run on the certificate and length volumes plu
 3. Checked the original length-study seal and ran `reproduce.py analyze` into a new directory. All 23 findings, including seven SVGs, were byte-identical. The [independent summary arithmetic](../reproducibility/verify.py) also checked 1,320 points, 192 cost rows and Holm adjustment of the 32 supplied interaction p-values.
 4. Read-back and comparison commands are in [REPRODUCIBILITY.md](../REPRODUCIBILITY.md). The technical brief is generated from the saved comparison table. With ReportLab 4.4.10, use `python -B reproducibility/brief.py ../brief.pdf`.
 
+## Dataset revision and publication checks
+
+The [pinned dataset](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/tree/4a858d87d674e7866f6332675ce1b862485deb87) contains 125 files totalling 16,927,256,688 bytes, including the platform attributes file. All 115 remote volume sizes and indexed SHA-256 digests matched. The four manifest copies and five documentation and rights files were compared with the local originals using content hashes or Git blob identifiers. The review traversed 34 dataset revisions and 2,385 file appearances. Two versions of the automatically managed attributes file were checked separately. The data card points back to the [reviewed code snapshot](https://github.com/Science-Frontier-Organization/SCPmath-Cost-Aware-Learning/tree/b15091a2537389289546252c1333a21af6715a8e39b83cd30d36f9c14e9146af) and the paired release tag.
+
+The scan covered reachable Git history and published text, relative paths, embedded array metadata and tensor archive structures. It excluded credentials, login helpers and private path prefixes from the release. No secret scanner proves the absence of all sensitive information. For a fresh check, use the [revision lock](../archive_manifest/dataset.json) and the four indexed SHA-256 values.
+
 ## Decision boundaries
 
 A successful archive check does not establish a theorem, exclude leakage in the original design or replicate measured runtime. This release does not repeat training, produce new timing data or independently peer-review the mathematics. Exact historical recovery excludes upstream source bytes, private operational files, machine-specific prefixes, mixed packages and incomplete transfers. See the [asset register](../ARTIFACTS.md), [licence boundaries](../THIRD_PARTY_NOTICES.md) and [limitations](../LIMITATIONS.md).

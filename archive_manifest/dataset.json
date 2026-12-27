@@ -6,5 +6,7 @@
     "members.csv": "7d28ab4e60b032d21cfecda83e766e22846057720d1d3ef8a79206f1ca575292",
     "container_members.csv": "fbae623993dfcb5a2b562e43ecf72688035601548c1bf7ed3dbfcc6e6dfddce0",
     "volumes.csv": "131de8d617395c45bbab4e7c55d4061a0d2094f4bfecb79daececef9195576e3"
-  }
+  },
+  "revision": "4a858d87d674e7866f6332675ce1b862485deb87",
+  "permalink": "https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/tree/4a858d87d674e7866f6332675ce1b862485deb87"
 }
