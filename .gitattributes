@@ -1,0 +1,4 @@
+# Byte preservation is part of the frozen protocol.
+* -text
+*.png binary
+*.pdf binary

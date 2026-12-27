@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite this private research archive by its exact commit. Cite the original manuscript separately for its results."
+title: "SCPmath Cost-Aware Learning"
+type: software
+authors:
+  - name: "SCPmath-Cost-Aware-Learning contributors"
+repository-code: "https://github.com/Science-Frontier-Organization/SCPmath-Cost-Aware-Learning"
+abstract: "Research archive of mathematical arguments, experimental protocols, analysis code and negative and positive results on estimation and learning under observation costs."
+keywords:
+  - cost-aware estimation
+  - random truncation
+  - inverse probability weighting
+  - gradient estimation
+  - negative results
+references:
+  - type: unpublished
+    title: "Minimax Mean Estimation under Unknown and Informative Observation Costs"
+    authors:
+      - family-names: Xiao
+        given-names: Chengyao
+      - family-names: Huang
+        given-names: Leyu
+    year: 2026

@@ -1,0 +1,11 @@
+{
+  "seed": 513312,
+  "n": [
+    16,
+    64,
+    128
+  ],
+  "replications": 256,
+  "budget": 40960,
+  "tensor": "cost A-D, pilot size then [raw,guarded], replication, [p1..p5,pilot_cost,unit,variance,nominal,lower,upper]"
+}

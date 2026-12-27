@@ -1,0 +1,12 @@
+{"key": "results/causal/report/runs.csv", "value": [3490988, "1677aa4a46c68e9e3e3bf1c8546f2dbf03bdfc8793d3fdb11fe3bdd79c1c42ae"], "utc": "2026-12-26T21:03:39.075559+00:00", "phase": "base_report"}
+{"key": "results/causal/report/summary.csv", "value": [186060, "f28ab512ea62d9bd0ad7d02fd3535c71c9d326712e313e5be90262a1e250ccea"], "utc": "2026-12-26T21:03:39.095353+00:00", "phase": "base_report"}
+{"key": "results/causal/report/by_role.csv", "value": [200985, "d0e0d65cbdddedc687b1e665b749102abfd73486444a152a80d6e88475a284d4"], "utc": "2026-12-26T21:03:39.112952+00:00", "phase": "base_report"}
+{"key": "results/causal/report/charge.csv", "value": [3122, "865bda76f4bd130bf84220d95f07466bd3d39a4b59c46a66f1f7b0f7792340c6"], "utc": "2026-12-26T21:03:39.120038+00:00", "phase": "base_report"}
+{"key": "results/causal/report/risk.csv", "value": [384839, "2847dd9c9b39c14ee168b51711d92111da5077f4d185353c16c32cf7aaada1f1"], "utc": "2026-12-26T21:03:39.145726+00:00", "phase": "base_report"}
+{"key": "results/causal/report/metrics.csv", "value": [1125830, "c55c81b10f265b74d0153b03b563665e5bd3652560383396a2c5f490e5f5a784"], "utc": "2026-12-26T21:03:39.208779+00:00", "phase": "base_report"}
+{"key": "results/causal/report/absolute.csv", "value": [92740, "6281e467348b35711feac4ea5e5e19d576eb4d161447724f5b4362c6b7950f34"], "utc": "2026-12-26T21:03:39.220203+00:00", "phase": "base_report"}
+{"key": "results/causal/report/sign.csv", "value": [1071949, "75abb07c4e1c22e795985f722312c71080473f2e6c084eaec111d387945dab3b"], "utc": "2026-12-26T21:03:39.296423+00:00", "phase": "base_report"}
+{"key": "results/causal/report/thresholds.csv", "value": [30358, "22e5b45ce1920d0f86ecd77db23627ba7244d21cd3691a3d93136a648fb459f7"], "utc": "2026-12-26T21:03:39.307509+00:00", "phase": "base_report"}
+{"key": "results/causal/report/net.csv", "value": [5100, "025f69657f4ed0a96d1d5f95a4885efcb31eae5242b79dfe9150d1689bb7245c"], "utc": "2026-12-26T21:03:39.355651+00:00", "phase": "base_report"}
+{"key": "results/causal/report/inference.json", "value": [742, "26aa9ab032f126db41da00324826256c91cb47f4c54466a5f21f0386b72af7c0"], "utc": "2026-12-26T21:03:39.365426+00:00", "phase": "base_report"}
+{"key": "results/causal/report/bootstrap.npz", "value": [41954654, "4549b4eaeaaa3f0ccbe0fae27532517a645eb1f86e0e032b0f2d780a6e0cdbb4"], "utc": "2026-12-26T21:03:47.508736+00:00", "phase": "base_report"}

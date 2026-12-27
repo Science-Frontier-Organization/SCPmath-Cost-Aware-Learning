@@ -1,0 +1,151 @@
+{
+  "track": "marginal",
+  "main": 4096,
+  "primary": [
+    "marginal",
+    "marginal_full"
+  ],
+  "strong": "fixed",
+  "pool": [
+    "uniform",
+    "length",
+    "history",
+    "fixed",
+    "flat",
+    "rr",
+    "anchor",
+    "raw",
+    "full",
+    "few",
+    "effects_full",
+    "marginal_full"
+  ],
+  "complete": [
+    "uniform",
+    "full",
+    "few",
+    "length",
+    "history",
+    "effects_full",
+    "marginal_full"
+  ],
+  "choices": [
+    "marginal",
+    "effects",
+    "joint",
+    "residual",
+    "ipw"
+  ],
+  "names": [
+    "uniform",
+    "length",
+    "history",
+    "fixed",
+    "flat",
+    "ipw",
+    "rr",
+    "anchor",
+    "raw",
+    "residual",
+    "joint",
+    "full",
+    "few",
+    "effects",
+    "effects_full",
+    "marginal",
+    "marginal_full"
+  ],
+  "caps": [
+    1024,
+    2048,
+    3072,
+    3584,
+    3840,
+    3904,
+    3968,
+    4000,
+    4032,
+    4064,
+    4096,
+    4224,
+    4352,
+    4608,
+    5120
+  ],
+  "refs": [
+    "fixed",
+    "length",
+    "uniform",
+    "effects_full",
+    "marginal_full"
+  ],
+  "seeds": [
+    1901,
+    1902,
+    1903,
+    1904,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910,
+    1911,
+    1912,
+    1913,
+    1914,
+    1915,
+    1916,
+    1917,
+    1918,
+    1919,
+    1920,
+    1921,
+    1922,
+    1923,
+    1924
+  ],
+  "quality": {
+    "global95": 4.306551869215812,
+    "global975": 4.499901845800881,
+    "primary95": 2.487002615886487,
+    "total_pairs": 2669
+  },
+  "cost": {
+    "work": {
+      "critical": 4.522058534062778,
+      "level": 0.9875,
+      "comparisons": 4780,
+      "B": 6000
+    },
+    "clock": {
+      "critical": 4.007074093338978,
+      "level": 0.9875,
+      "comparisons": 4780,
+      "B": 6000
+    }
+  },
+  "source": "6087890978a430ace6ed90c1eb986aa54adeab4b1f187c926043a6242c7c341e",
+  "time_seeds": [
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112
+  ],
+  "timing_seed": 570805,
+  "inputs": {
+    "inference.json": "ebf4b8429873fb49f7c2f9d9e3cd76daa404c736e31321e8662478b489bf81a6",
+    "runs.csv": "9c55ff12f6c4bd983b53a6a46b72a9d898c6511710a2d864e0040c0cef442d09",
+    "summary.csv": "c58f954d1ee38ba65468c4dc0580fdb3f61ca28cfdbebcdc5193728a6687d456",
+    "bootstrap.npz": "13136449bb912865204a05e41512232a5835a813a5ec1262e2f5ea77724fb114"
+  },
+  "plan": "bc2f0153ea5dfe044149ecb12ed4e86a088d5e0693882992462d22575ab32ff1"
+}

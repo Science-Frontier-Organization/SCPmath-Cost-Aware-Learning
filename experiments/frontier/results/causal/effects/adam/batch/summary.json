@@ -1,0 +1,14 @@
+{
+  "seed": 911207,
+  "pairs": 896,
+  "contrasts": 1792,
+  "B": 6000,
+  "n": 2048,
+  "critical": 3.5500203335842277,
+  "supervisor_seconds": 1105.1333018000005,
+  "max_grad_z": 2.6961227370226024,
+  "max_n1_z": 0.7686160093542583,
+  "max_rel_work": 0.012466222570142627,
+  "exact_replay": "513ab6b56316f9b263f07e7fa0924fd86e10c57bef9ca09b1e104366562e0af8",
+  "protocol": "7a883a4a52bbbad98a68ff0c97f41c302732c8d9063bb55cac3d6f88044e3cd3"
+}

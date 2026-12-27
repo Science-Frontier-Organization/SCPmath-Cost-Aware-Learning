@@ -1,0 +1,424 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/causal/replication/prior/cpu/paired.csv": [
+      34817,
+      "e0299697db1792b41673da4743f0b3c6e6cf40beda8937e728d0cacd63730952"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4301_16_4096.npz": [
+      631289,
+      "234de9be45b4ff5d176c4fce46f5a8b8b1a3c0e16a32ddc18a22e51bd5ee717f"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4301_1_4096.npz": [
+      631332,
+      "7a7f7f90bd61d783c4d85cd105f76c7ab8053cf4acbe8b89778e248c8aad7fe5"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4302_16_4096.npz": [
+      631657,
+      "b0f7719465a7ddc4033d87b55f5e0ef94a3a556c95e697e2616d70ed213635f8"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4302_1_4096.npz": [
+      631518,
+      "ee157ca89ab6db398a1836bf6ffbb0f7166472b84e5930de115bbc4dea0f1137"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4303_16_4096.npz": [
+      631289,
+      "b750e9d532ff2b6f2fdbe9ec7c47d90cd0e534eb0559ee396982a5ac8bfbb6a2"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4303_1_4096.npz": [
+      631322,
+      "c79fe96ec2a5e3980842dd2bc996308e7e2264b262914cdde7044ff3b35da55f"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4304_16_4096.npz": [
+      631616,
+      "c47110d622b68a605ef6be65a968f2bb845ccb5686d6031ad919729fb2853874"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4304_1_4096.npz": [
+      631566,
+      "4845b77dea9863578bf07678ebb11ece701dccee4f22e6eac870e58e54c3d3f9"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4305_16_4096.npz": [
+      631338,
+      "5a612768f2e31ecce94d253c2b40a0379485da4c7669ff73aeef2ad99898aa52"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4305_1_4096.npz": [
+      631300,
+      "d911412596ec55a72a979cbfdafa12389bb76885acbb9d5fc055d0e90917c072"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4306_16_4096.npz": [
+      631254,
+      "d4cf523d0588d6b25a619e44433ae3bcacac61aebdd9ab37b745dd87af49ebba"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4306_1_4096.npz": [
+      631141,
+      "efb6ed2b7266c2cebab980f8a98460d42fc74ecf3c31bc0caaadc55ee0be2fcc"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4307_16_4096.npz": [
+      631732,
+      "7b0853293263f2a761d6c7676cc49bf03363a4363f8db2c66c7dbbf19762cb7e"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4307_1_4096.npz": [
+      631656,
+      "f99baa799ec2a86314074d3a02ac3c47d35cf68d0ab004c05bf7f755c7d7c69a"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4308_16_4096.npz": [
+      631387,
+      "a0c8c3ee91979b974e6ba418b5eea7d6886f8fad7c20a9d915b91a6dbe557eeb"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4308_1_4096.npz": [
+      631327,
+      "6afdf5ae202be98626408704a2fe2113a3ea85340516892e0871da154d6c0bcb"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4309_16_4096.npz": [
+      631605,
+      "22c6cac34ad375c73c5f44f8a758c2f81cbaa2666ddde1628f3d12668985952b"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4309_1_4096.npz": [
+      631513,
+      "eeed006baed819b6f5f069d45e86ddee62d08ca52ebfc90390dd050a57cd9ec0"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4310_16_4096.npz": [
+      631081,
+      "8335771fa223b9a778efbb63d939c54a0fdf2228d8acb8db49ac66c3145fc52f"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4310_1_4096.npz": [
+      631049,
+      "981d51c8726c696ceed9be79af7950a02fc042bf1155a8d0ee87bae5d8b7750c"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4311_16_4096.npz": [
+      631237,
+      "02c215ddba17ffefe04257ef35aafe14ab180b8e0c30522457dbebec11b7e1d1"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4311_1_4096.npz": [
+      631164,
+      "171ab2caec23d601b6f243b501eb1b98e7d1f51d94223a2ed2a5a8baaa48516c"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4312_16_4096.npz": [
+      631219,
+      "5bcfc2aabf0221ca65bba0ebbb0f04421da3e0ea267e401f6cbebdfc7705d305"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4312_1_4096.npz": [
+      631180,
+      "bccab9eb1d5e6fd302ff36eafd858524b1f3a843f6b9de5a2f1a6b4c513d67a0"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4313_16_4096.npz": [
+      631319,
+      "5b656a7b19ddda7e271029daf418696e1adf85db2642f5dee78e14ff72dc6c9b"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4313_1_4096.npz": [
+      631268,
+      "2e2aba85ab14fc67953ec9ceb961359b758465b05b72f46e7a094137ff065643"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4314_16_4096.npz": [
+      631490,
+      "fcfdd51315a1db80305644b7936eecb9a5b1c128522d33d0218ce524cdfaa04c"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4314_1_4096.npz": [
+      631530,
+      "fc281b2a49240d7440e325b29cad0f43e2393e3e97f31b66f62fa59b6e15a0c1"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4315_16_4096.npz": [
+      631491,
+      "4d884df7417b3f226ccba16d9463a1a5d9776ed71f1a66b18583513dd06550f5"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4315_1_4096.npz": [
+      631375,
+      "bd0f47f54cac819adf1972af82411011ad83fca83b54e722101df13977dba24e"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4316_16_4096.npz": [
+      631456,
+      "f8e4c54386e2defcc3759569228d462f35ac72499e0e96711fbbf8f075ea01f3"
+    ],
+    "results/causal/replication/prior/cpu/paired/easier_4316_1_4096.npz": [
+      631458,
+      "64502a4a749a94cc0e6e92e14b850dd31b54e5903455b149bcf96cc0b6fe5e9f"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4301_16_4096.npz": [
+      631285,
+      "802535f35e72f42549b74b596f3a8d5fb001af32dca9a073d050986b21810604"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4302_16_4096.npz": [
+      631317,
+      "a21fbdb0bff88884d5f42747cf29a819d3d916066f760fbcb130685efed17351"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4303_16_4096.npz": [
+      631596,
+      "70eebd97d6bc3c1cf5a8ada906b19e55e6d197cdc404db1f4203aec9b99ff1ca"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4304_16_4096.npz": [
+      631764,
+      "0e9c41a16fe826ddf58c4011982b7d809c8a96d3d6639e71723677e5cc9ad623"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4305_16_4096.npz": [
+      630979,
+      "c88f202ed8089a7010e915ecd7f174315cf6492f56f2482ea4f87eea38bb9df5"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4306_16_4096.npz": [
+      631381,
+      "3d92c2f252a0a15c14f4be8844e86e04901c3d97908b80a27d6c5c40ca3b423a"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4307_16_4096.npz": [
+      631420,
+      "911e2968370b4771d1ae0f3f6757bd1501ca6ca008f9752f776ccb1211187000"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4308_16_4096.npz": [
+      631402,
+      "d05bf76af86cf608cfc94f1935d4f4bdb5d1bba1c7939af8467cbdf40b886aff"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4309_16_4096.npz": [
+      631388,
+      "67a4989e33748e1ae35b5241a4a7d627e71180a6664ca9d5ab21960cf6a422c3"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4310_16_4096.npz": [
+      631143,
+      "7f1a84b9e2cc656ea954150f938bd0b6cf7108492fb26b9b5cc8076e51c61bea"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4311_16_4096.npz": [
+      631287,
+      "e8e9ac5dd57d6437f2d93070da35bfb1768c55d5ef48d7f3fee14e4e9cbc4245"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4312_16_4096.npz": [
+      631241,
+      "9c680209302a0633b2943454912301c03be985bf75112366a71104a7c224d16b"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4313_16_4096.npz": [
+      631407,
+      "7bc0c5799075e972bf6c29076108509f25427f81b49eaeec17986cb2668eaf2b"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4314_16_4096.npz": [
+      631349,
+      "0bcd334674bf1ee65a547aa2f0fe0b318a930fc290f762ea5f73cb3c495d15f0"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4315_16_4096.npz": [
+      631332,
+      "d18c8e593910536e86a8fef3501ddf232437e11165b8d33cfb327de1c8cd3312"
+    ],
+    "results/causal/replication/prior/cpu/paired/equal_4316_16_4096.npz": [
+      631380,
+      "5ad96a769a6b1101f055045e4760b11cb2d4681709e2782855fd7bc842b57b59"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4301_16_4096.npz": [
+      631331,
+      "19af58a08b2010ab32c74fc681d4b3c9cce3a48f3e78e092af23564a93e6ea17"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4302_16_4096.npz": [
+      631586,
+      "6f31f5a0bab089791d0a0200057b4c8ed36a50f37890296c8b1c0d7cba46a6dc"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4303_16_4096.npz": [
+      631386,
+      "bf584045c8abb3f3a697073351d7aae356a8073d9ce252495b0205b763663308"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4304_16_4096.npz": [
+      631775,
+      "9629b04e98060741114cf8b5e4087442e3f9bbd9f9b66530ead638aec156f28a"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4305_16_4096.npz": [
+      631222,
+      "fc1014497bb2834e5ead09c8284fce9e0164635c9bbe18e99eb6408db5c25457"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4306_16_4096.npz": [
+      631137,
+      "0ad4575d172630d018c7208906783d6a9cc7b5eb9fd7b84808b4ceb5a7fd03a3"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4307_16_4096.npz": [
+      631835,
+      "9026dd9c8f18d47fa2f19ce52d869304a9a973790854adef16111020bc0f6cf7"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4308_16_4096.npz": [
+      631320,
+      "ae47a4b3848da5f4b52c7d5f0fab954585c583eae3312ddd305a2012cf024e96"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4309_16_4096.npz": [
+      631653,
+      "fb3ffa9095f48bcc51b49b11889167f9df9ca73d6c61772524fc6305bab10f32"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4310_16_4096.npz": [
+      631132,
+      "54b267ef109afa3bf5ca6d7da5fa0c5f91126dcf3409a3414642dca13166609b"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4311_16_4096.npz": [
+      631262,
+      "e678fa79b87f06eb7bc1b7f3ce7c7c6dafb4438f50a51c59abb48f2bc2201fd6"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4312_16_4096.npz": [
+      631114,
+      "ddff069d958d9dfb4c0b7b7a02f29701f8ceed76433082d53105b5804a3e6ad7"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4313_16_4096.npz": [
+      631334,
+      "f9a42a15a55b7554781d4b911e5a1d0f23cbd484a1ab60afde9511a9204fde7e"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4314_16_4096.npz": [
+      631575,
+      "4ec0087cf78d81c8596aaebcd4ac1df8b39bf5f332f3e860fb444b00390648cf"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4315_16_4096.npz": [
+      631406,
+      "62ae2c7cdf720a2ccac794bf9838ce5053030ebad71ed7b9ca1927d4fa367956"
+    ],
+    "results/causal/replication/prior/cpu/paired/harder_4316_16_4096.npz": [
+      631333,
+      "3173918bbeed2943a3d716574a2cee6afcfa9235290303b0983606fcb1afc3f5"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4301_16_4096.npz": [
+      631100,
+      "e9e482ae774975f6e22bee867df7884c3d0f9759f20e8d83d4bfe6125fb2bb71"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4301_1_4096.npz": [
+      631005,
+      "af743eb807333644ac5c7c96a5d4fe0cf1c2f05a9cb148d7f6657e042efc8402"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4302_16_4096.npz": [
+      631414,
+      "08b59e57369105a9afd3f62727bcf134cafa9a33213b6ce9e598b15e7e50471a"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4302_1_4096.npz": [
+      631408,
+      "e9c06dd854a1d0d844dda59868381e7e2c80e02410eda6494b5979319385cd90"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4303_16_4096.npz": [
+      631464,
+      "603e2a2d3c2da248d4c663866d1784ad7545ce7243ad5eb2e8f641e58877cacf"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4303_1_4096.npz": [
+      631409,
+      "eefda3574d42e18aaaf7d5cca7f270bcad48a318b2fb85aaa7d30d59f4ec5e65"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4304_16_4096.npz": [
+      631328,
+      "879405d3af19aa827d031da7fcbc7952d0c933184f0ae82306ef577016c14b55"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4304_1_4096.npz": [
+      631315,
+      "3bb6bf0225fcf9522a309670dfc5fb68b6d14e7bbd0dac9e3bfd53404fffcbfd"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4305_16_4096.npz": [
+      631553,
+      "0d7ba780e3c1e241bba769d596de8df8b9e34795b6dc85c787a84bc8e04da357"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4305_1_4096.npz": [
+      631453,
+      "8c69517aa572ae4bc4b9d18a2655809f34e2de48b3762aae4b944ee9228c364b"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4306_16_4096.npz": [
+      631344,
+      "f9a0d90a4b186d701be88d608b52915b7220c5cbfc8fbb94250e19e439dab0e6"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4306_1_4096.npz": [
+      631307,
+      "58cf2811b22f1d5773acda6633361bf343c2c518e90b966ee3a4d8372f9161f7"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4307_16_4096.npz": [
+      630993,
+      "05d714587ca2d7b64e64df1964fd65395166718ffa11c3cdc39e56d47f661ff7"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4307_1_4096.npz": [
+      631017,
+      "c2b5eaab0866b9221d9ac4f3c7c16e5770d4bcd47c0c74e4ccb0b2d6005ac41c"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4308_16_4096.npz": [
+      631084,
+      "92acbae76ddb49824b873744bffa5703d523bcc8399751095dbdeaefb203103b"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4308_1_4096.npz": [
+      631019,
+      "63bbf37783e94ab47c7243301e0da36be52774343499ef83f2dbe2925005ece2"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4309_16_4096.npz": [
+      631472,
+      "a80b7f75bccc37c0ebf63f10d0fb30a4c2ab75af1c35bfbe6bbab070d2bb065f"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4309_1_4096.npz": [
+      631509,
+      "83a3128b74cad01b91f05dd13f113235ab22789633f0389b68eb812006681964"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4310_16_4096.npz": [
+      631447,
+      "ea479ebb94fb03068ad8e63acf47c8174c7761529188d3a47a29c775586ea525"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4310_1_4096.npz": [
+      631311,
+      "1fa25a3eeb8fb7ff3c2802c5b48df406268bdda0fe799d591e70edc9eb5fb858"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4311_16_4096.npz": [
+      631105,
+      "620ba16389d023e6e7873171b1ff7abda27da65ad806c2f9251862f33520cef1"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4311_1_4096.npz": [
+      631079,
+      "d229e7f510dd599a43f40aa8647c4130e81cb3b4ea952f09cd3bcc56958e5e78"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4312_16_4096.npz": [
+      631414,
+      "95f7a5536f9b8710a068a13852782a6c46bb817824628cc83053543743bda3df"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4312_1_4096.npz": [
+      631470,
+      "940cafb380d8586c85a9ad0fa205fcb6a9ecab02da9f0c854dd92fc0ee251f9b"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4313_16_4096.npz": [
+      631574,
+      "832f70efb2475042058247c0a2c4029aa3f6bc9c5a9b0add66b612fedb6bc6ed"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4313_1_4096.npz": [
+      631448,
+      "3754d27ac53db6ec24a0d8f6688869350d2dbb23af1c834964aee297045c5640"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4314_16_4096.npz": [
+      631344,
+      "9c7be29420a477889553f0b7e7af47d5099cb4036ea60e3cec0b0e4357f89fbe"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4314_1_4096.npz": [
+      631300,
+      "e114721ceba0584606f7527805b512ae6038a6e29994135cbb88985186727d43"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4315_16_4096.npz": [
+      631257,
+      "1795edf608c50a89100bab26add91ca28870a9ee6b31f9ec6ecb4796739d1f68"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4315_1_4096.npz": [
+      631274,
+      "729b7349e975ba66e1eb1764de711b34d05683581f3013caa589c03e4b64af94"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4316_16_4096.npz": [
+      631237,
+      "23b0f76cad8499f63286cc7e2c5bf108f5cf4e9f1d0cec323dad033a13447499"
+    ],
+    "results/causal/replication/prior/cpu/paired/prior_4316_1_4096.npz": [
+      631197,
+      "3c8192541663b30d13e148103cae0ead865cd9956aa31e2045408fd1ff7f38de"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "prior_pairs",
+  "seconds": 3647.219692769999,
+  "utc": "2026-12-26T21:02:08.732846+00:00"
+}

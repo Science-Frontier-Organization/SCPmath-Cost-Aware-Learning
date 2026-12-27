@@ -1,0 +1,12 @@
+{
+  "seed": 911211,
+  "B": 6000,
+  "N": 626,
+  "repeat": 3,
+  "critical": 3.7548109589176013,
+  "contrasts": 1080,
+  "sec": 4591.412244700186,
+  "protocol": "a48f98a4ed436af576a37a9490de1a2c40234e12a62b4bba37498864ca67b792",
+  "queries": 135216,
+  "reported": 108
+}

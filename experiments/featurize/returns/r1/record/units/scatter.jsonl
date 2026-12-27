@@ -1,0 +1,4 @@
+{"key": "results/causal/replication/prior/fresh/source.json", "value": [970, "7814242f6c85b7fe233fc59fd48a62fd85f6d2d16c71cfda604317b2889c3f94"], "utc": "2026-12-26T17:03:02.969038+00:00", "phase": "scatter"}
+{"key": "results/causal/replication/prior/fresh/scatter_causal.npz", "value": [47057203, "7b66660b128064903d5fcd1112179a1de088f8d62342ee729baac712364f1aad"], "utc": "2026-12-26T17:03:03.321964+00:00", "phase": "scatter"}
+{"key": "results/causal/replication/prior/fresh/scatter_initial.npz", "value": [45693826, "0f2da8c08904c312f34eaa1a29f7792c807b5aba9e0235956c634b47c4c6e2df"], "utc": "2026-12-26T17:03:03.580242+00:00", "phase": "scatter"}
+{"key": "results/causal/replication/prior/fresh/scatter_reset64.npz", "value": [46809026, "9c2004fb6f4a433de943a6a8361661d886c5960c339706cb0f719253af799d2b"], "utc": "2026-12-26T17:03:03.839089+00:00", "phase": "scatter"}

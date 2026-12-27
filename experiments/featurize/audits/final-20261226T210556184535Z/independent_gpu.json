@@ -1,0 +1,59 @@
+{
+  "completed": 408,
+  "confirmed": true,
+  "crosschecked": 408,
+  "direct": 408,
+  "elapsed_s": 3758.936164855957,
+  "errors": {},
+  "estimated_remaining_minutes": 0.0,
+  "gpu_last": {
+    "cpu_busy_pct": 2.3827943679405883,
+    "gpu": "0, 4, 50.03",
+    "left_s": 111222,
+    "utc": "2026-12-26T16:50:18.174759+00:00",
+    "workers": 0
+  },
+  "gpu_mean_pct": 99.15,
+  "kinds": {
+    "causal": 312,
+    "effects": 48,
+    "marginal": 48
+  },
+  "last_record": "2026-12-26T16:50:14.636191+00:00",
+  "live": {
+    "direct": {
+      "age": 8.95,
+      "error": null
+    },
+    "primary": {
+      "age": 1.46,
+      "error": null
+    },
+    "receipts": {
+      "age": 3.97,
+      "error": null
+    }
+  },
+  "pending": 0,
+  "phases": {
+    "audit_base": "2026-12-26T15:40:48.385530+00:00",
+    "audit_effects": "2026-12-26T15:40:02.671523+00:00",
+    "audit_marginal": "2026-12-26T15:40:00.451256+00:00",
+    "initial_exact": "2026-12-26T15:41:53.196890+00:00",
+    "select_base": "2026-12-26T15:39:55.314643+00:00",
+    "select_effects": "2026-12-26T15:39:48.316334+00:00",
+    "select_marginal": "2026-12-26T15:39:48.069197+00:00",
+    "testinit": "2026-12-26T15:41:20.628389+00:00"
+  },
+  "post_complete": false,
+  "post_files": {},
+  "primary": 408,
+  "received_claims": 408,
+  "repeated_claims": {},
+  "seconds_per_fit": 71.38518038865688,
+  "updates": 295495,
+  "utc": "2026-12-26T16:50:32.579202+00:00",
+  "verified_events": 408,
+  "verified_last_5_min": 35,
+  "verified_raw": true
+}

@@ -1,0 +1,109 @@
+{
+  "claims": 537,
+  "counts_by_source": {
+    "calibration/confirm": 126,
+    "calibration/develop": 42,
+    "causal/tune": 681,
+    "effects/tune": 250,
+    "lm/confirm": 312,
+    "lm/tune": 702,
+    "marginal/tune": 184
+  },
+  "experiment_end": "2026-12-26T15:19:53.100973+00:00",
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "mirror_audits": [
+    {
+      "audit": 186,
+      "mismatches": [],
+      "utc": "2026-12-26T14:59:38.369759+00:00"
+    },
+    {
+      "audit": 839,
+      "mismatches": [],
+      "utc": "2026-12-26T15:14:20.724097+00:00"
+    }
+  ],
+  "mirror_retries": [],
+  "mode": "snapshot",
+  "multiple_claims": {},
+  "open": [
+    "causal/tune/raw-41-1801",
+    "effects/tune/effects_full-26-1801",
+    "causal/tune/length-32-1803",
+    "causal/tune/rr-10-1803",
+    "causal/tune/residual-15-1801",
+    "causal/tune/flat-34-1801",
+    "causal/tune/fixed-26-1803",
+    "causal/tune/fixed-40-1801"
+  ],
+  "phases": {},
+  "post_seal_files": [],
+  "received_files": 1126,
+  "seconds_to_local_p95": 44.486079931259155,
+  "ssd_channel": {
+    "copied": 249,
+    "errors": [],
+    "max_s": 2.1687989234924316,
+    "median_s": 1.3175969123840332,
+    "unmatched": []
+  },
+  "utc": "2026-12-26T15:19:56.993174+00:00",
+  "verified": {
+    "active_workers": 8,
+    "arrival_delay_s_vs_receipt": {
+      "max": 74.566,
+      "mean": 6.728,
+      "median": 2.006,
+      "min": 0.729
+    },
+    "attempt_errors": 0,
+    "checked_sha256_and_crc": true,
+    "completed_pairs": 529,
+    "elapsed_s": 1401.84,
+    "gpu_MiB": {
+      "max": 9485.0,
+      "mean": 9260.388,
+      "median": 9465.0,
+      "min": 1.0
+    },
+    "gpu_power_W": {
+      "max": 187.83,
+      "mean": 136.488,
+      "median": 135.92,
+      "min": 26.03
+    },
+    "gpu_utilization": {
+      "max": 99.0,
+      "mean": 93.055,
+      "median": 99.0,
+      "min": 0.0
+    },
+    "host_cpu": {
+      "max": 55.116,
+      "mean": 46.715,
+      "median": 49.992,
+      "min": 0.124
+    },
+    "last_heartbeat_s": 5.83,
+    "recent_counts": {
+      "60": 24,
+      "180": 75,
+      "300": 124,
+      "600": 227
+    },
+    "stages": {
+      "causal/tune": 457,
+      "effects/tune": 19,
+      "marginal/tune": 53
+    },
+    "tag": "r1",
+    "total_formal_old_plus_new": 2826,
+    "tune_per_active_hour": 1358.5,
+    "unmatched_npz": [],
+    "unmatched_receipt": [],
+    "unverified_confirm": 408,
+    "unverified_tune": 516,
+    "utc": "2026-12-26T15:19:56.167912+00:00"
+  },
+  "verified_events": 529
+}

@@ -1,0 +1,22 @@
+# Counterexamples and failed implications
+
+Each statement in the first column is a proposition to challenge. Its rejection is limited to the mechanism shown.
+
+| Assertion | Evidence against it | Scope |
+|---|---|---|
+| Every cheap prefix helps. | If a prefix carries no predictive information and the best predictor is the mean, R/V=1. [Two-stage result](../context_scaling/THEORY.md) | Independent Bernoulli continuation, no free side channel. |
+| A longer window necessarily creates an advantage. | The boundary tends to 0.75 for a half prefix, whereas the conditional residual can rise above it repeatedly. [Construction](../context_scaling/THEORY.md) | Dense quadratic charge and an explicitly constructed covariance model. |
+| There is at most one efficiency crossing. | The rare-truncation construction yields arbitrarily many alternating signs. [Argument](../experiments/frontier/docs/07_稀少截断与多次反转.md) and [enclosures](../experiments/frontier/results/rare_enclosures.csv) | Fixed remainder and sparse truncation scale. A separate [integer comparison](../experiments/frontier/results/quality/guard_exact/flip.csv) has discrete effects. |
+| Beating a fixed-size complete batch implies beating all complete policies. | At noise ratio 1,024, the four-slot comparison changes with competitor freedom and the stopping grid. [P32–37](../proofs/README.md) | Frozen catalogue, price model, independent proposals and marginal constraints. |
+| A signed optimum always admits nonnegative weights. | [Sign certificates and repair](../experiments/frontier/docs/28_非负权重的临界批量与修补.md) and the [two-block example](../experiments/frontier/docs/29_一般协方差下的自由批量极限.md) | Separate feasibility, variance and comparability of limits. |
+| Unbiasedness or smaller trace MSE guarantees a good update. | [An Adam example](../experiments/frontier/docs/05_优化与方向.md), [opposed directions](../experiments/frontier/docs/06_多方向稳健性.md) and [rare large corrections](../experiments/frontier/docs/31_一步误差的失效与双约束.md) | A mathematical separation of metrics. The [external loss check](../experiments/frontier/docs/37_外部损失能否验证单步优势.md) is exploratory. |
+| A cheap proxy always predicts the sign of a full-parameter gain. | In two 8,192 natural-text diagnostics the proxy predicts roughly +4.6% savings but true work times error increases by 7.4% and 13.0%. [Gradient table](../context_scaling/findings/gradient_checks.csv) | Same-point multistage comparison. Two seeds cannot estimate broad prevalence. |
+| A better fixed-cap perplexity implies a time saving. | At 4,096, joint reads 49.10% more paid tokens than thinning and lowers perplexity 6.01% at F100. At T100 it raises perplexity about 0.35%. [Paired summaries](../context_scaling/findings/joint_vs.csv) | The common token cap and common compute cap answer different questions. |
+| A real dependency in the input means the network learnt it. | Keys accuracy is near 1/16 with little ablation effect. [Length report](../context_scaling/REPORT.md) | The evidence covers processing expense and quality in this model. |
+| A cheaper calibration pass implies positive matched-quality savings. | Identity qualifies at relaxed thresholds. [Net table](../experiments/featurize/audits/final-20261226T210556184535Z/cal_net.csv) | The eligible denominator is zero. Do not quote a saving fraction. |
+
+## Corrections and unresolved risks
+
+The [review record](../experiments/frontier/docs/38_严格性审查.md) narrows the earlier statements. In particular, use an infimum for a continuous exponential-tail parameter, treat its implemented finite grid separately, require conditional second moments in the reuse argument and apply the stronger interior and smoothness assumptions for P42. In the binary prediction study use [the rare-label revision](../experiments/frontier/docs/36_罕见标签与分层名额的压力复核.md) alongside the [original estimates](../experiments/frontier/docs/35_从局部效率到二元预测质量.md).
+
+The [contemporaneous log](../experiments/frontier/research/日志.md) records indexing, comparator, endpoint and enumeration corrections, including a duplicate division in a small integration checker. See [historical exceptions](../experiments/cloud_migration/local_audit/diagnostic_tracebacks.csv), [initial update code](../experiments/frontier/adam_complete_v1.py) and [revised code](../experiments/frontier/adam_complete.py). Preserve both versions. Delivery retries and the two replaced context files appear in the [receipt audit](../context_scaling/analysis/receipt_audit.json). Resolved transport errors are distinct from failed scientific comparisons.

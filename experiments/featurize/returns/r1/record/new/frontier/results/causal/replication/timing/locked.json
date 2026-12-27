@@ -1,0 +1,26 @@
+{
+  "choices": {
+    "nested": [
+      [
+        16,
+        4096
+      ],
+      [
+        1,
+        4096
+      ]
+    ],
+    "equal": [
+      [
+        16,
+        4096
+      ],
+      [
+        1,
+        4096
+      ]
+    ]
+  },
+  "source": "7f9a8a6df5231cf350f468194fb70a6ef0a3da8cba83cf4eaec0373796ed172a",
+  "scores": "cea56ba502b1c4de937186049fccf811c75ec31b640c08dc67dd5a4aa2e81eb5"
+}

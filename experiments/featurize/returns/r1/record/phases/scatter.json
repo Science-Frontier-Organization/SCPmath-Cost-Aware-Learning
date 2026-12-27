@@ -1,0 +1,52 @@
+{
+  "device": "gpu+cpu",
+  "files": {
+    "results/causal/replication/prior/fresh/scatter_causal.npz": [
+      47057203,
+      "7b66660b128064903d5fcd1112179a1de088f8d62342ee729baac712364f1aad"
+    ],
+    "results/causal/replication/prior/fresh/scatter_initial.npz": [
+      45693826,
+      "0f2da8c08904c312f34eaa1a29f7792c807b5aba9e0235956c634b47c4c6e2df"
+    ],
+    "results/causal/replication/prior/fresh/scatter_reset64.npz": [
+      46809026,
+      "9c2004fb6f4a433de943a6a8361661d886c5960c339706cb0f719253af799d2b"
+    ],
+    "results/causal/replication/prior/fresh/source.json": [
+      970,
+      "7814242f6c85b7fe233fc59fd48a62fd85f6d2d16c71cfda604317b2889c3f94"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "scatter",
+  "seconds": 744.2283068429997,
+  "utc": "2026-12-26T17:03:03.933383+00:00"
+}

@@ -1,0 +1,169 @@
+{
+  "first": {
+    "full": {
+      "no_drop": 96,
+      "within5": 88
+    },
+    "thin": {
+      "no_drop": 128,
+      "within5": 112
+    },
+    "correct": {
+      "no_drop": null,
+      "within5": 136
+    },
+    "proxy": {
+      "no_drop": null,
+      "within5": null
+    },
+    "online_fwd": {
+      "no_drop": 72,
+      "within5": 56
+    },
+    "reuse2": {
+      "no_drop": null,
+      "within5": null
+    },
+    "reuse4": {
+      "no_drop": null,
+      "within5": null
+    },
+    "teacher1": {
+      "no_drop": 112,
+      "within5": 96
+    },
+    "teacher4": {
+      "no_drop": null,
+      "within5": null
+    },
+    "teacher_fwd": {
+      "no_drop": 48,
+      "within5": 32
+    },
+    "teacher_hard": {
+      "no_drop": 56,
+      "within5": 40
+    },
+    "text": {
+      "no_drop": 112,
+      "within5": 88
+    },
+    "text_correct": {
+      "no_drop": null,
+      "within5": 120
+    },
+    "text_proxy": {
+      "no_drop": null,
+      "within5": null
+    },
+    "labels": {
+      "no_drop": 48,
+      "within5": 40
+    }
+  },
+  "winners": {
+    "online": {
+      "no_drop": [
+        "online_fwd",
+        72
+      ],
+      "within5": [
+        "online_fwd",
+        56
+      ]
+    },
+    "prompt": {
+      "no_drop": [
+        "teacher_fwd",
+        48
+      ],
+      "within5": [
+        "teacher_fwd",
+        32
+      ]
+    },
+    "text": {
+      "no_drop": [
+        "labels",
+        48
+      ],
+      "within5": [
+        "labels",
+        40
+      ]
+    }
+  },
+  "evaluate": {
+    "full": [
+      88,
+      96
+    ],
+    "thin": [
+      96,
+      112,
+      128,
+      144
+    ],
+    "correct": [
+      96,
+      136,
+      144
+    ],
+    "proxy": [
+      96,
+      144
+    ],
+    "online_fwd": [
+      56,
+      72,
+      96
+    ],
+    "reuse2": [
+      96,
+      192
+    ],
+    "reuse4": [
+      96,
+      192
+    ],
+    "teacher1": [
+      96,
+      112
+    ],
+    "teacher4": [
+      96,
+      144
+    ],
+    "teacher_fwd": [
+      32,
+      48,
+      96
+    ],
+    "teacher_hard": [
+      40,
+      56,
+      96
+    ],
+    "text": [
+      88,
+      96,
+      112,
+      128
+    ],
+    "text_correct": [
+      96,
+      120,
+      128
+    ],
+    "text_proxy": [
+      96,
+      128
+    ],
+    "labels": [
+      40,
+      48,
+      96,
+      144
+    ]
+  }
+}

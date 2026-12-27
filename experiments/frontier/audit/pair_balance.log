@@ -1,0 +1,28 @@
+train length05 25 3 2.3685914340987324e-13
+train length085 25 7 3.608224830031759e-16
+Traceback (most recent call last):
+  File "frontier\pair_balance.py", line 140, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "frontier\pair_balance.py", line 107, in main
+    z,a,j,u,v,r,t,err=kernel(p,m)
+                      ^^^^^^^^^^^
+  File "frontier\pair_balance.py", line 64, in kernel
+    v,r,t=solve(z,a)
+          ^^^^^^^^^^
+  File "frontier\pair_balance.py", line 33, in solve
+    assert Envelope(p,z,2).gap0<1.e-11
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+train length05 25 3 2.3685914340987324e-13
+train length085 25 7 3.608224830031759e-16
+train effects_512 33 7 3.6942671144402084e-14
+train effects_1024 33 7 1.4426220634744524e-13
+train effects_full_512 33 8 3.7481172679432184e-13
+train effects_full_1024 33 8 3.885780586188048e-16
+test length05 25 3 2.2688795286995855e-13
+test length085 25 7 4.440892098500626e-16
+test effects_512 33 6 2.68889945032047e-13
+test effects_1024 33 7 7.61192324449933e-14
+test effects_full_512 33 7 8.135020435062756e-13
+test effects_full_1024 33 8 4.440892098500626e-16

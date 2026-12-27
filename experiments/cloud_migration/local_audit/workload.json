@@ -1,0 +1,21 @@
+{
+  "local_cpu": {
+    "eval_stories_s": 32.491360106586995,
+    "mean_groups": 625.3282511210763,
+    "mean_steps": 313.6681614349776,
+    "records": 1115,
+    "tokens_s": 6268.6911583235915,
+    "train_units_s": 127.39843844922746,
+    "tune_eval_s_mean": 15.758035315246834,
+    "tune_train_s_mean": 32.10546132224602
+  },
+  "planned_parallel_work": {
+    "cpu_worker_equivalent_eval_h": 111.72884761713206,
+    "cpu_worker_equivalent_train_h": 13.887489250109981,
+    "eval_batches_of_512": 25525.0,
+    "eval_story_passes": 13068800,
+    "train_main_flops_cap": 443140464967680,
+    "train_units": 6369280,
+    "unit_matrix_flops": 69574656
+  }
+}

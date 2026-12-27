@@ -1,0 +1,29 @@
+{
+  "deps": {
+    "cal_common.py": "17e98c167a7107a127275e5dfc52a2e7bfc9088da686581ffe245374b32e9097",
+    "cal_forward.py": "6efee8c0673f9a6c2b1c1a6489383d6f853ebb6cf093d8c5fe4f6e3f7e6abc18",
+    "docs/真实置信度后训练约定.md": "3325d41b296eb9f09d3bc5071356e8d1e1106e21ee9b0ce0a026152bad1e0e01",
+    "results/causal/replication/causal-4096.npz": "78ed3683eae2a734a4454a52ea37a3272bd767d6d6b9cdf3d65df605decbc5d1",
+    "chain.py": "5378c3a454c0b033b114bee26b1c975f2a6be18fcfe899fb3a40ae122eb90550",
+    "causal_data.py": "3c3381444dd6797d1cfc8b1851a05b474e1d86f7753c876b5bb1b5e2c35c7110",
+    "audit/splits.json": "9a79e4eb4720aed21d43e88a0c6f1890f8d6bdf821696a4dfce8c7082f4d29d2",
+    "cal_plan.py": "7918e944d4297e8baf4a2789a2dad1c011aa186680d50b87051ad90d76599cb4",
+    "cal_features.py": "0504d47c0c03ea62e0453f8c5b77f3aea459743ece0f7a3daf1abd15f559f1d3",
+    "cal_trial.py": "e2e69f5eed7be85cb1336105e747e1ee85e2ebc4643fd0cfbcb64106b77db809",
+    "quotas.py": "a186bab3b20c91d793570c911320399d4f21aa322556d90a31eedd2c7730f2b3",
+    "utils.py": "30a1419d3d28f3f7978e384381ebe0e2a5ddd11f85ebac98d768192be645650a",
+    "corpus.py": "aa47616e32acb30d35c9e9233230ca31750eb67f2c6c3218e7b593a871371c7c",
+    "results/calibration/features/train.npz": "d57c89415ab093d8d5b24d9fd0bdc0ac23c1d8dee3db4e24bbb1d46cac11d4c4",
+    "results/calibration/features/grad.npz": "85bf43975defc5da9c23519bcfd7b58f229160ac94054927850a35033f909ba3",
+    "results/calibration/features/objectives.npy": "740f02d7dcbea6a607c9fa8597dabcc5e6c3ad404eca1770364e79d4fa3145e6",
+    "results/calibration/features/test.npz": "743183ad4a9aa808d57fb16972337c2790f7fe05ddad818199c2be3f5eee5b67",
+    "results/calibration/raw/train.json": "8f540b19aa81bdf085f924309253d13b6918171bf444cc7d5636c9428c5fc5c9",
+    "results/calibration/raw/test.json": "df311a04c5d5a4cd61e32f3c58c248a5c07878b5ae1ebde8064702ee47515beb",
+    "results/calibration/raw/extra.json": "36263b18ed2fd162435df8212c194728206f2c0ecd4830868f08343629267239",
+    "results/calibration/raw/causal_check.json": "c39f4874e214a5504f4b535339713154ae06b6291874b47928cd665512340c1d"
+  },
+  "seed": 911251,
+  "phase": 2,
+  "streams": 512,
+  "units": 23191552.0
+}

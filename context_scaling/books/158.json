@@ -1,0 +1,11 @@
+{
+  "n": 158,
+  "title": "Emma",
+  "split": "train",
+  "path": "158.txt",
+  "source": "https://raw.githubusercontent.com/GITenberg/Emma_158/master/158-0.txt",
+  "catalogue": "https://www.gutenberg.org/ebooks/158",
+  "raw": "89b601ce13c21eca31766bdd1a554842fc9ecb7d3638cc769f41712a523e24cf",
+  "body": "474bc3d78f18b76e826ed364d8ab60fe543de4363fccf37537b3510850d251de",
+  "bytes": 891533
+}

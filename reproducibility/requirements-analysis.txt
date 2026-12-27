@@ -1,0 +1,2 @@
+# CPython 3.12.16 for the recorded offline numerical analysis
+numpy==2.3.5

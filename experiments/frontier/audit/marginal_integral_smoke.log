@@ -1,0 +1,9 @@
+60 111000 14.188618377541513 0.44536293969655943
+Traceback (most recent call last):
+  File "frontier\marginal_integral.py", line 203, in <module>
+    globals()[p.parse_args().stage]()
+  File "frontier\marginal_integral.py", line 157, in tiny
+    assert worst<1.e-8 and balance<1.e-9
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+60 111000 3.199218667759851e-12 1.3368912433342039e-12

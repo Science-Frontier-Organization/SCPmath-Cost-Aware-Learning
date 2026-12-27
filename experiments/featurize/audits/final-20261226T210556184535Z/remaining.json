@@ -1,0 +1,142 @@
+{
+  "confirm_jobs_or_unselected_slots": [],
+  "confirmation_frozen": true,
+  "counts": {
+    "confirmation": 0,
+    "tune": 0
+  },
+  "note": "Read phase receipts and per-unit logs before resuming any group. No confirmed task may be repeated.",
+  "other_original_groups": [
+    {
+      "backend": "CPU",
+      "group": "testinit",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "locked test2 initialization"
+    },
+    {
+      "backend": "CPU",
+      "group": "initial_exact",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "predeclared first-maximum equivalence check"
+    },
+    {
+      "backend": "CUDA",
+      "group": "cal_holdout",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "frozen model test2, no fitting"
+    },
+    {
+      "backend": "CUDA+CPU",
+      "group": "scatter",
+      "maximum": 3,
+      "minimum": 3,
+      "unit": "causal, initial, reset64"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "time64",
+      "maximum": 52,
+      "minimum": 52,
+      "unit": "4 paired seeds x 13"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "time512",
+      "maximum": 204,
+      "minimum": 204,
+      "unit": "12 paired seeds x 17, one interleaved schedule"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "timecal",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "12 paired orders x 2"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_tune",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "2 seeds x 2 arms x 6 execution layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_census",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "shared reference, once"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_pairs",
+      "maximum": 96,
+      "minimum": 64,
+      "unit": "16 seeds x 4–6 deduplicated layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "prior_tune",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "2 seeds x 2 arms x 6 execution layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "prior_pairs",
+      "maximum": 96,
+      "minimum": 64,
+      "unit": "16 seeds x 4–6 deduplicated layouts"
+    }
+  ],
+  "other_pending_groups": [],
+  "returned_phases": {
+    "audit_base": "2026-12-26T15:40:48.385530+00:00",
+    "audit_base_confirm": "2026-12-26T21:02:33.437482+00:00",
+    "audit_base_time": "2026-12-26T21:02:44.928789+00:00",
+    "audit_effects": "2026-12-26T15:40:02.671523+00:00",
+    "audit_effects_confirm": "2026-12-26T21:02:49.350118+00:00",
+    "audit_effects_time": "2026-12-26T21:02:51.917192+00:00",
+    "audit_lm_time": "2026-12-26T21:02:10.752303+00:00",
+    "audit_marginal": "2026-12-26T15:40:00.451256+00:00",
+    "audit_marginal_confirm": "2026-12-26T21:02:54.901268+00:00",
+    "audit_marginal_time": "2026-12-26T21:02:56.790161+00:00",
+    "base_net": "2026-12-26T21:04:28.418352+00:00",
+    "base_report": "2026-12-26T21:03:47.554375+00:00",
+    "cal_features": "2026-12-26T16:50:38.051509+00:00",
+    "cal_holdout": "2026-12-26T16:50:34.810491+00:00",
+    "cal_report": "2026-12-26T21:04:50.226419+00:00",
+    "cal_timing_report": "2026-12-26T21:05:20.916095+00:00",
+    "catalog_pairs": "2026-12-26T19:55:02.196029+00:00",
+    "catalog_report": "2026-12-26T21:05:15.273713+00:00",
+    "catalog_tune": "2026-12-26T18:53:04.915481+00:00",
+    "effects_net": "2026-12-26T21:04:31.649207+00:00",
+    "effects_report": "2026-12-26T21:04:04.455762+00:00",
+    "initial_exact": "2026-12-26T15:41:53.196890+00:00",
+    "lm_net": "2026-12-26T21:04:25.522479+00:00",
+    "lm_report": "2026-12-26T21:03:17.408323+00:00",
+    "marginal_net": "2026-12-26T21:04:35.535600+00:00",
+    "marginal_report": "2026-12-26T21:04:23.082488+00:00",
+    "prior_pairs": "2026-12-26T21:02:08.732846+00:00",
+    "prior_report": "2026-12-26T21:05:19.366343+00:00",
+    "prior_tune": "2026-12-26T20:01:21.082750+00:00",
+    "quota_report": "2026-12-26T21:05:13.019318+00:00",
+    "scatter": "2026-12-26T17:03:03.933383+00:00",
+    "select_base": "2026-12-26T15:39:55.314643+00:00",
+    "select_effects": "2026-12-26T15:39:48.316334+00:00",
+    "select_marginal": "2026-12-26T15:39:48.069197+00:00",
+    "testinit": "2026-12-26T15:41:20.628389+00:00",
+    "time512": "2026-12-26T18:41:50.961793+00:00",
+    "time64": "2026-12-26T17:14:32.353380+00:00",
+    "timecal": "2026-12-26T18:46:23.022607+00:00"
+  },
+  "tune_jobs": [],
+  "units_min_max": [
+    0,
+    0
+  ],
+  "utc": "2026-12-26T21:05:56.196158+00:00"
+}

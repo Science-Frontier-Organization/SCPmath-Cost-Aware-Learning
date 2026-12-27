@@ -1,0 +1,6 @@
+# Historical CPython 3.12.16 CPU study, optional packages only for input reduction and plotting
+numpy==2.3.5
+torch==2.16.0+cpu
+sentencepiece==0.2.3
+matplotlib
+duckdb

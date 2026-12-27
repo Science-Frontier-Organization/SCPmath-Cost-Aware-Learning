@@ -1,0 +1,11 @@
+{
+  "n": 1400,
+  "title": "Great-Expectations",
+  "split": "train",
+  "path": "1400.txt",
+  "source": "https://raw.githubusercontent.com/GITenberg/Great-Expectations_1400/master/1400-0.txt",
+  "catalogue": "https://www.gutenberg.org/ebooks/1400",
+  "raw": "b58ce42c630e06314f2442d5937fa8a8556b6e3c5c16f4713c7332a4bb50b420",
+  "body": "ff481c191cd4965eb2c607b8232e7faf8b942ce2f7de945c6697f317917dd840",
+  "bytes": 1009854
+}

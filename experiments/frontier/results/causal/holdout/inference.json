@@ -1,0 +1,12 @@
+{
+  "seed": 7650711,
+  "pairs": 800,
+  "steps": 6000,
+  "crit": 3.8151482603739706,
+  "coverage": 0.975,
+  "stories": 626,
+  "segments": 774,
+  "pilots": 24,
+  "maxcost": 11.79795125397386,
+  "main": "joint_100"
+}

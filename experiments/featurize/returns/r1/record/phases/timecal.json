@@ -1,0 +1,132 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/calibration/cpu/runs/00-full.json": [
+      996,
+      "c08c63fadf4c3b8e30876182b5c07538a3d0da4d8b2976fc47b9ff427b4376e1"
+    ],
+    "results/calibration/cpu/runs/00-residual.json": [
+      2726,
+      "4b3b4b5c1fd667b5b557d74b5c74d3aee943c0a5eb535eaf9e39720f9a61fa37"
+    ],
+    "results/calibration/cpu/runs/01-full.json": [
+      1000,
+      "b680f95f0f32269fdda653e7df4709f3aabff8e2c4f9501041327af748f7abdb"
+    ],
+    "results/calibration/cpu/runs/01-residual.json": [
+      2721,
+      "976321ab31527e169e190e28a2c48a3e189e1323a3dffb753c24fd68b593ce28"
+    ],
+    "results/calibration/cpu/runs/02-full.json": [
+      999,
+      "cab7efabd86a3caa4200b85ac36af6bb4ea152d06d59c0be224f22fb951e5c90"
+    ],
+    "results/calibration/cpu/runs/02-residual.json": [
+      2726,
+      "4276e8b9d0c1264956a398f17b3fbd8229acb9fe7874890d862580e58d51529f"
+    ],
+    "results/calibration/cpu/runs/03-full.json": [
+      1004,
+      "2c5ce165eb294a6ee6a963d57bec5d349b2de1e0678095f42902a0d83d0b0780"
+    ],
+    "results/calibration/cpu/runs/03-residual.json": [
+      2731,
+      "c0502fbe2b31be9df391a2819e3bb82ac38dcc849f8925945f2b98f55ba5b6d0"
+    ],
+    "results/calibration/cpu/runs/04-full.json": [
+      1001,
+      "1b49095c290a8cc1d5cac1bd6bfbebb35049f75ba584455841671e07e33ddfef"
+    ],
+    "results/calibration/cpu/runs/04-residual.json": [
+      2724,
+      "abc530eed617f14d8ec487474bd277d9e33c8207bcc6d25b277db9d917ca7ee2"
+    ],
+    "results/calibration/cpu/runs/05-full.json": [
+      1005,
+      "c2c2b92197fcb3c781f1cab51d1e3485c0175d92c634460fbafa5a45e743bc1f"
+    ],
+    "results/calibration/cpu/runs/05-residual.json": [
+      2731,
+      "09866210d97f173dd5c3e839171d8dce3cabea678007fa8bb87d60d2dca1e92c"
+    ],
+    "results/calibration/cpu/runs/06-full.json": [
+      1001,
+      "32de6585936f9d6fef434466a37fdb4da29f7f3e7baefac82ae87cdd803c3b59"
+    ],
+    "results/calibration/cpu/runs/06-residual.json": [
+      2728,
+      "fb672136fc08e48da6d15940e6e36e1ea91dbf58c5eacfb86a02ef0b2bfcaa35"
+    ],
+    "results/calibration/cpu/runs/07-full.json": [
+      998,
+      "c44c32f106c2aad5039219bca3c2e83198aeb81dd6c0380862607c58ddc5dc78"
+    ],
+    "results/calibration/cpu/runs/07-residual.json": [
+      2731,
+      "e31cada85ee394c1fd6c8c6de6ba1d9c671a1507a5bbee2aaa0027789ba8280f"
+    ],
+    "results/calibration/cpu/runs/08-full.json": [
+      1000,
+      "4b689e29914f49c319d99af26e5b63362ae6a444d0d09ff7659973b8b4f171d6"
+    ],
+    "results/calibration/cpu/runs/08-residual.json": [
+      2727,
+      "1cac276297aedcc5b3c5ef06a16904ea5ef60e320648c4a85e13386cbebf4744"
+    ],
+    "results/calibration/cpu/runs/09-full.json": [
+      1006,
+      "eaffb72b3a7ec54016b8b4ffe4bb2b95244906c6bb2f0eeee8c9a2cc48ae4705"
+    ],
+    "results/calibration/cpu/runs/09-residual.json": [
+      2732,
+      "8ac3938d3c37d37495f8683148769bb887b80bbadd48e5d338ea61d60807a4d6"
+    ],
+    "results/calibration/cpu/runs/10-full.json": [
+      1001,
+      "2bd1f85c21dbe32574c9d274b828ec0c28c3c031c96b2af278b59c32e4615fd0"
+    ],
+    "results/calibration/cpu/runs/10-residual.json": [
+      2734,
+      "55b302a2c853dc82e71e83b202664d5c508326f4f3ddcbea4e367bf03a71a972"
+    ],
+    "results/calibration/cpu/runs/11-full.json": [
+      1003,
+      "7d3a81a7da9189c6b3b106180c240a649605c5a92eecd84826affb877ae8554a"
+    ],
+    "results/calibration/cpu/runs/11-residual.json": [
+      2737,
+      "414afb5e46bfb8cf9ae9bb3ab9dad66970a199147d91f6409b5b2dda4a256be1"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "timecal",
+  "seconds": 271.40307054500045,
+  "utc": "2026-12-26T18:46:23.022607+00:00"
+}

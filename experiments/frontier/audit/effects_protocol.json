@@ -1,0 +1,9 @@
+{
+  "docs/随机效应约定.md": "887f3bf6091378542d6192a7d9a6752ce842ce54a23812bdc8b9cc0a4a71a5fa",
+  "effects_train.py": "5c48e97f02f4566c72ccc4cf013fd139b9fe163297192dd006e74dbf7c3c7bc7",
+  "effects_policy.py": "4826d4a096509d689476d832c9f2218cffb1b1d538e21e92b149dbeefd843d83",
+  "effects_audit.py": "4e6ddad26a00dbbfafbfe0e2c7d8d03a1e98e5a01ecb6392d3425b279a62876c",
+  "audit/causal_protocol.csv": "ab2e1cf4997a3eb67ab4f2ec24ce5c1a13233f8496e1d6e8c34ce9e163111b3b",
+  "causal_audit.py": "6b91e7fb8d0ae7f5d133cbe5bc398f8220f7dcb512e615ff24ab801ca1ef9b22",
+  "select_causal.py": "29865eb2b846b9f9aab2bd01f2ad16e633513f2bb2773a89878dd4b5d8a7fead"
+}

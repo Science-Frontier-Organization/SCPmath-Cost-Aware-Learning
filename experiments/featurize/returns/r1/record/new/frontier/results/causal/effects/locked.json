@@ -1,0 +1,11 @@
+{
+  "protocol": "997d61b847a401cf5785ff0e101640793cf3a951d66c0e8f8ed0adf560c13a5e",
+  "raw": "560b010eeb08ac2dec8aa0812202ffe0dc99765a370afea5cd39a05ab5d443d9",
+  "summary": "6e413f28a2f4db4d67bffc51dc24a33907481a1c5c0b686d1b152b951614baf3",
+  "primary": "effects",
+  "strong": "effects_full",
+  "choices": {
+    "effects": 24,
+    "effects_full": 33
+  }
+}

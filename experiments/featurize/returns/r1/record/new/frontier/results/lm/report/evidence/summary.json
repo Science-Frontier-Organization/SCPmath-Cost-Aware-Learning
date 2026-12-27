@@ -1,0 +1,128 @@
+{
+  "track": "lm",
+  "main": 4096,
+  "primary": [
+    "auto",
+    "iid"
+  ],
+  "strong": "iid",
+  "pool": [
+    "full",
+    "thin",
+    "few",
+    "fixed",
+    "flat",
+    "crop",
+    "iid",
+    "is",
+    "rr",
+    "lazy"
+  ],
+  "complete": [
+    "full",
+    "thin",
+    "few",
+    "is"
+  ],
+  "choices": [
+    "auto",
+    "resid",
+    "ipw"
+  ],
+  "names": [
+    "full",
+    "thin",
+    "few",
+    "fixed",
+    "flat",
+    "ipw",
+    "rr",
+    "lazy",
+    "resid",
+    "auto",
+    "is",
+    "crop",
+    "iid"
+  ],
+  "caps": [
+    1024,
+    2048,
+    3072,
+    3584,
+    3840,
+    3968,
+    4032,
+    4096,
+    4160,
+    4224,
+    4352,
+    4608,
+    5120
+  ],
+  "refs": [
+    "iid",
+    "full",
+    "thin"
+  ],
+  "seeds": [
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914,
+    915,
+    916,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922,
+    923,
+    924
+  ],
+  "quality": {
+    "global95": 4.148512301185548,
+    "global975": 4.376647897382947,
+    "primary95": 2.483213624409195,
+    "total_pairs": 1105
+  },
+  "cost": {
+    "work": {
+      "critical": 4.170444457588482,
+      "level": 0.9875,
+      "comparisons": 1872,
+      "B": 6000
+    },
+    "clock": {
+      "critical": 3.4514949056954225,
+      "level": 0.9875,
+      "comparisons": 1872,
+      "B": 256
+    }
+  },
+  "source": "6087890978a430ace6ed90c1eb986aa54adeab4b1f187c926043a6242c7c341e",
+  "time_seeds": [
+    1301,
+    1302,
+    1303,
+    1304
+  ],
+  "timing_seed": null,
+  "inputs": {
+    "inference.json": "7c29c561af308afdda63721594a9efcae9f2604edd896abdf623c46b4daa1296",
+    "runs.csv": "8db54baf05d66504e9df9701e77ef4cf8bb1ed7080f95468658671c970606253",
+    "summary.csv": "9911156bf4e82debf31e0efe5129aab9e7f02127ab66d21da0335427d21e20b0",
+    "bootstrap.npz": "580203bda3c17b1aca0d9d688627d05152083727ccc24bf081597ab8d4aeb660"
+  },
+  "plan": "bc2f0153ea5dfe044149ecb12ed4e86a088d5e0693882992462d22575ab32ff1"
+}

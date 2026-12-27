@@ -1,0 +1,12 @@
+{
+  "N": 640,
+  "comparisons": 768,
+  "bands": 256,
+  "relative_error": 4.440892098500626e-16,
+  "min_gap_price": 3081.448282775683,
+  "sources": [
+    "ac2ba85cd16b903bde9c926e5d949e93c7b34b21e6f96f0487ca7d7704f136bc",
+    "fc0d3d6f3fb37ffb4ee8a7fe9f80be2a7499e97fee751b8c91be4715fbc8397e",
+    "9b25f49d60d282e583fe8f7ad6b6da8822b91bdeb0b8873bd558b0b27ff5bc60"
+  ]
+}

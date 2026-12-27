@@ -1,0 +1,70 @@
+{
+  "local_time": "2026-12-26T17:12:36.960086+08:00",
+  "utc_time": "2026-12-26T09:12:36.960086+00:00",
+  "cpu": "AMD Ryzen 7 255 w/ Radeon 780M Graphics",
+  "logical": 16,
+  "system_busy_pct": [
+    86.81640625,
+    83.3984375,
+    77.9296875,
+    80.078125,
+    83.88671875
+  ],
+  "mean_pct": 82.421875,
+  "memory_GiB": 21.793136596679688,
+  "available_GiB": 9.897148132324219,
+  "commit_limit_GiB": 32.47382354736328,
+  "available_commit_GiB": 5.977226257324219,
+  "free_disk_GiB": 238.34332656860352,
+  "jobs": {
+    "lm/tune": {
+      "total": 702,
+      "count": 702,
+      "last_utc": "2026-12-26T04:21:01.659672+00:00",
+      "last_64_per_min": 13.747213706099602,
+      "failures": 0
+    },
+    "lm/confirm": {
+      "total": 312,
+      "count": 288,
+      "last_utc": "2026-12-26T09:12:29.785460+00:00",
+      "last_64_per_min": 1.0252305269990376,
+      "failures": 0
+    },
+    "causal/tune": {
+      "total": 1584,
+      "count": 623,
+      "last_utc": "2026-12-26T09:12:23.859720+00:00",
+      "last_64_per_min": 2.4626360192753447,
+      "failures": 0
+    },
+    "causal/effects/tune": {
+      "total": 288,
+      "count": 221,
+      "last_utc": "2026-12-26T09:12:31.975926+00:00",
+      "last_64_per_min": 1.16898633838113,
+      "failures": 0
+    },
+    "causal/marginal/tune": {
+      "total": 288,
+      "count": 155,
+      "last_utc": "2026-12-26T09:12:16.877945+00:00",
+      "last_64_per_min": 1.1914136491188316,
+      "failures": 0
+    },
+    "calibration/develop": {
+      "total": 42,
+      "count": 42,
+      "last_utc": "2026-12-26T09:08:06.198942+00:00",
+      "last_64_per_min": 141.40098446063294,
+      "failures": 0
+    },
+    "calibration/confirm": {
+      "total": 126,
+      "count": 79,
+      "last_utc": "2026-12-26T09:12:35.166753+00:00",
+      "last_64_per_min": 17.93366210937089,
+      "failures": 0
+    }
+  }
+}

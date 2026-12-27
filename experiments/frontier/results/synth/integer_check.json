@@ -1,0 +1,7 @@
+{
+  "corners": 32,
+  "integer_plans": 224,
+  "unit": 1e-10,
+  "sqrt_digits": 28,
+  "worst_bracket": 0.002094635099999999
+}

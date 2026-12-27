@@ -1,0 +1,13 @@
+{
+  "seed": 20261227,
+  "pilots": [
+    2,
+    8,
+    24,
+    64
+  ],
+  "draws": 160,
+  "budget": 40960,
+  "per_file": "cost A-D outer, pilot n0 inner",
+  "columns": "MSE contributions[is,joint,strata,nested], bills[4], wf[5], wr[5], q[5], k0[5], k[5], m[5]"
+}

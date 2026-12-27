@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1612" width="1320" height="1612" role="img"><title>共同质量约束下的净节省 S(L)</title>
+<style>text{font-family:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172d38;font-variant-numeric:tabular-nums}.s{fill:#556976}.axis{fill:#63727a}.h{font-weight:650}</style>
+<rect width="1320" height="1612" fill="#f6f7f4"/><rect x="38" y="30" height="51" width="6" fill="#197564"/>
+<text class="h" font-size="26" x="58" y="52" text-anchor="start">共同质量约束下的净节省 S(L)</text>
+<text class="s" font-size="15" x="58" y="81" text-anchor="start">更高更好。零线为最强可行对照。缺失表示在观测网格中联合校正未达标，不能当作 0%。</text>
+<path d="M50 123h16" stroke="#244d79" stroke-width="4"/>
+<text class="" font-size="13" x="72" y="127" text-anchor="start">容忍 0%</text>
+<path d="M270 123h16" stroke="#00857f" stroke-width="4"/>
+<text class="" font-size="13" x="292" y="127" text-anchor="start">容忍 1%</text>
+<path d="M490 123h16" stroke="#d2882e" stroke-width="4"/>
+<text class="" font-size="13" x="512" y="127" text-anchor="start">容忍 3%</text>
+<path d="M710 123h16" stroke="#c53d58" stroke-width="4"/>
+<text class="" font-size="13" x="732" y="127" text-anchor="start">容忍 5%</text>
+<rect x="38" y="166" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="197" text-anchor="start">连续原文  ·  单卡实测训练时间</text>
+<path d="M116 426.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="430.0" text-anchor="end">-162.5%</text>
+<path d="M116 375.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="379.5" text-anchor="end">-118.2%</text>
+<path d="M116 325.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="329.0" text-anchor="end">-73.9%</text>
+<path d="M116 274.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="278.5" text-anchor="end">-29.5%</text>
+<path d="M116 224.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="228.0" text-anchor="end">14.8%</text>
+<path d="M116 240.83333333333334H610" stroke="#39484f" stroke-dasharray="4 4"/>
+<text class="axis" font-size="12" x="127.31297709923658" y="447" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="447" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="447" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="447" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="447" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="447" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="472" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 337.65" fill="none" stroke="#d2882e" stroke-width="2.5"/>
+<circle cx="127.31" cy="337.65" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=512 · -84.97% · length</title></circle>
+<path d="M127.31 326.07L221.59 388.31L315.86 409.17" fill="none" stroke="#c53d58" stroke-width="2.5"/>
+<circle cx="127.31" cy="326.07" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=512 · -74.81% · length</title></circle>
+<circle cx="221.59" cy="388.31" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=1024 · -129.43% · rr</title></circle>
+<circle cx="315.86" cy="409.17" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=2048 · -147.74% · flat</title></circle>
+<rect x="670" y="166" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="197" text-anchor="start">长程键值  ·  单卡实测训练时间</text>
+<path d="M748 426.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="430.0" text-anchor="end">-246.8%</text>
+<path d="M748 375.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="379.5" text-anchor="end">-179.5%</text>
+<path d="M748 325.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="329.0" text-anchor="end">-112.2%</text>
+<path d="M748 274.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="278.5" text-anchor="end">-44.9%</text>
+<path d="M748 224.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="228.0" text-anchor="end">22.4%</text>
+<path d="M748 240.83333333333331H1242" stroke="#39484f" stroke-dasharray="4 4"/>
+<text class="axis" font-size="12" x="759.3129770992366" y="447" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="447" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="447" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="447" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="447" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="447" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="472" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 249.77L853.59 287.03" fill="none" stroke="#244d79" stroke-width="2.5"/>
+<path d="M1042.14 259.30" fill="none" stroke="#244d79" stroke-width="2.5"/>
+<circle cx="759.31" cy="249.77" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=512 · -11.91% · effects</title></circle>
+<circle cx="853.59" cy="287.03" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=1024 · -61.59% · length</title></circle>
+<circle cx="1042.14" cy="259.30" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=4096 · -24.61% · flat</title></circle>
+<path d="M759.31 272.87L853.59 381.75L947.86 352.63L1042.14 312.28L1136.41 271.64L1230.69 244.51" fill="none" stroke="#00857f" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="272.87" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=512 · -42.71% · length</title></circle>
+<circle cx="853.59" cy="381.75" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=1024 · -187.86% · full</title></circle>
+<circle cx="947.86" cy="352.63" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=2048 · -149.04% · full</title></circle>
+<circle cx="1042.14" cy="312.28" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=4096 · -95.24% · thin</title></circle>
+<circle cx="1136.41" cy="271.64" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=8192 · -41.07% · residual</title></circle>
+<circle cx="1230.69" cy="244.51" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=16384 · -4.91% · uniform</title></circle>
+<path d="M759.31 365.70L853.59 409.17L947.86 310.80L1042.14 267.48L1136.41 252.25L1230.69 243.98" fill="none" stroke="#d2882e" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="365.70" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=512 · -166.46% · full</title></circle>
+<circle cx="853.59" cy="409.17" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=1024 · -224.41% · full</title></circle>
+<circle cx="947.86" cy="310.80" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=2048 · -93.27% · full</title></circle>
+<circle cx="1042.14" cy="267.48" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=4096 · -35.53% · full</title></circle>
+<circle cx="1136.41" cy="252.25" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=8192 · -15.22% · uniform</title></circle>
+<circle cx="1230.69" cy="243.98" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=16384 · -4.19% · uniform</title></circle>
+<path d="M759.31 374.10L853.59 316.70L947.86 310.80L1042.14 281.09L1136.41 252.25L1230.69 243.98" fill="none" stroke="#c53d58" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="374.10" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=512 · -177.66% · full</title></circle>
+<circle cx="853.59" cy="316.70" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=1024 · -101.14% · full</title></circle>
+<circle cx="947.86" cy="310.80" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=2048 · -93.27% · full</title></circle>
+<circle cx="1042.14" cy="281.09" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=4096 · -53.67% · uniform</title></circle>
+<circle cx="1136.41" cy="252.25" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=8192 · -15.22% · uniform</title></circle>
+<circle cx="1230.69" cy="243.98" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=16384 · -4.19% · uniform</title></circle>
+<rect x="38" y="518" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="549" text-anchor="start">连续原文  ·  实际主矩阵 FLOPs</text>
+<path d="M116 778.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="782.0" text-anchor="end">-73.3%</text>
+<path d="M116 727.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="731.5" text-anchor="end">-53.3%</text>
+<path d="M116 677.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="681.0" text-anchor="end">-33.3%</text>
+<path d="M116 626.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="630.5" text-anchor="end">-13.3%</text>
+<path d="M116 576.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="580.0" text-anchor="end">6.7%</text>
+<path d="M116 592.8333333333334H610" stroke="#39484f" stroke-dasharray="4 4"/>
+<text class="axis" font-size="12" x="127.31297709923658" y="799" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="799" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="799" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="799" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="799" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="799" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="824" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 690.91" fill="none" stroke="#d2882e" stroke-width="2.5"/>
+<circle cx="127.31" cy="690.91" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=512 · -38.80% · fixed</title></circle>
+<path d="M127.31 693.24L221.59 760.60L315.86 761.17" fill="none" stroke="#c53d58" stroke-width="2.5"/>
+<circle cx="127.31" cy="693.24" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=512 · -39.72% · fixed</title></circle>
+<circle cx="221.59" cy="760.60" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=1024 · -66.37% · fixed</title></circle>
+<circle cx="315.86" cy="761.17" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=2048 · -66.59% · fixed</title></circle>
+<rect x="670" y="518" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="549" text-anchor="start">长程键值  ·  实际主矩阵 FLOPs</text>
+<path d="M748 778.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="782.0" text-anchor="end">-56.1%</text>
+<path d="M748 727.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="731.5" text-anchor="end">-40.8%</text>
+<path d="M748 677.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="681.0" text-anchor="end">-25.5%</text>
+<path d="M748 626.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="630.5" text-anchor="end">-10.2%</text>
+<path d="M748 576.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="580.0" text-anchor="end">5.1%</text>
+<path d="M748 592.8333333333334H1242" stroke="#39484f" stroke-dasharray="4 4"/>
+<text class="axis" font-size="12" x="759.3129770992366" y="799" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="799" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="799" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="799" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="799" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="799" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="824" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 675.54L853.59 675.51" fill="none" stroke="#244d79" stroke-width="2.5"/>
+<path d="M1042.14 629.99" fill="none" stroke="#244d79" stroke-width="2.5"/>
+<circle cx="759.31" cy="675.54" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=512 · -25.07% · effects</title></circle>
+<circle cx="853.59" cy="675.51" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=1024 · -25.06% · length</title></circle>
+<circle cx="1042.14" cy="629.99" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=4096 · -11.26% · flat</title></circle>
+<path d="M759.31 629.84L853.59 659.26L947.86 757.80L1042.14 759.91L1136.41 759.62L1230.69 594.39" fill="none" stroke="#00857f" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="629.84" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=512 · -11.22% · effects</title></circle>
+<circle cx="853.59" cy="659.26" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=1024 · -20.13% · effects</title></circle>
+<circle cx="947.86" cy="757.80" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=2048 · -50.00% · effects</title></circle>
+<circle cx="1042.14" cy="759.91" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=4096 · -50.64% · thin</title></circle>
+<circle cx="1136.41" cy="759.62" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=8192 · -50.55% · rr</title></circle>
+<circle cx="1230.69" cy="594.39" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=16384 · -0.47% · uniform</title></circle>
+<path d="M759.31 659.92L853.59 761.17L947.86 593.79L1042.14 593.60L1136.41 595.37L1230.69 594.38" fill="none" stroke="#d2882e" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="659.92" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=512 · -20.33% · ipw</title></circle>
+<circle cx="853.59" cy="761.17" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=1024 · -51.02% · uniform</title></circle>
+<circle cx="947.86" cy="593.79" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=2048 · -0.29% · flat</title></circle>
+<circle cx="1042.14" cy="593.60" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=4096 · -0.23% · thin</title></circle>
+<circle cx="1136.41" cy="595.37" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=8192 · -0.77% · uniform</title></circle>
+<circle cx="1230.69" cy="594.38" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=16384 · -0.47% · uniform</title></circle>
+<path d="M759.31 758.82L853.59 594.04L947.86 595.04L1042.14 595.07L1136.41 595.37L1230.69 594.38" fill="none" stroke="#c53d58" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="758.82" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=512 · -50.31% · rr</title></circle>
+<circle cx="853.59" cy="594.04" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=1024 · -0.37% · uniform</title></circle>
+<circle cx="947.86" cy="595.04" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=2048 · -0.67% · uniform</title></circle>
+<circle cx="1042.14" cy="595.07" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=4096 · -0.68% · uniform</title></circle>
+<circle cx="1136.41" cy="595.37" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=8192 · -0.77% · uniform</title></circle>
+<circle cx="1230.69" cy="594.38" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=16384 · -0.47% · uniform</title></circle>
+<rect x="38" y="870" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="901" text-anchor="start">连续原文  ·  稠密预算上限</text>
+<path d="M116 1130.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1134.0" text-anchor="end">-73.3%</text>
+<path d="M116 1079.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1083.5" text-anchor="end">-53.3%</text>
+<path d="M116 1029.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1033.0" text-anchor="end">-33.3%</text>
+<path d="M116 978.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="982.5" text-anchor="end">-13.3%</text>
+<path d="M116 928.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="932.0" text-anchor="end">6.7%</text>
+<path d="M116 944.8333333333333H610" stroke="#39484f" stroke-dasharray="4 4"/>
+<text class="axis" font-size="12" x="127.31297709923658" y="1151" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="1151" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="1151" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="1151" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="1151" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="1151" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="1176" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 1043.03" fill="none" stroke="#d2882e" stroke-width="2.5"/>
+<circle cx="127.31" cy="1043.03" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=512 · -38.89% · fixed</title></circle>
+<path d="M127.31 1045.83L221.59 1113.17L315.86 1113.17" fill="none" stroke="#c53d58" stroke-width="2.5"/>
+<circle cx="127.31" cy="1045.83" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=512 · -40.00% · fixed</title></circle>
+<circle cx="221.59" cy="1113.17" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=1024 · -66.67% · fixed</title></circle>
+<circle cx="315.86" cy="1113.17" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=2048 · -66.67% · fixed</title></circle>
+<rect x="670" y="870" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="901" text-anchor="start">长程键值  ·  稠密预算上限</text>
+<path d="M748 1130.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1134.0" text-anchor="end">-55.0%</text>
+<path d="M748 1079.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1083.5" text-anchor="end">-40.0%</text>
+<path d="M748 1029.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1033.0" text-anchor="end">-25.0%</text>
+<path d="M748 978.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="982.5" text-anchor="end">-10.0%</text>
+<path d="M748 928.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="932.0" text-anchor="end">5.0%</text>
+<path d="M748 944.8333333333334H1242" stroke="#39484f" stroke-dasharray="4 4"/>
+<text class="axis" font-size="12" x="759.3129770992366" y="1151" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="1151" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="1151" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="1151" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="1151" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="1151" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="1176" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 1029.00L853.59 1029.00" fill="none" stroke="#244d79" stroke-width="2.5"/>
+<path d="M1042.14 982.24" fill="none" stroke="#244d79" stroke-width="2.5"/>
+<circle cx="759.31" cy="1029.00" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=512 · -25.00% · effects</title></circle>
+<circle cx="853.59" cy="1029.00" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=1024 · -25.00% · length</title></circle>
+<circle cx="1042.14" cy="982.24" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=4096 · -11.11% · flat</title></circle>
+<path d="M759.31 982.24L853.59 1012.17L947.86 1113.17L1042.14 1113.17L1136.41 1113.17L1230.69 944.83" fill="none" stroke="#00857f" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="982.24" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=512 · -11.11% · effects</title></circle>
+<circle cx="853.59" cy="1012.17" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=1024 · -20.00% · ipw</title></circle>
+<circle cx="947.86" cy="1113.17" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=2048 · -50.00% · effects</title></circle>
+<circle cx="1042.14" cy="1113.17" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=4096 · -50.00% · thin</title></circle>
+<circle cx="1136.41" cy="1113.17" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=8192 · -50.00% · rr</title></circle>
+<circle cx="1230.69" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=16384 · 0.00% · thin</title></circle>
+<path d="M759.31 1012.17L853.59 1113.17L947.86 944.83L1042.14 944.83L1136.41 944.83L1230.69 944.83" fill="none" stroke="#d2882e" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="1012.17" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=512 · -20.00% · thin</title></circle>
+<circle cx="853.59" cy="1113.17" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=1024 · -50.00% · thin</title></circle>
+<circle cx="947.86" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=2048 · 0.00% · length</title></circle>
+<circle cx="1042.14" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=4096 · 0.00% · thin</title></circle>
+<circle cx="1136.41" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=8192 · 0.00% · thin</title></circle>
+<circle cx="1230.69" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=16384 · 0.00% · thin</title></circle>
+<path d="M759.31 1113.17L853.59 944.83L947.86 944.83L1042.14 944.83L1136.41 944.83L1230.69 944.83" fill="none" stroke="#c53d58" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.17" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=512 · -50.00% · length</title></circle>
+<circle cx="853.59" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=1024 · 0.00% · thin</title></circle>
+<circle cx="947.86" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=2048 · 0.00% · thin</title></circle>
+<circle cx="1042.14" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=4096 · 0.00% · thin</title></circle>
+<circle cx="1136.41" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=8192 · 0.00% · thin</title></circle>
+<circle cx="1230.69" cy="944.83" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=16384 · 0.00% · thin</title></circle>
+<rect x="38" y="1222" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="1253" text-anchor="start">连续原文  ·  实际已付词元</text>
+<path d="M116 1482.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1486.0" text-anchor="end">-67.3%</text>
+<path d="M116 1431.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1435.5" text-anchor="end">-48.9%</text>
+<path d="M116 1381.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1385.0" text-anchor="end">-30.6%</text>
+<path d="M116 1330.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1334.5" text-anchor="end">-12.2%</text>
+<path d="M116 1280.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1284.0" text-anchor="end">6.1%</text>
+<path d="M116 1296.8333333333333H610" stroke="#39484f" stroke-dasharray="4 4"/>
+<text class="axis" font-size="12" x="127.31297709923658" y="1503" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="1503" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="1503" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="1503" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="1503" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="1503" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="1528" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 1374.65" fill="none" stroke="#d2882e" stroke-width="2.5"/>
+<circle cx="127.31" cy="1374.65" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=512 · -28.27% · effects</title></circle>
+<path d="M127.31 1372.29L221.59 1444.45L315.86 1465.17" fill="none" stroke="#c53d58" stroke-width="2.5"/>
+<circle cx="127.31" cy="1372.29" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=512 · -27.41% · fixed</title></circle>
+<circle cx="221.59" cy="1444.45" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=1024 · -53.63% · fixed</title></circle>
+<circle cx="315.86" cy="1465.17" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=2048 · -61.15% · flat</title></circle>
+<rect x="670" y="1222" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="1253" text-anchor="start">长程键值  ·  实际已付词元</text>
+<path d="M748 1482.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1486.0" text-anchor="end">-69.9%</text>
+<path d="M748 1431.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1435.5" text-anchor="end">-50.9%</text>
+<path d="M748 1381.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1385.0" text-anchor="end">-31.8%</text>
+<path d="M748 1330.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1334.5" text-anchor="end">-12.7%</text>
+<path d="M748 1280.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1284.0" text-anchor="end">6.4%</text>
+<path d="M748 1296.8333333333333H1242" stroke="#39484f" stroke-dasharray="4 4"/>
+<text class="axis" font-size="12" x="759.3129770992366" y="1503" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="1503" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="1503" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="1503" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="1503" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="1503" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="1528" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 1349.03L853.59 1370.94" fill="none" stroke="#244d79" stroke-width="2.5"/>
+<path d="M1042.14 1337.91" fill="none" stroke="#244d79" stroke-width="2.5"/>
+<circle cx="759.31" cy="1349.03" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=512 · -19.71% · effects</title></circle>
+<circle cx="853.59" cy="1370.94" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=1024 · -27.99% · length</title></circle>
+<circle cx="1042.14" cy="1337.91" r="4.1" stroke="white" stroke-width=".9" fill="#244d79"><title>0% · L=4096 · -15.52% · flat</title></circle>
+<path d="M759.31 1315.03L853.59 1358.93L947.86 1344.67L1042.14 1465.17L1136.41 1415.17L1230.69 1332.98" fill="none" stroke="#00857f" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="1315.03" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=512 · -6.87% · length</title></circle>
+<circle cx="853.59" cy="1358.93" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=1024 · -23.45% · ipw</title></circle>
+<circle cx="947.86" cy="1344.67" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=2048 · -18.07% · effects</title></circle>
+<circle cx="1042.14" cy="1465.17" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=4096 · -63.58% · thin</title></circle>
+<circle cx="1136.41" cy="1415.17" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=8192 · -44.70% · residual</title></circle>
+<circle cx="1230.69" cy="1332.98" r="4.1" stroke="white" stroke-width=".9" fill="#00857f"><title>1% · L=16384 · -13.65% · uniform</title></circle>
+<path d="M759.31 1387.20L853.59 1462.66L947.86 1297.43L1042.14 1313.99L1136.41 1331.84L1230.69 1325.81" fill="none" stroke="#d2882e" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="1387.20" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=512 · -34.13% · thin</title></circle>
+<circle cx="853.59" cy="1462.66" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=1024 · -62.64% · uniform</title></circle>
+<circle cx="947.86" cy="1297.43" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=2048 · -0.22% · flat</title></circle>
+<circle cx="1042.14" cy="1313.99" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=4096 · -6.48% · thin</title></circle>
+<circle cx="1136.41" cy="1331.84" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=8192 · -13.22% · uniform</title></circle>
+<circle cx="1230.69" cy="1325.81" r="4.1" stroke="white" stroke-width=".9" fill="#d2882e"><title>3% · L=16384 · -10.95% · uniform</title></circle>
+<path d="M759.31 1446.80L853.59 1314.20L947.86 1315.91L1042.14 1315.39L1136.41 1331.84L1230.69 1325.81" fill="none" stroke="#c53d58" stroke-width="2.5" opacity=".92"/>
+<circle cx="759.31" cy="1446.80" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=512 · -56.64% · length</title></circle>
+<circle cx="853.59" cy="1314.20" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=1024 · -6.56% · uniform</title></circle>
+<circle cx="947.86" cy="1315.91" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=2048 · -7.20% · uniform</title></circle>
+<circle cx="1042.14" cy="1315.39" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=4096 · -7.01% · uniform</title></circle>
+<circle cx="1136.41" cy="1331.84" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=8192 · -13.22% · uniform</title></circle>
+<circle cx="1230.69" cy="1325.81" r="4.1" stroke="white" stroke-width=".9" fill="#c53d58"><title>5% · L=16384 · -10.95% · uniform</title></circle>
+<text class="s" font-size="13" x="44" y="1596" text-anchor="start">Context Length Scaling    /    单卡 FP32    /    点估计，完整区间及适用条件见结果表</text>
+</svg>

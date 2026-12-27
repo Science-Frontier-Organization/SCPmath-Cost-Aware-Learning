@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="812" viewBox="0 0 1160 812" role="img" aria-labelledby="title"><title id="title">人工总体的梯度误差和独立训练的困惑度</title>
+<rect x="0" y="0" width="1160" height="812" rx="0" fill="#faf9f6"/>
+<text x="40" y="54" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700">费用长尾能让截断获益，训练质量仍须独立测量</text>
+<text x="40" y="92" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">01    合成总体  ·  同预算梯度均方误差降幅</text>
+<text x="40" y="124" text-anchor="start" fill="#435760" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400">基准 40,960，残差份额 0.8，含先导费。绿色表示优于已知方差的连续完整分配。</text>
+<text x="275" y="167" text-anchor="middle" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400">E  正相关</text>
+<text x="460" y="167" text-anchor="middle" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400">F  负相关</text>
+<text x="645" y="167" text-anchor="middle" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400">G  相同</text>
+<text x="830" y="167" text-anchor="middle" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400">H  贵层占 90%</text>
+<text x="1015" y="167" text-anchor="middle" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400">I  贵层占 0.01%</text>
+<text x="40" y="208" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">A  近均匀</text>
+<rect x="187" y="178" width="176" height="44" rx="6" fill="#f6e3d9"/>
+<text x="275" y="208" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-0.030%</text>
+<rect x="372" y="178" width="176" height="44" rx="6" fill="#f6e3d9"/>
+<text x="460" y="208" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-0.030%</text>
+<rect x="557" y="178" width="176" height="44" rx="6" fill="#f6e3d9"/>
+<text x="645" y="208" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-0.030%</text>
+<rect x="742" y="178" width="176" height="44" rx="6" fill="#f6e3d9"/>
+<text x="830" y="208" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-0.026%</text>
+<rect x="927" y="178" width="176" height="44" rx="6" fill="#f6e3d9"/>
+<text x="1015" y="208" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-0.069%</text>
+<text x="40" y="258" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">B  轻长尾</text>
+<rect x="187" y="228" width="176" height="44" rx="6" fill="#d6eee5"/>
+<text x="275" y="258" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+0.729%</text>
+<rect x="372" y="228" width="176" height="44" rx="6" fill="#d6eee5"/>
+<text x="460" y="258" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+0.074%</text>
+<rect x="557" y="228" width="176" height="44" rx="6" fill="#d6eee5"/>
+<text x="645" y="258" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+0.307%</text>
+<rect x="742" y="228" width="176" height="44" rx="6" fill="#8aceb9"/>
+<text x="830" y="258" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+2.062%</text>
+<rect x="927" y="228" width="176" height="44" rx="6" fill="#f6e3d9"/>
+<text x="1015" y="258" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-0.140%</text>
+<text x="40" y="308" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">C  中长尾</text>
+<rect x="187" y="278" width="176" height="44" rx="6" fill="#8aceb9"/>
+<text x="275" y="308" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+2.567%</text>
+<rect x="372" y="278" width="176" height="44" rx="6" fill="#d6eee5"/>
+<text x="460" y="308" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+0.334%</text>
+<rect x="557" y="278" width="176" height="44" rx="6" fill="#d6eee5"/>
+<text x="645" y="308" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+1.268%</text>
+<rect x="742" y="278" width="176" height="44" rx="6" fill="#186959"/>
+<text x="830" y="308" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+5.795%</text>
+<rect x="927" y="278" width="176" height="44" rx="6" fill="#f6e3d9"/>
+<text x="1015" y="308" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-0.335%</text>
+<text x="40" y="358" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">D  极长尾</text>
+<rect x="187" y="328" width="176" height="44" rx="6" fill="#186959"/>
+<text x="275" y="358" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+5.265%</text>
+<rect x="372" y="328" width="176" height="44" rx="6" fill="#f4b097"/>
+<text x="460" y="358" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-0.794%</text>
+<rect x="557" y="328" width="176" height="44" rx="6" fill="#8aceb9"/>
+<text x="645" y="358" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+2.342%</text>
+<rect x="742" y="328" width="176" height="44" rx="6" fill="#186959"/>
+<text x="830" y="358" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">+11.235%</text>
+<rect x="927" y="328" width="176" height="44" rx="6" fill="#f4b097"/>
+<text x="1015" y="358" text-anchor="middle" fill="#173544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">-4.600%</text>
+<text x="40" y="411" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="600">02    独立训练  ·  4,096 个块的上限，64 位置上下文</text>
+<text x="40" y="443" text-anchor="start" fill="#435760" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400">24 个配对种子。困惑度越低越好，横条从零开始。右列是相对开发集选定对手的五项最大退化点估计。</text>
+<text x="40" y="485" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600">训练方法</text>
+<text x="252" y="485" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600">总体困惑度</text>
+<text x="857" y="485" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600">困难子集</text>
+<text x="1103" y="485" text-anchor="end" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600">最大退化</text>
+<text x="40" y="523" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">随机访问单块</text>
+<rect x="252" y="500" width="480" height="28" rx="6" fill="#e7ebeb"/>
+<rect x="252" y="500" width="339.5960424349674" height="28" rx="6" fill="#196d60"/>
+<text x="752" y="523" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">7.782</text>
+<text x="857" y="523" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">9.081</text>
+<text x="1103" y="523" text-anchor="end" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">参照</text>
+<text x="40" y="568" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">直接缩批</text>
+<rect x="252" y="545" width="480" height="28" rx="6" fill="#e7ebeb"/>
+<rect x="252" y="545" width="391.10904414711473" height="28" rx="6" fill="#8199ac"/>
+<text x="752" y="568" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">8.963</text>
+<text x="857" y="568" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">10.620</text>
+<text x="1103" y="568" text-anchor="end" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">+16.95%</text>
+<text x="40" y="613" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">自动残差</text>
+<rect x="252" y="590" width="480" height="28" rx="6" fill="#e7ebeb"/>
+<rect x="252" y="590" width="425.39039936101545" height="28" rx="6" fill="#b25736"/>
+<text x="752" y="613" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">9.749</text>
+<text x="857" y="613" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">11.514</text>
+<text x="1103" y="613" text-anchor="end" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">+26.80%</text>
+<text x="40" y="658" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">完整训练</text>
+<rect x="252" y="635" width="480" height="28" rx="6" fill="#e7ebeb"/>
+<rect x="252" y="635" width="433.14264225451427" height="28" rx="6" fill="#8199ac"/>
+<text x="752" y="658" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">9.926</text>
+<text x="857" y="658" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">11.737</text>
+<text x="1103" y="658" text-anchor="end" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">+29.25%</text>
+<text x="40" y="703" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">减少步数</text>
+<rect x="252" y="680" width="480" height="28" rx="6" fill="#e7ebeb"/>
+<rect x="252" y="680" width="456.9425002104345" height="28" rx="6" fill="#8199ac"/>
+<text x="752" y="703" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">10.472</text>
+<text x="857" y="703" text-anchor="start" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">12.417</text>
+<text x="1103" y="703" text-anchor="end" fill="#182c3b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">+36.75%</text>
+<text x="40" y="758" text-anchor="start" fill="#435760" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400">两图的纵向任务、对手和指标不同。下图尚无同时置信上界，不能据此认定非劣效或等质量节省。</text>
+<text x="40" y="787" text-anchor="start" fill="#526572" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400">来源   results/stage/static/slice80.csv   ·   local_audit/lm_fixed4096.csv</text>
+</svg>

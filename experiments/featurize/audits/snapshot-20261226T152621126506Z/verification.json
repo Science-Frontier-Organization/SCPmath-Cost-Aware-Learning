@@ -1,0 +1,114 @@
+{
+  "claims": 705,
+  "counts_by_source": {
+    "calibration/confirm": 126,
+    "calibration/develop": 42,
+    "causal/tune": 681,
+    "effects/tune": 250,
+    "lm/confirm": 312,
+    "lm/tune": 702,
+    "marginal/tune": 184
+  },
+  "direct_receipts": {
+    "copied": 325,
+    "errors": [],
+    "unmatched": []
+  },
+  "experiment_end": "2026-12-26T15:26:14.338057+00:00",
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "mirror_audits": [
+    {
+      "audit": 186,
+      "mismatches": [],
+      "utc": "2026-12-26T14:59:38.369759+00:00"
+    },
+    {
+      "audit": 839,
+      "mismatches": [],
+      "utc": "2026-12-26T15:14:20.724097+00:00"
+    }
+  ],
+  "mirror_retries": [],
+  "mode": "snapshot",
+  "multiple_claims": {},
+  "open": [
+    "causal/tune/flat-34-1803",
+    "causal/tune/anchor-13-1802",
+    "causal/tune/flat-00-1801",
+    "effects/tune/effects_full-42-1803",
+    "causal/tune/joint-20-1803",
+    "causal/tune/raw-32-1801",
+    "causal/tune/flat-44-1801",
+    "causal/tune/fixed-18-1801"
+  ],
+  "phases": {},
+  "post_seal_files": [],
+  "received_files": 1458,
+  "seconds_to_local_p95": 53.39402914047241,
+  "ssd_channel": {
+    "copied": 415,
+    "errors": [],
+    "max_s": 2.223935842514038,
+    "median_s": 1.3377022743225098,
+    "unmatched": []
+  },
+  "utc": "2026-12-26T15:26:21.118694+00:00",
+  "verified": {
+    "active_workers": 8,
+    "arrival_delay_s_vs_receipt": {
+      "max": 74.871,
+      "mean": 8.722,
+      "median": 2.152,
+      "min": 0.729
+    },
+    "attempt_errors": 0,
+    "checked_sha256_and_crc": true,
+    "completed_pairs": 695,
+    "elapsed_s": 1783.93,
+    "gpu_MiB": {
+      "max": 9485.0,
+      "mean": 9295.264,
+      "median": 9449.0,
+      "min": 1.0
+    },
+    "gpu_power_W": {
+      "max": 187.83,
+      "mean": 137.775,
+      "median": 136.33,
+      "min": 26.03
+    },
+    "gpu_utilization": {
+      "max": 99.0,
+      "mean": 94.234,
+      "median": 99.0,
+      "min": 0.0
+    },
+    "host_cpu": {
+      "max": 55.116,
+      "mean": 47.318,
+      "median": 49.992,
+      "min": 0.124
+    },
+    "last_heartbeat_s": 11.67,
+    "recent_counts": {
+      "60": 27,
+      "180": 77,
+      "300": 128,
+      "600": 258
+    },
+    "stages": {
+      "causal/tune": 601,
+      "effects/tune": 25,
+      "marginal/tune": 69
+    },
+    "tag": "r1",
+    "total_formal_old_plus_new": 2992,
+    "tune_per_active_hour": 1402.5,
+    "unmatched_npz": [],
+    "unmatched_receipt": [],
+    "unverified_confirm": 408,
+    "unverified_tune": 350,
+    "utc": "2026-12-26T15:26:18.264246+00:00"
+  },
+  "verified_events": 697
+}

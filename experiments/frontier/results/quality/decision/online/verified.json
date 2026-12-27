@@ -1,0 +1,9 @@
+{
+  "source": "968698130f160c4cb08398b05bec52cbc01093bef2304cfc3c704bf917317e09",
+  "protocol": "b7bcbd54383373a85888bbe3472217579a78aa39cfb5666ccda449d68c27b90b",
+  "checks": 1037340,
+  "states": 518670,
+  "latent_sums": 4473,
+  "original_costs": 540,
+  "max_error": "3E-55"
+}

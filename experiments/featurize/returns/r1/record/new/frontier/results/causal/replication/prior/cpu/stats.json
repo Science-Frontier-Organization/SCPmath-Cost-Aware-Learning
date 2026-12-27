@@ -1,0 +1,23 @@
+{
+  "critical": {
+    "seed": 68194,
+    "B": 16000,
+    "all": 2.7386555767198364,
+    "time": 2.467652994192784,
+    "operations": 2.651736314177013,
+    "mse": 2.1561225121036722
+  },
+  "checks": 96,
+  "source": "1af0dfd9052d7c9b4dacdeebf050f2721902b0fd5003c652a3a1096cbaa11c05",
+  "replay": {
+    "source": "1af0dfd9052d7c9b4dacdeebf050f2721902b0fd5003c652a3a1096cbaa11c05",
+    "raw": "80259aa9868180a0fb674fa107e27edcc3714133f13c77a8aeaee1bafad494ac",
+    "expected": "d7b173f0afba599d5109069d9cb06de888c7d7138dbc7f8f1f1003fe57c9a52d"
+  },
+  "census_error": 7.199627251998372e-07,
+  "dev_seconds": {
+    "prior": 179.12167697500263,
+    "equal": 193.97320153200417
+  },
+  "paired": "e0299697db1792b41673da4743f0b3c6e6cf40beda8937e728d0cacd63730952"
+}

@@ -1,0 +1,54 @@
+{
+  "adapter": "Python imports, shared model/score/update/run bindings and original entry-point signatures only",
+  "checks": [
+    "test_code",
+    "test_estimate",
+    "test_no_authority",
+    "test_offline_cli",
+    "test_partition",
+    "test_paths",
+    "test_receipts",
+    "test_resume_and_stop",
+    "test_seal",
+    "test_shell_files",
+    "test_write_once",
+    "test_zip_crc_and_sha"
+  ],
+  "cloud_access": "NONE",
+  "formal_jobs_started": 0,
+  "gpu_parity": "NOT RUN",
+  "linux_install": "NOT RUN",
+  "local_gpu": [],
+  "local_os": "Windows-11-10.0.26300-SP0",
+  "pass_count": 12,
+  "protocols": {
+    "calibration": "locked",
+    "development512": "protocols only",
+    "held_out": "not loaded",
+    "locked64": true,
+    "prior": "guarded"
+  },
+  "scope": "Metadata and file checks. No upload, credentials, GPU computation, training or test2 scoring.",
+  "shutdown": {
+    "exit_0": 10,
+    "sentinels_cleared": 253
+  },
+  "source": {
+    "bytes": 1013137643,
+    "completed": 2297,
+    "confirm": 408,
+    "files": 2855,
+    "tuning": 1045,
+    "verified": true
+  },
+  "table_copies": [
+    "lm_fixed4096.csv"
+  ],
+  "torch_cuda": null,
+  "utc": "2026-12-26T10:03:53.064882+00:00",
+  "versions": {
+    "numpy": "2.3.5",
+    "sentencepiece": "0.2.3",
+    "torch": "2.16.0+cpu"
+  }
+}

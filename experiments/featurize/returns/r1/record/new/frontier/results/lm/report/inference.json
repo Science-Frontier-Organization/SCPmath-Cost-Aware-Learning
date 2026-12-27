@@ -1,0 +1,24 @@
+{
+  "all": 4.148512301185548,
+  "same_main_all": 3.6277525190092677,
+  "primary": 2.483213624409195,
+  "levels": 3.2482816794704696,
+  "comparisons": 1105,
+  "exact_hypotheses": 8448,
+  "bootstrap": 6000,
+  "main": 4096,
+  "references": [
+    "iid",
+    "full",
+    "thin"
+  ],
+  "locked": "2b0604298c7d5f0cf500785497468f104945c3e85704b88bfc4af4bf9caa3258",
+  "seed": 8099391,
+  "n": 24,
+  "test": 1536,
+  "long": 277,
+  "hard": 388,
+  "all_tokens": 661710,
+  "initial_ppl": 65.65269892578232,
+  "initial_accuracy": 0.1628240768429047
+}

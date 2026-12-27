@@ -1,0 +1,12 @@
+{
+  "n": 2048,
+  "seed": 911206,
+  "arms": 40,
+  "source": "475af7c2eab1ae546336bd25a4415786740997a148614a8d9153fc26ec2ad2aa",
+  "draws": "d4ac46e3a7d041a1881b5a29beb0b193ceb15fa758ad21b52cd84accef8c540d",
+  "previous": "9e4cf750933f5290c84b0a117373b28d006aa8d1dbefeca71f3c7bff1298f0ee",
+  "step": 4096,
+  "count": 169152,
+  "spec": "4fe6149663daba83746ca7793d540dd8260a9a962442dc1faad1ca70709c373e",
+  "program": "3f6b3d4044db327c45b146306f284a4817f1b86763ff024cac7fb17b0159aa5c"
+}

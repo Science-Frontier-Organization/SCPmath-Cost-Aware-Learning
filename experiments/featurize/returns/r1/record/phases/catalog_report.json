@@ -1,0 +1,52 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/causal/replication/timing/ratios.csv": [
+      11384,
+      "673a6968223ed8a1ea9f338f20d8120a02cfc324b63b41e3da78f38bf81d0b8e"
+    ],
+    "results/causal/replication/timing/stats.json": [
+      1124,
+      "46869d237fe44e27e8b82b820dace735cf78e2fe4765024510b687ef532951c0"
+    ],
+    "results/causal/replication/timing/summary.csv": [
+      3137,
+      "9f6db0553f58892f77b2ffba842bb3f79ae1838552e313f3aae1e604828adfda"
+    ],
+    "results/causal/replication/timing/validated.csv": [
+      35970,
+      "90e544af3522c73c930d4f8dc4894e7f92ba2f903970d1ca60b029a35840eada"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "catalog_report",
+  "seconds": 1.8779145129992685,
+  "utc": "2026-12-26T21:05:15.273713+00:00"
+}

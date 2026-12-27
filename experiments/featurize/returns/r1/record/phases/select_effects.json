@@ -1,0 +1,20 @@
+{
+  "elapsed_s": 2.228408176999892,
+  "files": {
+    "results/causal/effects/locked.json": [
+      356,
+      "88bc9d72d2b1d260e28e1d5dc043ff6b5d1a93d52c2645e8186388127151f276"
+    ],
+    "results/causal/effects/tuning.csv": [
+      27452,
+      "6e413f28a2f4db4d67bffc51dc24a33907481a1c5c0b686d1b152b951614baf3"
+    ],
+    "results/causal/effects/tuning_by_seed.csv": [
+      96259,
+      "560b010eeb08ac2dec8aa0812202ffe0dc99765a370afea5cd39a05ab5d443d9"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "phase": "select_effects",
+  "utc": "2026-12-26T15:39:48.316334+00:00"
+}

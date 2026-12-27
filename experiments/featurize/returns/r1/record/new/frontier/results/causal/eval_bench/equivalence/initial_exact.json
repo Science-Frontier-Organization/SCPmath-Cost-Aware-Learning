@@ -1,0 +1,23 @@
+{
+  "deps": {
+    "confirm_all.py": "a2d1168b1590165b8ff0d45f10d8d6878d18259b5751cd89e4d961fc4fa47144",
+    "score_exact.py": "b440b41e55dcead06ca665c565d937ae3d56af0431ba37a87f267b904916f409",
+    "causal_train.py": "5b8cafec65d12f14c808a07f254f28f8f74ff58054da6ab5f1349bfb144c9c25",
+    "effects_train.py": "5c48e97f02f4566c72ccc4cf013fd139b9fe163297192dd006e74dbf7c3c7bc7",
+    "marginal_train.py": "e4b874c03184a42f7d73848b3b677e99991fc49058e6996438eb26125010a26f",
+    "results/causal/eval_bench/equivalence/preferred.json": "134839e5279837521971b86b923881b56232568bf1296955c12ebbfb88580d74",
+    "results/causal/initial_test2.npy": "0dda75880c3bb4525a993e288294bedaef94de25540a3b634683b286baa54bd2",
+    "results/causal/locked.json": "7e73b692aaf13674d90b8fe208d6aedf420d7d222003b62810013913a53eca54",
+    "results/causal/effects/locked.json": "88bc9d72d2b1d260e28e1d5dc043ff6b5d1a93d52c2645e8186388127151f276",
+    "results/causal/marginal/locked.json": "d661b14a9f42e1d9a6722c92af1fed8490d20a9fb20269774af67ec86a6d8b93"
+  },
+  "chosen": 1,
+  "size": [
+    2048,
+    4
+  ],
+  "jobs": 408,
+  "seconds": 30.583372871999927,
+  "unequal": 0,
+  "max_diff": 0.0
+}

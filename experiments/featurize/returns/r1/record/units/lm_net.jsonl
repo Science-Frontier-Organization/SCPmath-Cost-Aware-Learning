@@ -1,0 +1,7 @@
+{"key": "results/lm/report/evidence/primary.csv", "value": [3447, "a103b460f9a599400c8d0bad85da9005509a4c85a7cf4bdf3aa67a62cf6ee1a9"], "utc": "2026-12-26T21:04:25.318730+00:00", "phase": "lm_net"}
+{"key": "results/lm/report/evidence/quality.csv", "value": [98443, "f47103772b3a5388780de8334bdfadb8894bdcd3397755732e0cec28aa69361a"], "utc": "2026-12-26T21:04:25.330433+00:00", "phase": "lm_net"}
+{"key": "results/lm/report/evidence/prices.csv", "value": [66543, "a976267bbd0c936941f0802210ee55b9288f1f9b6f3cf5170af448887d3a14fc"], "utc": "2026-12-26T21:04:25.343875+00:00", "phase": "lm_net"}
+{"key": "results/lm/report/evidence/comparison.csv", "value": [816400, "6be1432387ffb8ecc06598ecdd96a1c3f763e024d9862e50913d882aa210092e"], "utc": "2026-12-26T21:04:25.392412+00:00", "phase": "lm_net"}
+{"key": "results/lm/report/evidence/cost.csv", "value": [53636, "84b339b5b839eb8d9fdc8b0222a78abb01e5393a01f8c801ce33fc68caf270ba"], "utc": "2026-12-26T21:04:25.404331+00:00", "phase": "lm_net"}
+{"key": "results/lm/report/evidence/net.csv", "value": [88285, "784ffe1b62f0757df80f505f111ecb1e8ae18456e276c09a17f4e646a2ac8c85"], "utc": "2026-12-26T21:04:25.415661+00:00", "phase": "lm_net"}
+{"key": "results/lm/report/evidence/summary.json", "value": [1972, "f47d559e34ff8ab52268d50e63c13d1fbe420a141c859db57bd0fb0a1ac56c73"], "utc": "2026-12-26T21:04:25.448305+00:00", "phase": "lm_net"}

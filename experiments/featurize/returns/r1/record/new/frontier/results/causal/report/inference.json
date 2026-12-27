@@ -1,0 +1,40 @@
+{
+  "all": 4.183134448471449,
+  "same_main_all": 3.650739067341963,
+  "primary": 2.4753519090761875,
+  "levels": 3.2541625072381097,
+  "comparisons": 1625,
+  "exact_hypotheses": 12448,
+  "bootstrap": 6000,
+  "main": 4096,
+  "references": [
+    "fixed",
+    "length",
+    "uniform",
+    "full"
+  ],
+  "pool": [
+    "uniform",
+    "length",
+    "history",
+    "fixed",
+    "flat",
+    "rr",
+    "anchor",
+    "raw",
+    "full",
+    "few"
+  ],
+  "aliases": {
+    "thin": "uniform"
+  },
+  "locked": "7e73b692aaf13674d90b8fe208d6aedf420d7d222003b62810013913a53eca54",
+  "seed": 6518560,
+  "n": 24,
+  "test": 2048,
+  "long": 366,
+  "hard": 520,
+  "all_tokens": 884447,
+  "initial_ppl": 56.48983817617847,
+  "initial_accuracy": 0.18136012524701073
+}

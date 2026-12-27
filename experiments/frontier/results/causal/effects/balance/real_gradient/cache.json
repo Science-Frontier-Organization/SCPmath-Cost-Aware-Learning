@@ -1,0 +1,10 @@
+{
+  "name": "causal_blocks.f32",
+  "sha256": "7eae6111100a13562f12e76570508c6a5252dc42c0b8570f514309f5d8370bf8",
+  "byte_count": 7507642368,
+  "shape": [
+    11096,
+    169152
+  ],
+  "dtype": "little endian float32"
+}

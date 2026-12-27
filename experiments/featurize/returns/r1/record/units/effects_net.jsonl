@@ -1,0 +1,7 @@
+{"key": "results/causal/effects/report/evidence/primary.csv", "value": [3032, "619afc298a1e95172b8290d06e4b725928e7c3192358bce19939f769623cfe95"], "utc": "2026-12-26T21:04:31.382209+00:00", "phase": "effects_net"}
+{"key": "results/causal/effects/report/evidence/quality.csv", "value": [184113, "5089b2e76759d9e0cf3f00d15d7e21028173cfec299af206c7d3684ce3d62a2c"], "utc": "2026-12-26T21:04:31.400497+00:00", "phase": "effects_net"}
+{"key": "results/causal/effects/report/evidence/prices.csv", "value": [90752, "5ca7bcebfdeb78aa6cae79f92719c5bbb0e4bfcf23c8c101a856a973575895af"], "utc": "2026-12-26T21:04:31.413308+00:00", "phase": "effects_net"}
+{"key": "results/causal/effects/report/evidence/comparison.csv", "value": [1549446, "6ac2bf3bfa305eb8a3ff341f173eaf0dde998e32be8a79fafdcbd2c7bd5fd7ff"], "utc": "2026-12-26T21:04:31.494009+00:00", "phase": "effects_net"}
+{"key": "results/causal/effects/report/evidence/cost.csv", "value": [120886, "e5af5d2d38cd85ca25be185ac48279bd4bac89360b53f937ae58e5419d394e66"], "utc": "2026-12-26T21:04:31.509232+00:00", "phase": "effects_net"}
+{"key": "results/causal/effects/report/evidence/net.csv", "value": [245126, "36be28809986fd3830ad3a1799c3979b97e1fa01e3526c10dbf387c7a166bedf"], "utc": "2026-12-26T21:04:31.529657+00:00", "phase": "effects_net"}
+{"key": "results/causal/effects/report/evidence/summary.json", "value": [2290, "e88933ac50c4b73b096d3395b3f371677a7405018fa18e93f757f728a0906eda"], "utc": "2026-12-26T21:04:31.572584+00:00", "phase": "effects_net"}

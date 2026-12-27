@@ -1,0 +1,17 @@
+{
+  "n": 2048,
+  "seed": 911206,
+  "arms": 140,
+  "models": [
+    "uniform",
+    "length05",
+    "length085",
+    "effects_full_512",
+    "effects_512"
+  ],
+  "cols": 169152,
+  "step": 4096,
+  "source": "58f73d14f85c64235b53a1556758e92248b7d73d7235290775f4a9a33abf54f9",
+  "draws": "9e4cf750933f5290c84b0a117373b28d006aa8d1dbefeca71f3c7bff1298f0ee",
+  "spec": "1bfc6ecb6f413fab91afc2920c1a9b6d7d1a197f653eee0acf29c9fd692ed33d"
+}

@@ -1,0 +1,40 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/calibration/features/test2.npz": [
+      16176828,
+      "2cad94dade5bb0070076e783d33d6acfd3cdfb44c54d91a42860c25a86aded2f"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "cal_features",
+  "seconds": 1.4163658150000629,
+  "utc": "2026-12-26T16:50:38.051509+00:00"
+}

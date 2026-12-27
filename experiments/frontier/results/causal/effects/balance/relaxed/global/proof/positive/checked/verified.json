@@ -1,0 +1,20 @@
+{
+  "items": 12,
+  "signs": [
+    "nonnegative",
+    "nonnegative",
+    "nonnegative",
+    "nonnegative",
+    "nonnegative",
+    "nonnegative",
+    "nonnegative",
+    "nonnegative",
+    "nonnegative",
+    "negative",
+    "nonnegative",
+    "nonnegative"
+  ],
+  "input": "c3b2bf8be038da8f09e14ec6fcb328b3349fde360f7b78c352584febfd6786c5",
+  "verifier": "b8869799d431a96c6c049f539b7997394252f174d5a59f7995220ca473721adc",
+  "kernel": "3590a13489a014cd0bae92d418dbaf7c48a1ba68d060a96a0a9193f8855c070a"
+}

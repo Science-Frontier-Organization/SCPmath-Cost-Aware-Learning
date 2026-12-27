@@ -1,0 +1,11 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+  "libs": {
+    "torch": "2.16.0+cpu",
+    "numpy": "2.3.5",
+    "sentencepiece": "0.2.3"
+  },
+  "cpu": "AMD Ryzen 7 255",
+  "threads": 1
+}

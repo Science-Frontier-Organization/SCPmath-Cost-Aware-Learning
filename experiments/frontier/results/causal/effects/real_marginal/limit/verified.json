@@ -1,0 +1,15 @@
+{
+  "rows": 4501,
+  "worst": {
+    "feasibility": 1.9984014443252818e-14,
+    "signed": 3.552713678800501e-14,
+    "nonnegative": 2.220446049250313e-16,
+    "norm": 5.395683899678261e-14,
+    "matches": 3.3306690738754696e-16,
+    "drift": 5.0463701317671195e-06,
+    "gap": 1.331158046014025e-07,
+    "max_coef": 293.3716554703297
+  },
+  "input": "06643b88e6397af5d093aa72cffc9f5b9afae38913c9d57a6f8b195aaf5fb501",
+  "program": "fb1faa6edb3fc3cfe08de2cb9062207b51605b571f2b0b14eab97296cbc4aaae"
+}

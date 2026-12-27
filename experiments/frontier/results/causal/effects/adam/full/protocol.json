@@ -1,0 +1,22 @@
+{
+  "files": {
+    "docs/补齐完整批量约定.md": "88db9e21f490c26b71353d5a67901333d45bb62d174a679c1f7146aa5622a5eb",
+    "adam_full.py": "56f9b5a21deff8eb8eb72571b678d0806806fbd166f3afce17bc2e9d42309d63",
+    "adam_batch.py": "58f73d14f85c64235b53a1556758e92248b7d73d7235290775f4a9a33abf54f9",
+    "results/causal/effects/adam/batch/draws.npz": "9e4cf750933f5290c84b0a117373b28d006aa8d1dbefeca71f3c7bff1298f0ee",
+    "results/causal/effects/adam/marginal/estimates.csv": "8cf2184929aa1e805ea376c31a3fcfd9e162dc740a3e102cd3c600cb15492a89",
+    "results/causal/effects/adam/full/draws.npz": "ded4ec92fc7fe330692206309fe970f34f46e98a2623f4bf61da5dcbc9529b3a",
+    "results/causal/effects/adam/full/arms.csv": "d15959dfdebbe0358b441829f547ba1039ff5d4797ab24d5c114bd8591dca68e",
+    "results/causal/effects/real_marginal/prices.csv": "f0a0b65a00debfa12762534bac6987fb142cf02cf18a2800321a6301b717fded"
+  },
+  "n": 2048,
+  "seed": 911206,
+  "added": 140,
+  "rows": [
+    6,
+    24,
+    24,
+    24,
+    62
+  ]
+}

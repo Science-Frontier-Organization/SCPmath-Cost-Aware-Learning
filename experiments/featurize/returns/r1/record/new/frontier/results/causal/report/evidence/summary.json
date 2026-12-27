@@ -1,0 +1,140 @@
+{
+  "track": "causal",
+  "main": 4096,
+  "primary": [
+    "joint",
+    "fixed"
+  ],
+  "strong": "fixed",
+  "pool": [
+    "uniform",
+    "length",
+    "history",
+    "fixed",
+    "flat",
+    "rr",
+    "anchor",
+    "raw",
+    "full",
+    "few"
+  ],
+  "complete": [
+    "uniform",
+    "full",
+    "few",
+    "length",
+    "history"
+  ],
+  "choices": [
+    "joint",
+    "residual",
+    "ipw"
+  ],
+  "names": [
+    "uniform",
+    "length",
+    "history",
+    "fixed",
+    "flat",
+    "ipw",
+    "rr",
+    "anchor",
+    "raw",
+    "residual",
+    "joint",
+    "full",
+    "few"
+  ],
+  "caps": [
+    1024,
+    2048,
+    3072,
+    3584,
+    3840,
+    3904,
+    3968,
+    4000,
+    4032,
+    4064,
+    4096,
+    4224,
+    4352,
+    4608,
+    5120
+  ],
+  "refs": [
+    "fixed",
+    "length",
+    "uniform",
+    "full"
+  ],
+  "seeds": [
+    1901,
+    1902,
+    1903,
+    1904,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910,
+    1911,
+    1912,
+    1913,
+    1914,
+    1915,
+    1916,
+    1917,
+    1918,
+    1919,
+    1920,
+    1921,
+    1922,
+    1923,
+    1924
+  ],
+  "quality": {
+    "global95": 4.183134448471449,
+    "global975": 4.377995947545596,
+    "primary95": 2.4753519090761875,
+    "total_pairs": 1625
+  },
+  "cost": {
+    "work": {
+      "critical": 4.407730095469969,
+      "level": 0.9875,
+      "comparisons": 2896,
+      "B": 6000
+    },
+    "clock": {
+      "critical": 3.984095766174761,
+      "level": 0.9875,
+      "comparisons": 2896,
+      "B": 6000
+    }
+  },
+  "source": "6087890978a430ace6ed90c1eb986aa54adeab4b1f187c926043a6242c7c341e",
+  "time_seeds": [
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112
+  ],
+  "timing_seed": 570805,
+  "inputs": {
+    "inference.json": "26aa9ab032f126db41da00324826256c91cb47f4c54466a5f21f0386b72af7c0",
+    "runs.csv": "1677aa4a46c68e9e3e3bf1c8546f2dbf03bdfc8793d3fdb11fe3bdd79c1c42ae",
+    "summary.csv": "f28ab512ea62d9bd0ad7d02fd3535c71c9d326712e313e5be90262a1e250ccea",
+    "bootstrap.npz": "4549b4eaeaaa3f0ccbe0fae27532517a645eb1f86e0e032b0f2d780a6e0cdbb4"
+  },
+  "plan": "bc2f0153ea5dfe044149ecb12ed4e86a088d5e0693882992462d22575ab32ff1"
+}

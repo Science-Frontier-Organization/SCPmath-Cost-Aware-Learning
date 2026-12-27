@@ -1,0 +1,20 @@
+{
+  "count": 408,
+  "deadline": "2026-12-28T07:44:00+08:00",
+  "env": {
+    "cpus": 16,
+    "cuda": "12.1",
+    "driver": "610.57.04",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "memory": 25280839680,
+    "numpy": "1.26.4",
+    "os": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "torch": "2.2.2+cu121"
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "phase": "confirm",
+  "queue": "3dd10a06a2a67cb84b0a2bcaeab8e1dfe74ef483cfdd8f2f45a42e5d1f32bb07",
+  "seal": "82ea5e29046f323da1d7552747364d3331a2bb9deee3b1c4fc006c3d9de42ed4",
+  "utc": "2026-12-26T15:47:35.685898+00:00"
+}

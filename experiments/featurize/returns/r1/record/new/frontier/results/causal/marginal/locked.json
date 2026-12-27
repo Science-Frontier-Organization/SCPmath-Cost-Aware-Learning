@@ -1,0 +1,11 @@
+{
+  "protocol": "c275c7a37e16652bb9044cf2e9ec64987a78b6e64ac76499a10de48dc9e0493a",
+  "raw": "2a906b96c7565eea4a0ba7084d6ccaddf117bd074230058db25444a911225134",
+  "summary": "e12883d99ea1919100c411452602a025c33c866d29d44f69c590e8b3046edbde",
+  "primary": "marginal",
+  "strong": "marginal_full",
+  "choices": {
+    "marginal": 33,
+    "marginal_full": 32
+  }
+}

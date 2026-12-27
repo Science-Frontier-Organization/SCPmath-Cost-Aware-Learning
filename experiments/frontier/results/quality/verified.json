@@ -1,0 +1,11 @@
+{
+  "seed": 911231,
+  "trees": 380,
+  "partitions": 16319,
+  "allocation_error": 4.3834120025642715e-16,
+  "flips": 231,
+  "derivatives": 2.6239142109085734e-10,
+  "information_error": 4.136794471742878e-10,
+  "problems": 160,
+  "source": "9b2f801e2407d37b27671a420342413fd6225495f07afff5f7cf30aae6090764"
+}

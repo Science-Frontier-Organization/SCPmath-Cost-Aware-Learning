@@ -1,0 +1,12 @@
+{
+  "elapsed_s": 32.26541284399991,
+  "files": {
+    "results/causal/eval_bench/equivalence/initial_exact.json": [
+      1164,
+      "6d8a988db0de0013673453151c4a6f792cc8cdb75f683f4e6c463530a3a274b2"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "phase": "initial_exact",
+  "utc": "2026-12-26T15:41:53.196890+00:00"
+}

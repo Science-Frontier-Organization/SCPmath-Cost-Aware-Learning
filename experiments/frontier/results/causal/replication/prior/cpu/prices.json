@@ -1,0 +1,31 @@
+{
+  "input": {
+    "prior_execute.py": "8097451481f1484c1762e8e57bcc48387c405fc92f58aad344d51040ee95e0d5",
+    "catalog_execute.py": "7f9a8a6df5231cf350f468194fb70a6ef0a3da8cba83cf4eaec0373796ed172a",
+    "quota_model.py": "380165e8e6ddb8d786fc69a8c9a1384036eff79fdd7bb7128ae9700e7689044a",
+    "catalog_times.py": "565a17396ad318af31274efc6a18b021e27962b81504ebd47b84171538cbadde",
+    "quotas.py": "a186bab3b20c91d793570c911320399d4f21aa322556d90a31eedd2c7730f2b3",
+    "docs/先验目录计时约定.md": "4cc4088f76af8f884c2f3ddc3d6ca0fb581dc721f69b26b1db930ae2d9466d8c",
+    "results/causal/replication/prior/selection.json": "5699e1de20451c97c15a9f67eee10f1406d50036bf58a4f6e443d4b9b67889fb",
+    "results/causal/replication/prior/dev.csv": "6247964ffa3215731cd49a032ce211b9e80557f702022ea095c9d9b052f03766"
+  },
+  "prior": [
+    "prefix",
+    "fine",
+    0.5,
+    512
+  ],
+  "complete": [
+    "complete_fine",
+    "fine",
+    0.5882352941176471,
+    0
+  ],
+  "prices": {
+    "prior": 0.6,
+    "equal": 0.6,
+    "easier": 0.635,
+    "harder": 0.636
+  },
+  "grid": "55520e76bc85f3c18ee6c85ef657f0cb09e8f626b2c822c68c65104e4b0ce483"
+}

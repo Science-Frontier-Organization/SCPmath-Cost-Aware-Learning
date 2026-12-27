@@ -1,0 +1,9 @@
+{
+  "seed": 492105,
+  "n": 32768,
+  "chunk": 512,
+  "cells": 268,
+  "zcrit": 3.7365435292098996,
+  "maxabs_z": 2.490423173631777,
+  "sums": "replicate,[F,R],[full,nested],group,coordinate"
+}

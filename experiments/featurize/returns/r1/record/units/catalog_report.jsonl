@@ -1,0 +1,4 @@
+{"key": "results/causal/replication/timing/validated.csv", "value": [35970, "90e544af3522c73c930d4f8dc4894e7f92ba2f903970d1ca60b029a35840eada"], "utc": "2026-12-26T21:05:15.177048+00:00", "phase": "catalog_report"}
+{"key": "results/causal/replication/timing/summary.csv", "value": [3137, "9f6db0553f58892f77b2ffba842bb3f79ae1838552e313f3aae1e604828adfda"], "utc": "2026-12-26T21:05:15.186124+00:00", "phase": "catalog_report"}
+{"key": "results/causal/replication/timing/ratios.csv", "value": [11384, "673a6968223ed8a1ea9f338f20d8120a02cfc324b63b41e3da78f38bf81d0b8e"], "utc": "2026-12-26T21:05:15.194347+00:00", "phase": "catalog_report"}
+{"key": "results/causal/replication/timing/stats.json", "value": [1124, "46869d237fe44e27e8b82b820dace735cf78e2fe4765024510b687ef532951c0"], "utc": "2026-12-26T21:05:15.202010+00:00", "phase": "catalog_report"}

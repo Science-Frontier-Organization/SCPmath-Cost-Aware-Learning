@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "frontier\token_calibration.py", line 250, in <module>
+    globals()[p.parse_args().stage]()
+  File "frontier\token_calibration.py", line 192, in test
+    r=independent(rng,L,n,d)
+      ^^^^^^^^^^^^^^^^^^^^^^
+  File "frontier\token_calibration.py", line 178, in independent
+    assert miss<2.e-7,(d,n,opt,risk,alt,miss)
+           ^^^^^^^^^^
+AssertionError: (0.04, 2, np.float64(1.9798973290465864), np.float64(1.9829233721190138), np.float64(1.9398973290465849), np.float64(0.04000000000000159))
+115 2.4567015088905464e-12 10180
+uniform 512 511 98 1.4192445121526936e-14
+uniform 1024 511 196 1.4192445121526936e-14
+length05 512 511 294 1.4192445121526936e-14
+length05 1024 511 392 1.4192445121526936e-14
+length085 512 511 490 1.5683026777045517e-14
+length085 1024 511 588 1.8819632132454623e-14
+effects_512 512 2301 686 1.8819632132454623e-14
+effects_512 1024 2301 784 6.201426519359971e-14
+effects_1024 512 2301 882 6.201426519359971e-14
+effects_1024 1024 2301 980 6.201426519359971e-14
+effects_full_512 512 511 1078 6.201426519359971e-14
+effects_full_512 1024 511 1176 6.201426519359971e-14
+effects_full_1024 512 511 1274 6.201426519359971e-14
+effects_full_1024 1024 511 1372 6.201426519359971e-14

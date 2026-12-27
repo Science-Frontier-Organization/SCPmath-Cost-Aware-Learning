@@ -1,0 +1,11 @@
+{
+  "intervals": 176,
+  "endpoints": 404976,
+  "lam512_single_lower": "18.5803679342",
+  "lam1024_small_lower": "29.1759262271",
+  "lam1024_four_lower": "29.1625431009",
+  "min_slack": "0.000000001442274047",
+  "proof": "87826ff894d548869aa939eac679ece67243cc3f4b37ab976ab2803645ffa529",
+  "verifier": "38c6462992e53cb93395521d42de92bcb19387b340b942f6c75fb9072f32a212",
+  "support": "3590a13489a014cd0bae92d418dbaf7c48a1ba68d060a96a0a9193f8855c070a"
+}

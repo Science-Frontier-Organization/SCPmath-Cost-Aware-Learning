@@ -1,0 +1,6132 @@
+{
+  "confirm_jobs_or_unselected_slots": [
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1901,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1901,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1901,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1902,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1902,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1902,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1903,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1903,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1903,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1904,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1904,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1904,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1905,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1905,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1905,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1906,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1906,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1906,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1907,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1907,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1907,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1908,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1908,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1908,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1909,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1909,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1909,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1910,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1910,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1910,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1911,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1911,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1911,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1912,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1912,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1912,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1913,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1913,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1913,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1914,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1914,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1914,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1915,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1915,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1915,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1916,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1916,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1916,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1917,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1917,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1917,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1918,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1918,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1918,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1919,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1919,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1919,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1920,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1920,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1920,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1921,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1921,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1921,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1922,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1922,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1922,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1923,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1923,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1923,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1924,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1924,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1924,
+      "slots": 2
+    }
+  ],
+  "confirmation_frozen": false,
+  "counts": {
+    "confirmation": 408,
+    "tune": 350
+  },
+  "note": "Read phase receipts and per-unit logs before resuming any group. No confirmed task may be repeated.",
+  "other_original_groups": [
+    {
+      "backend": "CPU",
+      "group": "testinit",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "locked test2 initialization"
+    },
+    {
+      "backend": "CPU",
+      "group": "initial_exact",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "predeclared first-maximum equivalence check"
+    },
+    {
+      "backend": "CUDA",
+      "group": "cal_holdout",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "frozen model test2, no fitting"
+    },
+    {
+      "backend": "CUDA+CPU",
+      "group": "scatter",
+      "maximum": 3,
+      "minimum": 3,
+      "unit": "causal, initial, reset64"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "time64",
+      "maximum": 52,
+      "minimum": 52,
+      "unit": "4 paired seeds x 13"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "time512",
+      "maximum": 204,
+      "minimum": 204,
+      "unit": "12 paired seeds x 17, one interleaved schedule"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "timecal",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "12 paired orders x 2"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_tune",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "2 seeds x 2 arms x 6 execution layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_census",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "shared reference, once"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_pairs",
+      "maximum": 96,
+      "minimum": 64,
+      "unit": "16 seeds x 4–6 deduplicated layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "prior_tune",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "2 seeds x 2 arms x 6 execution layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "prior_pairs",
+      "maximum": 96,
+      "minimum": 64,
+      "unit": "16 seeds x 4–6 deduplicated layouts"
+    }
+  ],
+  "returned_phases": {},
+  "tune_jobs": [
+    {
+      "cell": 15,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-15-1802",
+      "kind": "causal",
+      "order": 1199,
+      "path": "results/causal/tune/raw-15-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-13-1802",
+      "kind": "causal",
+      "order": 1206,
+      "path": "results/causal/tune/anchor-13-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        3,
+        0.005,
+        "flat",
+        1024
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-19-1801",
+      "kind": "marginal",
+      "order": 253,
+      "path": "results/causal/marginal/tune/marginal-19-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-20-1803",
+      "kind": "causal",
+      "order": 1207,
+      "path": "results/causal/tune/joint-20-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-34-1803",
+      "kind": "causal",
+      "order": 1210,
+      "path": "results/causal/tune/flat-34-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-18-1801",
+      "kind": "causal",
+      "order": 1211,
+      "path": "results/causal/tune/fixed-18-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        512
+      ],
+      "family": "effects_full",
+      "id": "effects/tune/effects_full-42-1803",
+      "kind": "effects",
+      "order": 207,
+      "path": "results/causal/effects/tune/effects_full-42-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 44,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-44-1801",
+      "kind": "causal",
+      "order": 1214,
+      "path": "results/causal/tune/flat-44-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 0,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-00-1801",
+      "kind": "causal",
+      "order": 1215,
+      "path": "results/causal/tune/flat-00-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-32-1801",
+      "kind": "causal",
+      "order": 1218,
+      "path": "results/causal/tune/raw-32-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-03-1803",
+      "kind": "causal",
+      "order": 1219,
+      "path": "results/causal/tune/anchor-03-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-26-1803",
+      "kind": "causal",
+      "order": 1222,
+      "path": "results/causal/tune/flat-26-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 31,
+      "config": [
+        8,
+        0.001,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-31-1801",
+      "kind": "causal",
+      "order": 1223,
+      "path": "results/causal/tune/ipw-31-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 1,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        1024
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-01-1803",
+      "kind": "marginal",
+      "order": 254,
+      "path": "results/causal/marginal/tune/marginal-01-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 28,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-28-1801",
+      "kind": "causal",
+      "order": 1226,
+      "path": "results/causal/tune/history-28-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 36,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-36-1802",
+      "kind": "causal",
+      "order": 1227,
+      "path": "results/causal/tune/residual-36-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 9,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-09-1803",
+      "kind": "causal",
+      "order": 1230,
+      "path": "results/causal/tune/joint-09-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-19-1802",
+      "kind": "causal",
+      "order": 1231,
+      "path": "results/causal/tune/raw-19-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-19-1802",
+      "kind": "causal",
+      "order": 1234,
+      "path": "results/causal/tune/length-19-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-18-1802",
+      "kind": "causal",
+      "order": 1235,
+      "path": "results/causal/tune/raw-18-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-42-1802",
+      "kind": "causal",
+      "order": 1238,
+      "path": "results/causal/tune/ipw-42-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 43,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-43-1801",
+      "kind": "causal",
+      "order": 1239,
+      "path": "results/causal/tune/length-43-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-03-1801",
+      "kind": "causal",
+      "order": 1242,
+      "path": "results/causal/tune/history-03-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 16,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        512
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-16-1801",
+      "kind": "marginal",
+      "order": 255,
+      "path": "results/causal/marginal/tune/marginal_full-16-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        4
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-13-1801",
+      "kind": "causal",
+      "order": 1243,
+      "path": "results/causal/tune/fixed-13-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-11-1803",
+      "kind": "causal",
+      "order": 1246,
+      "path": "results/causal/tune/residual-11-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-05-1802",
+      "kind": "causal",
+      "order": 1247,
+      "path": "results/causal/tune/rr-05-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 6,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-06-1803",
+      "kind": "causal",
+      "order": 1250,
+      "path": "results/causal/tune/rr-06-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-32-1801",
+      "kind": "causal",
+      "order": 1251,
+      "path": "results/causal/tune/flat-32-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-34-1803",
+      "kind": "causal",
+      "order": 1254,
+      "path": "results/causal/tune/residual-34-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-13-1801",
+      "kind": "causal",
+      "order": 1255,
+      "path": "results/causal/tune/rr-13-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-19-1802",
+      "kind": "causal",
+      "order": 1258,
+      "path": "results/causal/tune/joint-19-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 22,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        512
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-22-1802",
+      "kind": "marginal",
+      "order": 256,
+      "path": "results/causal/marginal/tune/marginal_full-22-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 44,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-44-1802",
+      "kind": "causal",
+      "order": 1259,
+      "path": "results/causal/tune/residual-44-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 2,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        512
+      ],
+      "family": "effects_full",
+      "id": "effects/tune/effects_full-02-1802",
+      "kind": "effects",
+      "order": 215,
+      "path": "results/causal/effects/tune/effects_full-02-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 22,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-22-1801",
+      "kind": "causal",
+      "order": 1262,
+      "path": "results/causal/tune/length-22-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-12-1802",
+      "kind": "causal",
+      "order": 1263,
+      "path": "results/causal/tune/joint-12-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 0,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-00-1803",
+      "kind": "causal",
+      "order": 1266,
+      "path": "results/causal/tune/uniform-00-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 15,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-15-1801",
+      "kind": "causal",
+      "order": 1267,
+      "path": "results/causal/tune/joint-15-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 4,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-04-1802",
+      "kind": "causal",
+      "order": 1270,
+      "path": "results/causal/tune/rr-04-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-32-1802",
+      "kind": "causal",
+      "order": 1271,
+      "path": "results/causal/tune/history-32-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 16,
+      "config": [
+        1,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-16-1801",
+      "kind": "causal",
+      "order": 1274,
+      "path": "results/causal/tune/joint-16-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-13-1802",
+      "kind": "causal",
+      "order": 1275,
+      "path": "results/causal/tune/raw-13-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 6,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        512
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-06-1803",
+      "kind": "marginal",
+      "order": 257,
+      "path": "results/causal/marginal/tune/marginal_full-06-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 9,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-09-1801",
+      "kind": "causal",
+      "order": 1278,
+      "path": "results/causal/tune/ipw-09-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 8,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-08-1801",
+      "kind": "causal",
+      "order": 1279,
+      "path": "results/causal/tune/fixed-08-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-35-1802",
+      "kind": "causal",
+      "order": 1282,
+      "path": "results/causal/tune/flat-35-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 30,
+      "config": [
+        8,
+        0.001,
+        "cosine",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-30-1803",
+      "kind": "causal",
+      "order": 1283,
+      "path": "results/causal/tune/fixed-30-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 29,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-29-1803",
+      "kind": "causal",
+      "order": 1286,
+      "path": "results/causal/tune/ipw-29-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-25-1802",
+      "kind": "causal",
+      "order": 1287,
+      "path": "results/causal/tune/joint-25-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 14,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-14-1802",
+      "kind": "causal",
+      "order": 1290,
+      "path": "results/causal/tune/flat-14-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 21,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-21-1802",
+      "kind": "causal",
+      "order": 1291,
+      "path": "results/causal/tune/ipw-21-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-18-1802",
+      "kind": "causal",
+      "order": 1294,
+      "path": "results/causal/tune/history-18-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 1,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-01-1803",
+      "kind": "marginal",
+      "order": 258,
+      "path": "results/causal/marginal/tune/marginal_full-01-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 24,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-24-1801",
+      "kind": "causal",
+      "order": 1295,
+      "path": "results/causal/tune/uniform-24-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 28,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-28-1802",
+      "kind": "causal",
+      "order": 1298,
+      "path": "results/causal/tune/rr-28-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-13-1801",
+      "kind": "causal",
+      "order": 1299,
+      "path": "results/causal/tune/ipw-13-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-05-1803",
+      "kind": "causal",
+      "order": 1302,
+      "path": "results/causal/tune/rr-05-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 39,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-39-1802",
+      "kind": "causal",
+      "order": 1303,
+      "path": "results/causal/tune/ipw-39-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 33,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-33-1801",
+      "kind": "causal",
+      "order": 1306,
+      "path": "results/causal/tune/rr-33-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        1024
+      ],
+      "family": "effects",
+      "id": "effects/tune/effects-03-1802",
+      "kind": "effects",
+      "order": 223,
+      "path": "results/causal/effects/tune/effects-03-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-19-1801",
+      "kind": "causal",
+      "order": 1307,
+      "path": "results/causal/tune/joint-19-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 33,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        4
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-33-1803",
+      "kind": "causal",
+      "order": 1310,
+      "path": "results/causal/tune/fixed-33-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 15,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-15-1802",
+      "kind": "causal",
+      "order": 1311,
+      "path": "results/causal/tune/joint-15-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 39,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-39-1801",
+      "kind": "marginal",
+      "order": 259,
+      "path": "results/causal/marginal/tune/marginal_full-39-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 4,
+      "config": [
+        6,
+        0.001,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-04-1802",
+      "kind": "causal",
+      "order": 1314,
+      "path": "results/causal/tune/uniform-04-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-35-1802",
+      "kind": "causal",
+      "order": 1315,
+      "path": "results/causal/tune/history-35-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 27,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-27-1801",
+      "kind": "causal",
+      "order": 1318,
+      "path": "results/causal/tune/raw-27-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 41,
+      "config": [
+        1,
+        0.005,
+        "cosine",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-41-1801",
+      "kind": "causal",
+      "order": 1319,
+      "path": "results/causal/tune/joint-41-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 17,
+      "config": [
+        1,
+        0.005,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-17-1803",
+      "kind": "causal",
+      "order": 1322,
+      "path": "results/causal/tune/length-17-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-34-1802",
+      "kind": "causal",
+      "order": 1323,
+      "path": "results/causal/tune/flat-34-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-35-1801",
+      "kind": "causal",
+      "order": 1326,
+      "path": "results/causal/tune/flat-35-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 47,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-47-1803",
+      "kind": "causal",
+      "order": 1327,
+      "path": "results/causal/tune/raw-47-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 40,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        512
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-40-1802",
+      "kind": "marginal",
+      "order": 260,
+      "path": "results/causal/marginal/tune/marginal-40-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-19-1803",
+      "kind": "causal",
+      "order": 1330,
+      "path": "results/causal/tune/raw-19-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-32-1803",
+      "kind": "causal",
+      "order": 1331,
+      "path": "results/causal/tune/fixed-32-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-20-1802",
+      "kind": "causal",
+      "order": 1334,
+      "path": "results/causal/tune/ipw-20-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 2,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-02-1802",
+      "kind": "causal",
+      "order": 1335,
+      "path": "results/causal/tune/joint-02-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-45-1803",
+      "kind": "causal",
+      "order": 1338,
+      "path": "results/causal/tune/anchor-45-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-05-1802",
+      "kind": "causal",
+      "order": 1339,
+      "path": "results/causal/tune/flat-05-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 0,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-00-1803",
+      "kind": "causal",
+      "order": 1342,
+      "path": "results/causal/tune/rr-00-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 16,
+      "config": [
+        1,
+        0.005,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-16-1801",
+      "kind": "causal",
+      "order": 1343,
+      "path": "results/causal/tune/uniform-16-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-32-1802",
+      "kind": "causal",
+      "order": 1346,
+      "path": "results/causal/tune/ipw-32-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-23-1802",
+      "kind": "marginal",
+      "order": 261,
+      "path": "results/causal/marginal/tune/marginal_full-23-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-45-1803",
+      "kind": "causal",
+      "order": 1347,
+      "path": "results/causal/tune/ipw-45-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 31,
+      "config": [
+        8,
+        0.001,
+        "cosine",
+        4
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-31-1801",
+      "kind": "causal",
+      "order": 1350,
+      "path": "results/causal/tune/fixed-31-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 7,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-07-1802",
+      "kind": "causal",
+      "order": 1351,
+      "path": "results/causal/tune/rr-07-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 21,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-21-1801",
+      "kind": "causal",
+      "order": 1354,
+      "path": "results/causal/tune/residual-21-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        512
+      ],
+      "family": "effects_full",
+      "id": "effects/tune/effects_full-32-1803",
+      "kind": "effects",
+      "order": 231,
+      "path": "results/causal/effects/tune/effects_full-32-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-35-1802",
+      "kind": "causal",
+      "order": 1355,
+      "path": "results/causal/tune/rr-35-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 28,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-28-1801",
+      "kind": "causal",
+      "order": 1358,
+      "path": "results/causal/tune/length-28-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 38,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-38-1803",
+      "kind": "causal",
+      "order": 1359,
+      "path": "results/causal/tune/length-38-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 14,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-14-1803",
+      "kind": "causal",
+      "order": 1360,
+      "path": "results/causal/tune/anchor-14-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        3,
+        0.005,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-18-1803",
+      "kind": "causal",
+      "order": 1362,
+      "path": "results/causal/tune/uniform-18-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 38,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        512
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-38-1803",
+      "kind": "marginal",
+      "order": 262,
+      "path": "results/causal/marginal/tune/marginal_full-38-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 17,
+      "config": [
+        1,
+        0.005,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-17-1802",
+      "kind": "causal",
+      "order": 1363,
+      "path": "results/causal/tune/length-17-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 7,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-07-1801",
+      "kind": "causal",
+      "order": 1364,
+      "path": "results/causal/tune/joint-07-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 1,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-01-1802",
+      "kind": "causal",
+      "order": 1365,
+      "path": "results/causal/tune/anchor-01-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-05-1803",
+      "kind": "causal",
+      "order": 1366,
+      "path": "results/causal/tune/joint-05-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-23-1803",
+      "kind": "causal",
+      "order": 1367,
+      "path": "results/causal/tune/residual-23-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 22,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-22-1801",
+      "kind": "causal",
+      "order": 1368,
+      "path": "results/causal/tune/fixed-22-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-13-1801",
+      "kind": "causal",
+      "order": 1369,
+      "path": "results/causal/tune/history-13-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 29,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-29-1802",
+      "kind": "causal",
+      "order": 1370,
+      "path": "results/causal/tune/flat-29-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 0,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        512
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-00-1801",
+      "kind": "marginal",
+      "order": 263,
+      "path": "results/causal/marginal/tune/marginal-00-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 24,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-24-1801",
+      "kind": "causal",
+      "order": 1371,
+      "path": "results/causal/tune/length-24-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 7,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        4
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-07-1803",
+      "kind": "causal",
+      "order": 1372,
+      "path": "results/causal/tune/fixed-07-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-12-1802",
+      "kind": "causal",
+      "order": 1373,
+      "path": "results/causal/tune/fixed-12-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 7,
+      "config": [
+        16,
+        0.001,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-07-1802",
+      "kind": "causal",
+      "order": 1374,
+      "path": "results/causal/tune/uniform-07-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 29,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-29-1801",
+      "kind": "causal",
+      "order": 1375,
+      "path": "results/causal/tune/residual-29-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 10,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-10-1801",
+      "kind": "causal",
+      "order": 1376,
+      "path": "results/causal/tune/fixed-10-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-26-1802",
+      "kind": "causal",
+      "order": 1377,
+      "path": "results/causal/tune/anchor-26-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-20-1802",
+      "kind": "causal",
+      "order": 1378,
+      "path": "results/causal/tune/flat-20-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 41,
+      "config": [
+        1,
+        0.005,
+        "cosine",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-41-1803",
+      "kind": "causal",
+      "order": 1379,
+      "path": "results/causal/tune/length-41-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 27,
+      "config": [
+        3,
+        0.001,
+        "cosine",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-27-1801",
+      "kind": "marginal",
+      "order": 264,
+      "path": "results/causal/marginal/tune/marginal_full-27-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 27,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-27-1802",
+      "kind": "causal",
+      "order": 1380,
+      "path": "results/causal/tune/flat-27-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        3,
+        0.001,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-26-1802",
+      "kind": "causal",
+      "order": 1381,
+      "path": "results/causal/tune/uniform-26-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        1024
+      ],
+      "family": "effects",
+      "id": "effects/tune/effects-45-1803",
+      "kind": "effects",
+      "order": 239,
+      "path": "results/causal/effects/tune/effects-45-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 2,
+      "config": [
+        3,
+        0.001,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-02-1802",
+      "kind": "causal",
+      "order": 1382,
+      "path": "results/causal/tune/uniform-02-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 44,
+      "config": [
+        6,
+        0.005,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-44-1802",
+      "kind": "causal",
+      "order": 1383,
+      "path": "results/causal/tune/uniform-44-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-34-1802",
+      "kind": "causal",
+      "order": 1384,
+      "path": "results/causal/tune/anchor-34-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 28,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-28-1801",
+      "kind": "causal",
+      "order": 1385,
+      "path": "results/causal/tune/rr-28-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 28,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-28-1802",
+      "kind": "causal",
+      "order": 1386,
+      "path": "results/causal/tune/flat-28-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 29,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-29-1803",
+      "kind": "causal",
+      "order": 1387,
+      "path": "results/causal/tune/rr-29-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-18-1802",
+      "kind": "causal",
+      "order": 1388,
+      "path": "results/causal/tune/joint-18-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 21,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-21-1802",
+      "kind": "marginal",
+      "order": 265,
+      "path": "results/causal/marginal/tune/marginal_full-21-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-34-1801",
+      "kind": "causal",
+      "order": 1389,
+      "path": "results/causal/tune/history-34-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-26-1801",
+      "kind": "causal",
+      "order": 1390,
+      "path": "results/causal/tune/joint-26-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-03-1803",
+      "kind": "causal",
+      "order": 1391,
+      "path": "results/causal/tune/history-03-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-35-1803",
+      "kind": "causal",
+      "order": 1392,
+      "path": "results/causal/tune/history-35-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 22,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-22-1802",
+      "kind": "causal",
+      "order": 1393,
+      "path": "results/causal/tune/history-22-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 15,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-15-1801",
+      "kind": "causal",
+      "order": 1394,
+      "path": "results/causal/tune/ipw-15-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 9,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-09-1801",
+      "kind": "causal",
+      "order": 1395,
+      "path": "results/causal/tune/length-09-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-42-1802",
+      "kind": "causal",
+      "order": 1396,
+      "path": "results/causal/tune/length-42-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 46,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        512
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-46-1802",
+      "kind": "marginal",
+      "order": 266,
+      "path": "results/causal/marginal/tune/marginal-46-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 46,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-46-1803",
+      "kind": "causal",
+      "order": 1397,
+      "path": "results/causal/tune/rr-46-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-34-1801",
+      "kind": "causal",
+      "order": 1398,
+      "path": "results/causal/tune/rr-34-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 7,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-07-1803",
+      "kind": "causal",
+      "order": 1399,
+      "path": "results/causal/tune/anchor-07-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 36,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-36-1802",
+      "kind": "causal",
+      "order": 1400,
+      "path": "results/causal/tune/length-36-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 1,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-01-1801",
+      "kind": "causal",
+      "order": 1401,
+      "path": "results/causal/tune/history-01-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 41,
+      "config": [
+        1,
+        0.005,
+        "cosine",
+        4
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-41-1801",
+      "kind": "causal",
+      "order": 1402,
+      "path": "results/causal/tune/fixed-41-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-12-1803",
+      "kind": "causal",
+      "order": 1403,
+      "path": "results/causal/tune/joint-12-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-35-1801",
+      "kind": "causal",
+      "order": 1404,
+      "path": "results/causal/tune/ipw-35-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-05-1802",
+      "kind": "causal",
+      "order": 1405,
+      "path": "results/causal/tune/raw-05-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        1024
+      ],
+      "family": "effects_full",
+      "id": "effects/tune/effects_full-25-1803",
+      "kind": "effects",
+      "order": 247,
+      "path": "results/causal/effects/tune/effects_full-25-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 16,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        512
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-16-1801",
+      "kind": "marginal",
+      "order": 267,
+      "path": "results/causal/marginal/tune/marginal-16-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-23-1803",
+      "kind": "causal",
+      "order": 1406,
+      "path": "results/causal/tune/ipw-23-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 27,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-27-1802",
+      "kind": "causal",
+      "order": 1407,
+      "path": "results/causal/tune/raw-27-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-42-1803",
+      "kind": "causal",
+      "order": 1408,
+      "path": "results/causal/tune/history-42-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-12-1802",
+      "kind": "causal",
+      "order": 1409,
+      "path": "results/causal/tune/anchor-12-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-12-1801",
+      "kind": "causal",
+      "order": 1410,
+      "path": "results/causal/tune/joint-12-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-25-1803",
+      "kind": "causal",
+      "order": 1411,
+      "path": "results/causal/tune/length-25-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 36,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-36-1801",
+      "kind": "causal",
+      "order": 1412,
+      "path": "results/causal/tune/anchor-36-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-34-1801",
+      "kind": "causal",
+      "order": 1413,
+      "path": "results/causal/tune/anchor-34-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 15,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-15-1803",
+      "kind": "causal",
+      "order": 1414,
+      "path": "results/causal/tune/history-15-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 9,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        1024
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-09-1802",
+      "kind": "marginal",
+      "order": 268,
+      "path": "results/causal/marginal/tune/marginal-09-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-03-1802",
+      "kind": "causal",
+      "order": 1415,
+      "path": "results/causal/tune/flat-03-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 37,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-37-1801",
+      "kind": "causal",
+      "order": 1416,
+      "path": "results/causal/tune/residual-37-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 37,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-37-1801",
+      "kind": "causal",
+      "order": 1417,
+      "path": "results/causal/tune/uniform-37-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 29,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-29-1801",
+      "kind": "causal",
+      "order": 1418,
+      "path": "results/causal/tune/anchor-29-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-18-1802",
+      "kind": "causal",
+      "order": 1419,
+      "path": "results/causal/tune/flat-18-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 28,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-28-1801",
+      "kind": "causal",
+      "order": 1420,
+      "path": "results/causal/tune/fixed-28-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 46,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-46-1802",
+      "kind": "causal",
+      "order": 1421,
+      "path": "results/causal/tune/flat-46-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 22,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-22-1801",
+      "kind": "causal",
+      "order": 1422,
+      "path": "results/causal/tune/residual-22-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        3,
+        0.0025,
+        "cosine",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-35-1802",
+      "kind": "marginal",
+      "order": 269,
+      "path": "results/causal/marginal/tune/marginal_full-35-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 37,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-37-1803",
+      "kind": "causal",
+      "order": 1423,
+      "path": "results/causal/tune/residual-37-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        4
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-13-1802",
+      "kind": "causal",
+      "order": 1424,
+      "path": "results/causal/tune/fixed-13-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 33,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-33-1802",
+      "kind": "causal",
+      "order": 1425,
+      "path": "results/causal/tune/uniform-33-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 29,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        4
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-29-1803",
+      "kind": "causal",
+      "order": 1426,
+      "path": "results/causal/tune/fixed-29-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 27,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-27-1801",
+      "kind": "causal",
+      "order": 1427,
+      "path": "results/causal/tune/length-27-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-05-1801",
+      "kind": "causal",
+      "order": 1428,
+      "path": "results/causal/tune/anchor-05-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-34-1803",
+      "kind": "causal",
+      "order": 1429,
+      "path": "results/causal/tune/fixed-34-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 7,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        1024
+      ],
+      "family": "effects",
+      "id": "effects/tune/effects-07-1802",
+      "kind": "effects",
+      "order": 255,
+      "path": "results/causal/effects/tune/effects-07-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-18-1802",
+      "kind": "causal",
+      "order": 1430,
+      "path": "results/causal/tune/anchor-18-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-23-1801",
+      "kind": "causal",
+      "order": 1431,
+      "path": "results/causal/tune/length-23-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        3,
+        0.0025,
+        "cosine",
+        512
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-34-1802",
+      "kind": "marginal",
+      "order": 270,
+      "path": "results/causal/marginal/tune/marginal-34-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-23-1801",
+      "kind": "causal",
+      "order": 1432,
+      "path": "results/causal/tune/ipw-23-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 4,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-04-1802",
+      "kind": "causal",
+      "order": 1433,
+      "path": "results/causal/tune/length-04-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 44,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.6
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-44-1803",
+      "kind": "causal",
+      "order": 1434,
+      "path": "results/causal/tune/raw-44-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 30,
+      "config": [
+        8,
+        0.001,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-30-1802",
+      "kind": "causal",
+      "order": 1435,
+      "path": "results/causal/tune/flat-30-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 8,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-08-1802",
+      "kind": "causal",
+      "order": 1436,
+      "path": "results/causal/tune/history-08-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-45-1803",
+      "kind": "causal",
+      "order": 1437,
+      "path": "results/causal/tune/uniform-45-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 46,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-46-1801",
+      "kind": "causal",
+      "order": 1438,
+      "path": "results/causal/tune/anchor-46-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-05-1801",
+      "kind": "causal",
+      "order": 1439,
+      "path": "results/causal/tune/flat-05-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-45-1802",
+      "kind": "causal",
+      "order": 1440,
+      "path": "results/causal/tune/ipw-45-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        512
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-20-1801",
+      "kind": "marginal",
+      "order": 271,
+      "path": "results/causal/marginal/tune/marginal_full-20-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-25-1801",
+      "kind": "causal",
+      "order": 1441,
+      "path": "results/causal/tune/rr-25-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 37,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-37-1803",
+      "kind": "causal",
+      "order": 1442,
+      "path": "results/causal/tune/rr-37-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 47,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-47-1801",
+      "kind": "causal",
+      "order": 1443,
+      "path": "results/causal/tune/history-47-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-25-1803",
+      "kind": "causal",
+      "order": 1444,
+      "path": "results/causal/tune/flat-25-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 30,
+      "config": [
+        8,
+        0.001,
+        "cosine",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-30-1802",
+      "kind": "causal",
+      "order": 1445,
+      "path": "results/causal/tune/joint-30-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-32-1801",
+      "kind": "causal",
+      "order": 1446,
+      "path": "results/causal/tune/residual-32-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-23-1803",
+      "kind": "causal",
+      "order": 1447,
+      "path": "results/causal/tune/length-23-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-25-1801",
+      "kind": "causal",
+      "order": 1448,
+      "path": "results/causal/tune/length-25-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 41,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-41-1803",
+      "kind": "marginal",
+      "order": 272,
+      "path": "results/causal/marginal/tune/marginal_full-41-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 24,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-24-1801",
+      "kind": "causal",
+      "order": 1449,
+      "path": "results/causal/tune/rr-24-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-32-1803",
+      "kind": "causal",
+      "order": 1450,
+      "path": "results/causal/tune/flat-32-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-18-1803",
+      "kind": "causal",
+      "order": 1451,
+      "path": "results/causal/tune/residual-18-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-26-1801",
+      "kind": "causal",
+      "order": 1452,
+      "path": "results/causal/tune/anchor-26-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 1,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        1024
+      ],
+      "family": "effects_full",
+      "id": "effects/tune/effects_full-01-1802",
+      "kind": "effects",
+      "order": 263,
+      "path": "results/causal/effects/tune/effects_full-01-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-03-1801",
+      "kind": "causal",
+      "order": 1453,
+      "path": "results/causal/tune/residual-03-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 9,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-09-1801",
+      "kind": "causal",
+      "order": 1454,
+      "path": "results/causal/tune/joint-09-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-23-1802",
+      "kind": "causal",
+      "order": 1455,
+      "path": "results/causal/tune/rr-23-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        3,
+        0.001,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-26-1801",
+      "kind": "causal",
+      "order": 1456,
+      "path": "results/causal/tune/uniform-26-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 9,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-09-1803",
+      "kind": "causal",
+      "order": 1457,
+      "path": "results/causal/tune/residual-09-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        3,
+        0.0025,
+        "cosine",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-35-1803",
+      "kind": "marginal",
+      "order": 273,
+      "path": "results/causal/marginal/tune/marginal_full-35-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-42-1803",
+      "kind": "causal",
+      "order": 1458,
+      "path": "results/causal/tune/rr-42-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 0,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-00-1803",
+      "kind": "causal",
+      "order": 1459,
+      "path": "results/causal/tune/history-00-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-13-1802",
+      "kind": "causal",
+      "order": 1460,
+      "path": "results/causal/tune/flat-13-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 41,
+      "config": [
+        1,
+        0.005,
+        "cosine",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-41-1802",
+      "kind": "causal",
+      "order": 1461,
+      "path": "results/causal/tune/anchor-41-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-20-1801",
+      "kind": "causal",
+      "order": 1462,
+      "path": "results/causal/tune/flat-20-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 38,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-38-1801",
+      "kind": "causal",
+      "order": 1463,
+      "path": "results/causal/tune/fixed-38-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 2,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-02-1802",
+      "kind": "causal",
+      "order": 1464,
+      "path": "results/causal/tune/rr-02-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-11-1801",
+      "kind": "causal",
+      "order": 1465,
+      "path": "results/causal/tune/uniform-11-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 2,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-02-1801",
+      "kind": "causal",
+      "order": 1466,
+      "path": "results/causal/tune/joint-02-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        3,
+        0.0025,
+        "flat",
+        1024
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-11-1803",
+      "kind": "marginal",
+      "order": 274,
+      "path": "results/causal/marginal/tune/marginal-11-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-20-1801",
+      "kind": "causal",
+      "order": 1467,
+      "path": "results/causal/tune/ipw-20-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 33,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-33-1803",
+      "kind": "causal",
+      "order": 1468,
+      "path": "results/causal/tune/length-33-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 40,
+      "config": [
+        1,
+        0.005,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-40-1803",
+      "kind": "causal",
+      "order": 1469,
+      "path": "results/causal/tune/anchor-40-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 31,
+      "config": [
+        16,
+        0.001,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-31-1802",
+      "kind": "causal",
+      "order": 1470,
+      "path": "results/causal/tune/uniform-31-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-19-1802",
+      "kind": "causal",
+      "order": 1471,
+      "path": "results/causal/tune/residual-19-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 40,
+      "config": [
+        1,
+        0.005,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-40-1803",
+      "kind": "causal",
+      "order": 1472,
+      "path": "results/causal/tune/length-40-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        3,
+        0.005,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-42-1803",
+      "kind": "causal",
+      "order": 1473,
+      "path": "results/causal/tune/uniform-42-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 10,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-10-1803",
+      "kind": "causal",
+      "order": 1474,
+      "path": "results/causal/tune/ipw-10-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 4,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        512
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-04-1802",
+      "kind": "marginal",
+      "order": 275,
+      "path": "results/causal/marginal/tune/marginal_full-04-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 37,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-37-1802",
+      "kind": "causal",
+      "order": 1475,
+      "path": "results/causal/tune/raw-37-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-12-1801",
+      "kind": "causal",
+      "order": 1476,
+      "path": "results/causal/tune/fixed-12-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        512
+      ],
+      "family": "effects",
+      "id": "effects/tune/effects-34-1802",
+      "kind": "effects",
+      "order": 271,
+      "path": "results/causal/effects/tune/effects-34-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 14,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-14-1802",
+      "kind": "causal",
+      "order": 1477,
+      "path": "results/causal/tune/history-14-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-05-1802",
+      "kind": "causal",
+      "order": 1478,
+      "path": "results/causal/tune/joint-05-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 14,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-14-1803",
+      "kind": "causal",
+      "order": 1479,
+      "path": "results/causal/tune/rr-14-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-13-1803",
+      "kind": "causal",
+      "order": 1480,
+      "path": "results/causal/tune/ipw-13-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-12-1801",
+      "kind": "causal",
+      "order": 1481,
+      "path": "results/causal/tune/ipw-12-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-26-1803",
+      "kind": "causal",
+      "order": 1482,
+      "path": "results/causal/tune/history-26-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 7,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-07-1801",
+      "kind": "causal",
+      "order": 1483,
+      "path": "results/causal/tune/length-07-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 33,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-33-1801",
+      "kind": "marginal",
+      "order": 276,
+      "path": "results/causal/marginal/tune/marginal_full-33-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 21,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-21-1802",
+      "kind": "causal",
+      "order": 1484,
+      "path": "results/causal/tune/raw-21-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-20-1801",
+      "kind": "causal",
+      "order": 1485,
+      "path": "results/causal/tune/rr-20-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-11-1803",
+      "kind": "causal",
+      "order": 1486,
+      "path": "results/causal/tune/length-11-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 35,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-35-1803",
+      "kind": "causal",
+      "order": 1487,
+      "path": "results/causal/tune/uniform-35-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 10,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-10-1802",
+      "kind": "causal",
+      "order": 1488,
+      "path": "results/causal/tune/anchor-10-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-03-1802",
+      "kind": "causal",
+      "order": 1489,
+      "path": "results/causal/tune/length-03-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 4,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-04-1801",
+      "kind": "causal",
+      "order": 1490,
+      "path": "results/causal/tune/flat-04-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 9,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-09-1803",
+      "kind": "causal",
+      "order": 1491,
+      "path": "results/causal/tune/ipw-09-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 2,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-02-1801",
+      "kind": "causal",
+      "order": 1492,
+      "path": "results/causal/tune/fixed-02-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 38,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        512
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-38-1801",
+      "kind": "marginal",
+      "order": 277,
+      "path": "results/causal/marginal/tune/marginal-38-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 24,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-24-1803",
+      "kind": "causal",
+      "order": 1493,
+      "path": "results/causal/tune/history-24-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 46,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-46-1803",
+      "kind": "causal",
+      "order": 1494,
+      "path": "results/causal/tune/anchor-46-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-45-1802",
+      "kind": "causal",
+      "order": 1495,
+      "path": "results/causal/tune/rr-45-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 44,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-44-1801",
+      "kind": "causal",
+      "order": 1496,
+      "path": "results/causal/tune/ipw-44-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 9,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-09-1801",
+      "kind": "causal",
+      "order": 1497,
+      "path": "results/causal/tune/rr-09-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-45-1801",
+      "kind": "causal",
+      "order": 1498,
+      "path": "results/causal/tune/flat-45-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 14,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-14-1801",
+      "kind": "causal",
+      "order": 1499,
+      "path": "results/causal/tune/rr-14-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 33,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-33-1802",
+      "kind": "causal",
+      "order": 1500,
+      "path": "results/causal/tune/ipw-33-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 24,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        512
+      ],
+      "family": "effects",
+      "id": "effects/tune/effects-24-1803",
+      "kind": "effects",
+      "order": 278,
+      "path": "results/causal/effects/tune/effects-24-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-11-1801",
+      "kind": "causal",
+      "order": 1501,
+      "path": "results/causal/tune/length-11-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        1024
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-25-1801",
+      "kind": "marginal",
+      "order": 278,
+      "path": "results/causal/marginal/tune/marginal-25-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-34-1802",
+      "kind": "causal",
+      "order": 1502,
+      "path": "results/causal/tune/residual-34-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 8,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-08-1802",
+      "kind": "causal",
+      "order": 1503,
+      "path": "results/causal/tune/residual-08-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-25-1801",
+      "kind": "causal",
+      "order": 1504,
+      "path": "results/causal/tune/joint-25-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-34-1803",
+      "kind": "causal",
+      "order": 1505,
+      "path": "results/causal/tune/length-34-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 47,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-47-1803",
+      "kind": "causal",
+      "order": 1506,
+      "path": "results/causal/tune/history-47-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-42-1803",
+      "kind": "causal",
+      "order": 1507,
+      "path": "results/causal/tune/length-42-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        16,
+        0.005,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-23-1803",
+      "kind": "causal",
+      "order": 1508,
+      "path": "results/causal/tune/uniform-23-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-34-1801",
+      "kind": "causal",
+      "order": 1509,
+      "path": "results/causal/tune/length-34-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        1024
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-13-1801",
+      "kind": "marginal",
+      "order": 279,
+      "path": "results/causal/marginal/tune/marginal-13-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 43,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-43-1801",
+      "kind": "causal",
+      "order": 1510,
+      "path": "results/causal/tune/flat-43-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 31,
+      "config": [
+        8,
+        0.001,
+        "cosine",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-31-1803",
+      "kind": "causal",
+      "order": 1511,
+      "path": "results/causal/tune/residual-31-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 39,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-39-1801",
+      "kind": "causal",
+      "order": 1512,
+      "path": "results/causal/tune/joint-39-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        0.6
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-20-1802",
+      "kind": "causal",
+      "order": 1513,
+      "path": "results/causal/tune/raw-20-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 6,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-06-1802",
+      "kind": "causal",
+      "order": 1514,
+      "path": "results/causal/tune/fixed-06-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 0,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-00-1801",
+      "kind": "causal",
+      "order": 1515,
+      "path": "results/causal/tune/uniform-00-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-25-1803",
+      "kind": "causal",
+      "order": 1516,
+      "path": "results/causal/tune/anchor-25-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 10,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-10-1802",
+      "kind": "causal",
+      "order": 1517,
+      "path": "results/causal/tune/residual-10-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        6,
+        0.005,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-20-1801",
+      "kind": "causal",
+      "order": 1518,
+      "path": "results/causal/tune/uniform-20-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        3,
+        0.0025,
+        "flat",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-11-1802",
+      "kind": "marginal",
+      "order": 280,
+      "path": "results/causal/marginal/tune/marginal_full-11-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 29,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-29-1801",
+      "kind": "causal",
+      "order": 1519,
+      "path": "results/causal/tune/length-29-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 40,
+      "config": [
+        1,
+        0.005,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-40-1802",
+      "kind": "causal",
+      "order": 1520,
+      "path": "results/causal/tune/anchor-40-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 39,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-39-1802",
+      "kind": "causal",
+      "order": 1521,
+      "path": "results/causal/tune/rr-39-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-19-1803",
+      "kind": "causal",
+      "order": 1522,
+      "path": "results/causal/tune/joint-19-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 20,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-20-1803",
+      "kind": "causal",
+      "order": 1523,
+      "path": "results/causal/tune/ipw-20-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 31,
+      "config": [
+        16,
+        0.001,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-31-1801",
+      "kind": "causal",
+      "order": 1524,
+      "path": "results/causal/tune/uniform-31-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        512
+      ],
+      "family": "effects",
+      "id": "effects/tune/effects-42-1803",
+      "kind": "effects",
+      "order": 279,
+      "path": "results/causal/effects/tune/effects-42-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 37,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-37-1803",
+      "kind": "causal",
+      "order": 1525,
+      "path": "results/causal/tune/history-37-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-03-1801",
+      "kind": "causal",
+      "order": 1526,
+      "path": "results/causal/tune/flat-03-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 22,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-22-1802",
+      "kind": "causal",
+      "order": 1527,
+      "path": "results/causal/tune/anchor-22-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 0,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        512
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-00-1802",
+      "kind": "marginal",
+      "order": 281,
+      "path": "results/causal/marginal/tune/marginal-00-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-11-1803",
+      "kind": "causal",
+      "order": 1528,
+      "path": "results/causal/tune/anchor-11-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-34-1802",
+      "kind": "causal",
+      "order": 1529,
+      "path": "results/causal/tune/history-34-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 1,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-01-1802",
+      "kind": "causal",
+      "order": 1530,
+      "path": "results/causal/tune/length-01-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-26-1801",
+      "kind": "causal",
+      "order": 1531,
+      "path": "results/causal/tune/flat-26-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 31,
+      "config": [
+        8,
+        0.001,
+        "cosine",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-31-1803",
+      "kind": "causal",
+      "order": 1532,
+      "path": "results/causal/tune/rr-31-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 17,
+      "config": [
+        1,
+        0.005,
+        "flat",
+        3
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-17-1803",
+      "kind": "causal",
+      "order": 1533,
+      "path": "results/causal/tune/rr-17-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 38,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-38-1802",
+      "kind": "causal",
+      "order": 1534,
+      "path": "results/causal/tune/raw-38-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 42,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-42-1801",
+      "kind": "causal",
+      "order": 1535,
+      "path": "results/causal/tune/residual-42-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 15,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-15-1802",
+      "kind": "marginal",
+      "order": 282,
+      "path": "results/causal/marginal/tune/marginal_full-15-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-12-1802",
+      "kind": "causal",
+      "order": 1536,
+      "path": "results/causal/tune/length-12-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-12-1803",
+      "kind": "causal",
+      "order": 1537,
+      "path": "results/causal/tune/history-12-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-11-1802",
+      "kind": "causal",
+      "order": 1538,
+      "path": "results/causal/tune/flat-11-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 27,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-27-1803",
+      "kind": "causal",
+      "order": 1539,
+      "path": "results/causal/tune/uniform-27-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 38,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-38-1802",
+      "kind": "causal",
+      "order": 1540,
+      "path": "results/causal/tune/length-38-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 38,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        1
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-38-1802",
+      "kind": "causal",
+      "order": 1541,
+      "path": "results/causal/tune/anchor-38-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-45-1802",
+      "kind": "causal",
+      "order": 1542,
+      "path": "results/causal/tune/flat-45-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 32,
+      "config": [
+        1,
+        0.0025,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-32-1802",
+      "kind": "causal",
+      "order": 1543,
+      "path": "results/causal/tune/length-32-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 24,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-24-1803",
+      "kind": "causal",
+      "order": 1544,
+      "path": "results/causal/tune/flat-24-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 22,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        512
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-22-1803",
+      "kind": "marginal",
+      "order": 283,
+      "path": "results/causal/marginal/tune/marginal_full-22-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 21,
+      "config": [
+        4,
+        0.005,
+        "flat",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-21-1801",
+      "kind": "causal",
+      "order": 1545,
+      "path": "results/causal/tune/anchor-21-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 45,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-45-1802",
+      "kind": "causal",
+      "order": 1546,
+      "path": "results/causal/tune/uniform-45-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 28,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-28-1803",
+      "kind": "causal",
+      "order": 1547,
+      "path": "results/causal/tune/residual-28-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 11,
+      "config": [
+        2,
+        0.0025,
+        "flat",
+        1024
+      ],
+      "family": "effects_full",
+      "id": "effects/tune/effects_full-11-1803",
+      "kind": "effects",
+      "order": 286,
+      "path": "results/causal/effects/tune/effects_full-11-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 12,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-12-1801",
+      "kind": "causal",
+      "order": 1548,
+      "path": "results/causal/tune/raw-12-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 24,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-24-1803",
+      "kind": "causal",
+      "order": 1549,
+      "path": "results/causal/tune/residual-24-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 4,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-04-1801",
+      "kind": "causal",
+      "order": 1550,
+      "path": "results/causal/tune/history-04-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 15,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        0.75
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-15-1801",
+      "kind": "causal",
+      "order": 1551,
+      "path": "results/causal/tune/flat-15-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 19,
+      "config": [
+        2,
+        0.005,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-19-1801",
+      "kind": "causal",
+      "order": 1552,
+      "path": "results/causal/tune/length-19-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 25,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-25-1801",
+      "kind": "causal",
+      "order": 1553,
+      "path": "results/causal/tune/raw-25-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 18,
+      "config": [
+        3,
+        0.005,
+        "flat",
+        512
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-18-1803",
+      "kind": "marginal",
+      "order": 284,
+      "path": "results/causal/marginal/tune/marginal-18-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 27,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-27-1801",
+      "kind": "causal",
+      "order": 1554,
+      "path": "results/causal/tune/anchor-27-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 7,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        4
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-07-1801",
+      "kind": "causal",
+      "order": 1555,
+      "path": "results/causal/tune/fixed-07-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 41,
+      "config": [
+        1,
+        0.005,
+        "cosine",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-41-1801",
+      "kind": "causal",
+      "order": 1556,
+      "path": "results/causal/tune/length-41-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 2,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-02-1801",
+      "kind": "causal",
+      "order": 1557,
+      "path": "results/causal/tune/history-02-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 46,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        0.5
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-46-1802",
+      "kind": "causal",
+      "order": 1558,
+      "path": "results/causal/tune/ipw-46-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-23-1802",
+      "kind": "causal",
+      "order": 1559,
+      "path": "results/causal/tune/ipw-23-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 0,
+      "config": [
+        1,
+        0.001,
+        "flat",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-00-1802",
+      "kind": "causal",
+      "order": 1560,
+      "path": "results/causal/tune/residual-00-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 24,
+      "config": [
+        1,
+        0.001,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-24-1803",
+      "kind": "causal",
+      "order": 1561,
+      "path": "results/causal/tune/uniform-24-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 37,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        1024
+      ],
+      "family": "marginal_full",
+      "id": "marginal/tune/marginal_full-37-1803",
+      "kind": "marginal",
+      "order": 285,
+      "path": "results/causal/marginal/tune/marginal_full-37-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 36,
+      "config": [
+        4,
+        0.0025,
+        "cosine",
+        0.6
+      ],
+      "family": "history",
+      "id": "causal/tune/history-36-1803",
+      "kind": "causal",
+      "order": 1562,
+      "path": "results/causal/tune/history-36-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 16,
+      "config": [
+        1,
+        0.005,
+        "flat",
+        0.5
+      ],
+      "family": "flat",
+      "id": "causal/tune/flat-16-1802",
+      "kind": "causal",
+      "order": 1563,
+      "path": "results/causal/tune/flat-16-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "raw",
+      "id": "causal/tune/raw-23-1803",
+      "kind": "causal",
+      "order": 1564,
+      "path": "results/causal/tune/raw-23-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-26-1801",
+      "kind": "causal",
+      "order": 1565,
+      "path": "results/causal/tune/length-26-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 8,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        0.5
+      ],
+      "family": "length",
+      "id": "causal/tune/length-08-1802",
+      "kind": "causal",
+      "order": 1566,
+      "path": "results/causal/tune/length-08-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 13,
+      "config": [
+        4,
+        0.0025,
+        "flat",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-13-1803",
+      "kind": "causal",
+      "order": 1567,
+      "path": "results/causal/tune/anchor-13-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 29,
+      "config": [
+        4,
+        0.001,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-29-1802",
+      "kind": "causal",
+      "order": 1568,
+      "path": "results/causal/tune/ipw-29-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 39,
+      "config": [
+        8,
+        0.0025,
+        "cosine",
+        2
+      ],
+      "family": "anchor",
+      "id": "causal/tune/anchor-39-1803",
+      "kind": "causal",
+      "order": 1569,
+      "path": "results/causal/tune/anchor-39-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        2,
+        0.001,
+        "cosine",
+        1
+      ],
+      "family": "rr",
+      "id": "causal/tune/rr-26-1801",
+      "kind": "causal",
+      "order": 1570,
+      "path": "results/causal/tune/rr-26-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        1024
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-05-1803",
+      "kind": "marginal",
+      "order": 286,
+      "path": "results/causal/marginal/tune/marginal-05-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 26,
+      "config": [
+        3,
+        0.001,
+        "cosine",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-26-1803",
+      "kind": "causal",
+      "order": 1571,
+      "path": "results/causal/tune/uniform-26-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 34,
+      "config": [
+        2,
+        0.0025,
+        "cosine",
+        512
+      ],
+      "family": "effects",
+      "id": "effects/tune/effects-34-1801",
+      "kind": "effects",
+      "order": 287,
+      "path": "results/causal/effects/tune/effects-34-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 10,
+      "config": [
+        3,
+        0.0025,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-10-1802",
+      "kind": "causal",
+      "order": 1572,
+      "path": "results/causal/tune/uniform-10-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 3,
+      "config": [
+        2,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-03-1802",
+      "kind": "causal",
+      "order": 1573,
+      "path": "results/causal/tune/residual-03-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 44,
+      "config": [
+        4,
+        0.005,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-44-1803",
+      "kind": "causal",
+      "order": 1574,
+      "path": "results/causal/tune/residual-44-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 8,
+      "config": [
+        1,
+        0.0025,
+        "flat",
+        0.6
+      ],
+      "family": "joint",
+      "id": "causal/tune/joint-08-1802",
+      "kind": "causal",
+      "order": 1575,
+      "path": "results/causal/tune/joint-08-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 46,
+      "config": [
+        8,
+        0.005,
+        "cosine",
+        0.6
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-46-1801",
+      "kind": "causal",
+      "order": 1576,
+      "path": "results/causal/tune/residual-46-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 23,
+      "config": [
+        8,
+        0.005,
+        "flat",
+        1.0
+      ],
+      "family": "history",
+      "id": "causal/tune/history-23-1802",
+      "kind": "causal",
+      "order": 1577,
+      "path": "results/causal/tune/history-23-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 6,
+      "config": [
+        8,
+        0.001,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-06-1803",
+      "kind": "causal",
+      "order": 1578,
+      "path": "results/causal/tune/fixed-06-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    },
+    {
+      "cell": 22,
+      "config": [
+        12,
+        0.005,
+        "flat",
+        0.0
+      ],
+      "family": "uniform",
+      "id": "causal/tune/uniform-22-1802",
+      "kind": "causal",
+      "order": 1579,
+      "path": "results/causal/tune/uniform-22-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 43,
+      "config": [
+        3,
+        0.005,
+        "cosine",
+        1024
+      ],
+      "family": "marginal",
+      "id": "marginal/tune/marginal-43-1802",
+      "kind": "marginal",
+      "order": 287,
+      "path": "results/causal/marginal/tune/marginal-43-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 5,
+      "config": [
+        4,
+        0.001,
+        "flat",
+        1.0
+      ],
+      "family": "residual",
+      "id": "causal/tune/residual-05-1801",
+      "kind": "causal",
+      "order": 1580,
+      "path": "results/causal/tune/residual-05-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 43,
+      "config": [
+        2,
+        0.005,
+        "cosine",
+        0.75
+      ],
+      "family": "ipw",
+      "id": "causal/tune/ipw-43-1802",
+      "kind": "causal",
+      "order": 1581,
+      "path": "results/causal/tune/ipw-43-1802.npz",
+      "seed": 1802,
+      "stage": "tune"
+    },
+    {
+      "cell": 14,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        2
+      ],
+      "family": "fixed",
+      "id": "causal/tune/fixed-14-1801",
+      "kind": "causal",
+      "order": 1582,
+      "path": "results/causal/tune/fixed-14-1801.npz",
+      "seed": 1801,
+      "stage": "tune"
+    },
+    {
+      "cell": 15,
+      "config": [
+        8,
+        0.0025,
+        "flat",
+        0.85
+      ],
+      "family": "length",
+      "id": "causal/tune/length-15-1803",
+      "kind": "causal",
+      "order": 1583,
+      "path": "results/causal/tune/length-15-1803.npz",
+      "seed": 1803,
+      "stage": "tune"
+    }
+  ],
+  "utc": "2026-12-26T15:26:21.130919+00:00"
+}

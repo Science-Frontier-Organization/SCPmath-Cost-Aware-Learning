@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="825" viewBox="0 0 1250 825" role="img">
+<title>相同主矩阵计算上限的质量和同质量实测节省</title>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}</style><rect width="1250" height="825" fill="#f5f7f4"/>
+<text x="46" y="49" fill="#19323e" font-weight="650" font-size="29" text-anchor="start">长上下文训练 ｜ 同预算质量与同质量成本</text>
+<text x="48" y="82" fill="#566974" font-weight="400" font-size="17" text-anchor="start">61,920 参数  ·  RTX 4090 单卡  ·  稠密因果注意力  ·  512–8192 每档 24 个配对种子，16384 为 12 个</text>
+<rect x="40" y="108" width="576" height="334" fill="#ffffff" rx="12"/>
+<text x="62" y="143" fill="#19323e" font-weight="650" font-size="20" text-anchor="start">相同主矩阵计算上限</text>
+<text x="62" y="171" fill="#5c7079" font-weight="400" font-size="15" text-anchor="start">连续原文困惑度，越低越好</text>
+<path d="M306 162L320 162" fill="none" stroke="#087765" stroke-width="3"/>
+<text x="326" y="167" fill="#087765" font-weight="400" font-size="14" text-anchor="start">固定截断</text>
+<path d="M404 162L418 162" fill="none" stroke="#c34028" stroke-width="3"/>
+<text x="424" y="167" fill="#c34028" font-weight="400" font-size="14" text-anchor="start">联合校正</text>
+<path d="M502 162L516 162" fill="none" stroke="#39669e" stroke-width="3"/>
+<text x="522" y="167" fill="#39669e" font-weight="400" font-size="14" text-anchor="start">缩批</text>
+<path d="M97 371.40000000000003L571 371.40000000000003" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="86" y="376.40000000000003" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">10.0</text>
+<path d="M97 334.90000000000003L571 334.90000000000003" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="86" y="339.90000000000003" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">10.5</text>
+<path d="M97 298.40000000000003L571 298.40000000000003" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="86" y="303.40000000000003" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">11.0</text>
+<path d="M97 261.90000000000003L571 261.90000000000003" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="86" y="266.90000000000003" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">11.5</text>
+<path d="M97 225.40000000000006L571 225.40000000000006" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="86" y="230.40000000000006" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">12.0</text>
+<text x="102" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">512</text>
+<text x="195" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">1024</text>
+<text x="288" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">2048</text>
+<text x="381" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">4096</text>
+<text x="474" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">8192</text>
+<text x="567" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">16384</text>
+<path d="M102 241.5286050242157L195 254.71879852294572" fill="none" stroke="#39669e" stroke-width="3"/>
+<path d="M195 254.71879852294572L288 272.30980017397656" fill="none" stroke="#39669e" stroke-width="3"/>
+<path d="M288 272.30980017397656L381 259.2474752042393" fill="none" stroke="#39669e" stroke-width="3"/>
+<path d="M381 259.2474752042393L474 252.65440188904995" fill="none" stroke="#39669e" stroke-width="3"/>
+<path d="M474 252.65440188904995L567 234.45314373428317" fill="none" stroke="#39669e" stroke-width="3"/>
+<circle cx="102" cy="241.5286050242157" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 512 · 11.7791</title></circle>
+<circle cx="195" cy="254.71879852294572" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 1024 · 11.5984</title></circle>
+<circle cx="288" cy="272.30980017397656" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 2048 · 11.3574</title></circle>
+<circle cx="381" cy="259.2474752042393" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 4096 · 11.5363</title></circle>
+<circle cx="474" cy="252.65440188904995" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 8192 · 11.6267</title></circle>
+<circle cx="567" cy="234.45314373428317" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 16384 · 11.8760</title></circle>
+<path d="M102 304.4981454275306L195 334.98960630922875" fill="none" stroke="#087765" stroke-width="3"/>
+<path d="M195 334.98960630922875L288 354.6653433968429" fill="none" stroke="#087765" stroke-width="3"/>
+<path d="M288 354.6653433968429L381 366.5387185567946" fill="none" stroke="#087765" stroke-width="3"/>
+<path d="M381 366.5387185567946L474 351.8590796933094" fill="none" stroke="#087765" stroke-width="3"/>
+<path d="M474 351.8590796933094L567 324.8122375610959" fill="none" stroke="#087765" stroke-width="3"/>
+<circle cx="102" cy="304.4981454275306" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 512 · 10.9165</title></circle>
+<circle cx="195" cy="334.98960630922875" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 1024 · 10.4988</title></circle>
+<circle cx="288" cy="354.6653433968429" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 2048 · 10.2292</title></circle>
+<circle cx="381" cy="366.5387185567946" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 4096 · 10.0666</title></circle>
+<circle cx="474" cy="351.8590796933094" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 8192 · 10.2677</title></circle>
+<circle cx="567" cy="324.8122375610959" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 16384 · 10.6382</title></circle>
+<path d="M102 269.30640023401827L195 293.72396284530976" fill="none" stroke="#c34028" stroke-width="3"/>
+<path d="M195 293.72396284530976L288 319.6068027799383" fill="none" stroke="#c34028" stroke-width="3"/>
+<path d="M288 319.6068027799383L381 309.89968602686884" fill="none" stroke="#c34028" stroke-width="3"/>
+<path d="M381 309.89968602686884L474 302.13781743085127" fill="none" stroke="#c34028" stroke-width="3"/>
+<path d="M474 302.13781743085127L567 268.163837203392" fill="none" stroke="#c34028" stroke-width="3"/>
+<circle cx="102" cy="269.30640023401827" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 512 · 11.3985</title></circle>
+<circle cx="195" cy="293.72396284530976" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 1024 · 11.0641</title></circle>
+<circle cx="288" cy="319.6068027799383" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 2048 · 10.7095</title></circle>
+<circle cx="381" cy="309.89968602686884" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 4096 · 10.8425</title></circle>
+<circle cx="474" cy="302.13781743085127" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 8192 · 10.9488</title></circle>
+<circle cx="567" cy="268.163837203392" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 16384 · 11.4142</title></circle>
+<rect x="635" y="108" width="576" height="334" fill="#ffffff" rx="12"/>
+<text x="657" y="143" fill="#19323e" font-weight="650" font-size="20" text-anchor="start">相同有效词元上限</text>
+<text x="657" y="171" fill="#5c7079" font-weight="400" font-size="15" text-anchor="start">连续原文困惑度，越低越好</text>
+<path d="M901 162L915 162" fill="none" stroke="#087765" stroke-width="3"/>
+<text x="921" y="167" fill="#087765" font-weight="400" font-size="14" text-anchor="start">固定截断</text>
+<path d="M999 162L1013 162" fill="none" stroke="#c34028" stroke-width="3"/>
+<text x="1019" y="167" fill="#c34028" font-weight="400" font-size="14" text-anchor="start">联合校正</text>
+<path d="M1097 162L1111 162" fill="none" stroke="#39669e" stroke-width="3"/>
+<text x="1117" y="167" fill="#39669e" font-weight="400" font-size="14" text-anchor="start">缩批</text>
+<path d="M692 371.40000000000003L1166 371.40000000000003" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="681" y="376.40000000000003" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">10.0</text>
+<path d="M692 334.90000000000003L1166 334.90000000000003" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="681" y="339.90000000000003" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">10.5</text>
+<path d="M692 298.40000000000003L1166 298.40000000000003" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="681" y="303.40000000000003" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">11.0</text>
+<path d="M692 261.90000000000003L1166 261.90000000000003" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="681" y="266.90000000000003" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">11.5</text>
+<path d="M692 225.40000000000006L1166 225.40000000000006" fill="none" stroke="#dce4e5" stroke-width="1"/>
+<text x="681" y="230.40000000000006" fill="#6c8186" font-weight="400" font-size="13" text-anchor="end">12.0</text>
+<text x="697" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">512</text>
+<text x="790" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">1024</text>
+<text x="883" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">2048</text>
+<text x="976" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">4096</text>
+<text x="1069" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">8192</text>
+<text x="1162" y="412" fill="#52666f" font-weight="400" font-size="14" text-anchor="middle">16384</text>
+<path d="M697 243.21342482797309L790 257.18026834842624" fill="none" stroke="#39669e" stroke-width="3"/>
+<path d="M790 257.18026834842624L883 274.7507054559104" fill="none" stroke="#39669e" stroke-width="3"/>
+<path d="M883 274.7507054559104L976 261.87271310209314" fill="none" stroke="#39669e" stroke-width="3"/>
+<path d="M976 261.87271310209314L1069 251.7919335760642" fill="none" stroke="#39669e" stroke-width="3"/>
+<path d="M1069 251.7919335760642L1162 237.18521452922576" fill="none" stroke="#39669e" stroke-width="3"/>
+<circle cx="697" cy="243.21342482797309" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 512 · 11.7560</title></circle>
+<circle cx="790" cy="257.18026834842624" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 1024 · 11.5647</title></circle>
+<circle cx="883" cy="274.7507054559104" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 2048 · 11.3240</title></circle>
+<circle cx="976" cy="261.87271310209314" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 4096 · 11.5004</title></circle>
+<circle cx="1069" cy="251.7919335760642" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 8192 · 11.6385</title></circle>
+<circle cx="1162" cy="237.18521452922576" r="4.6" stroke="white" stroke-width="1.5" fill="#39669e"><title>thin · 16384 · 11.8386</title></circle>
+<path d="M697 269.0338308279717L790 291.8322537905229" fill="none" stroke="#087765" stroke-width="3"/>
+<path d="M790 291.8322537905229L883 308.7682581555615" fill="none" stroke="#087765" stroke-width="3"/>
+<path d="M883 308.7682581555615L976 305.1411892525317" fill="none" stroke="#087765" stroke-width="3"/>
+<path d="M976 305.1411892525317L1069 302.2376740092816" fill="none" stroke="#087765" stroke-width="3"/>
+<path d="M1069 302.2376740092816L1162 269.9539232005023" fill="none" stroke="#087765" stroke-width="3"/>
+<circle cx="697" cy="269.0338308279717" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 512 · 11.4023</title></circle>
+<circle cx="790" cy="291.8322537905229" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 1024 · 11.0900</title></circle>
+<circle cx="883" cy="308.7682581555615" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 2048 · 10.8580</title></circle>
+<circle cx="976" cy="305.1411892525317" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 4096 · 10.9077</title></circle>
+<circle cx="1069" cy="302.2376740092816" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 8192 · 10.9474</title></circle>
+<circle cx="1162" cy="269.9539232005023" r="4.6" stroke="white" stroke-width="1.5" fill="#087765"><title>fixed · 16384 · 11.3897</title></circle>
+<path d="M697 249.44581505141153L790 249.56594936702587" fill="none" stroke="#c34028" stroke-width="3"/>
+<path d="M790 249.56594936702587L883 269.306004752356" fill="none" stroke="#c34028" stroke-width="3"/>
+<path d="M883 269.306004752356L976 258.9488223097847" fill="none" stroke="#c34028" stroke-width="3"/>
+<path d="M976 258.9488223097847L1069 250.70992145958485" fill="none" stroke="#c34028" stroke-width="3"/>
+<path d="M1069 250.70992145958485L1162 224.56293007837894" fill="none" stroke="#c34028" stroke-width="3"/>
+<circle cx="697" cy="249.44581505141153" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 512 · 11.6706</title></circle>
+<circle cx="790" cy="249.56594936702587" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 1024 · 11.6690</title></circle>
+<circle cx="883" cy="269.306004752356" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 2048 · 11.3985</title></circle>
+<circle cx="976" cy="258.9488223097847" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 4096 · 11.5404</title></circle>
+<circle cx="1069" cy="250.70992145958485" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 8192 · 11.6533</title></circle>
+<circle cx="1162" cy="224.56293007837894" r="4.6" stroke="white" stroke-width="1.5" fill="#c34028"><title>joint · 16384 · 12.0115</title></circle>
+<rect x="40" y="462" width="1171" height="281" fill="#ffffff" rx="12"/>
+<text x="64" y="498" fill="#19323e" font-weight="650" font-size="21" text-anchor="start">相对最快达标基线的训练时间节省  S(L)</text>
+<text x="65" y="529" fill="#536772" font-weight="400" font-size="16" text-anchor="start">允许各项相对质量退化至多 5%。下表为点估计，负数表示额外耗时，未达标不填零。</text>
+<text x="68" y="571" fill="#19323e" font-weight="600" font-size="15" text-anchor="start">最大窗口</text>
+<text x="298" y="571" fill="#19323e" font-weight="600" font-size="16" text-anchor="middle">512</text>
+<text x="454" y="571" fill="#19323e" font-weight="600" font-size="16" text-anchor="middle">1024</text>
+<text x="610" y="571" fill="#19323e" font-weight="600" font-size="16" text-anchor="middle">2048</text>
+<text x="766" y="571" fill="#19323e" font-weight="600" font-size="16" text-anchor="middle">4096</text>
+<text x="922" y="571" fill="#19323e" font-weight="600" font-size="16" text-anchor="middle">8192</text>
+<text x="1078" y="571" fill="#19323e" font-weight="600" font-size="16" text-anchor="middle">16384</text>
+<text x="68" y="618" fill="#19323e" font-weight="600" font-size="17" text-anchor="start">连续原文</text>
+<rect x="225" y="586" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="298" y="617" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-74.8%</text>
+<rect x="381" y="586" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="454" y="617" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-129.4%</text>
+<rect x="537" y="586" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="610" y="617" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-147.7%</text>
+<rect x="693" y="586" width="146" height="49" fill="#e9eeed" rx="6"/>
+<text x="766" y="617" fill="#526369" font-weight="600" font-size="18" text-anchor="middle">未达标</text>
+<rect x="849" y="586" width="146" height="49" fill="#e9eeed" rx="6"/>
+<text x="922" y="617" fill="#526369" font-weight="600" font-size="18" text-anchor="middle">未达标</text>
+<rect x="1005" y="586" width="146" height="49" fill="#e9eeed" rx="6"/>
+<text x="1078" y="617" fill="#526369" font-weight="600" font-size="18" text-anchor="middle">未达标</text>
+<text x="68" y="679" fill="#19323e" font-weight="600" font-size="17" text-anchor="start">合成键值</text>
+<rect x="225" y="647" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="298" y="678" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-177.7%</text>
+<rect x="381" y="647" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="454" y="678" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-101.1%</text>
+<rect x="537" y="647" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="610" y="678" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-93.3%</text>
+<rect x="693" y="647" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="766" y="678" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-53.7%</text>
+<rect x="849" y="647" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="922" y="678" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-15.2%</text>
+<rect x="1005" y="647" width="146" height="49" fill="#f7e1d9" rx="6"/>
+<text x="1078" y="678" fill="#a63222" font-weight="600" font-size="18" text-anchor="middle">-4.2%</text>
+<text x="47" y="782" fill="#496169" font-weight="400" font-size="16" text-anchor="start">合成远端答案命中率接近随机水平。完整区间、其余约束和不同费用口径见 TABLES.md。</text>
+<text x="47" y="808" fill="#5b7179" font-weight="400" font-size="14" text-anchor="start">Context Length Scaling   /   每个窗口含半长与全长两组真实序列，词元单位为字节。</text>
+</svg>

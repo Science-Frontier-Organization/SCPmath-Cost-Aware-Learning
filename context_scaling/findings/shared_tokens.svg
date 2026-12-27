@@ -1,0 +1,989 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1964" width="1320" height="1964" role="img"><title>各项质量随窗口变化  /  Tshared</title>
+<style>text{font-family:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172d38;font-variant-numeric:tabular-nums}.s{fill:#556976}.axis{fill:#63727a}.h{font-weight:650}</style>
+<rect width="1320" height="1964" fill="#f6f7f4"/><rect x="38" y="30" height="51" width="6" fill="#197564"/>
+<text class="h" font-size="26" x="58" y="52" text-anchor="start">各项质量随窗口变化  /  Tshared</text>
+<text class="s" font-size="15" x="58" y="81" text-anchor="start">上下文上限与真实序列长度分开记录。困惑度越低越好，命中率越高越好。两个面板的词元任务不同。</text>
+<path d="M50.0 123h16" stroke="#4462a0" stroke-width="4"/>
+<text class="" font-size="13" x="72.0" y="127" text-anchor="start">完整 4</text>
+<path d="M162.36363636363637 123h16" stroke="#196c93" stroke-width="4"/>
+<text class="" font-size="13" x="184.36363636363637" y="127" text-anchor="start">缩批 1</text>
+<path d="M274.72727272727275 123h16" stroke="#74889b" stroke-width="4"/>
+<text class="" font-size="13" x="296.72727272727275" y="127" text-anchor="start">完整 2</text>
+<path d="M387.09090909090907 123h16" stroke="#009581" stroke-width="4"/>
+<text class="" font-size="13" x="409.09090909090907" y="127" text-anchor="start">固定截断</text>
+<path d="M499.45454545454544 123h16" stroke="#805eba" stroke-width="4"/>
+<text class="" font-size="13" x="521.4545454545455" y="127" text-anchor="start">长度优化</text>
+<path d="M611.8181818181818 123h16" stroke="#c7aa5c" stroke-width="4"/>
+<text class="" font-size="13" x="633.8181818181818" y="127" text-anchor="start">未校正</text>
+<path d="M724.1818181818181 123h16" stroke="#b96b42" stroke-width="4"/>
+<text class="" font-size="13" x="746.1818181818181" y="127" text-anchor="start">逆概率</text>
+<path d="M836.5454545454545 123h16" stroke="#843b65" stroke-width="4"/>
+<text class="" font-size="13" x="858.5454545454545" y="127" text-anchor="start">随机延续</text>
+<path d="M948.9090909090909 123h16" stroke="#20402f" stroke-width="4"/>
+<text class="" font-size="13" x="970.9090909090909" y="127" text-anchor="start">随机效应</text>
+<path d="M1061.2727272727273 123h16" stroke="#559fba" stroke-width="4"/>
+<text class="" font-size="13" x="1083.2727272727273" y="127" text-anchor="start">残差</text>
+<path d="M1173.6363636363635 123h16" stroke="#db3c28" stroke-width="4"/>
+<text class="" font-size="13" x="1195.6363636363635" y="127" text-anchor="start">联合</text>
+<rect x="38" y="166" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="197" text-anchor="start">连续原文  ·  整体困惑度</text>
+<path d="M116 426.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="430.0" text-anchor="end">-1.686</text>
+<path d="M116 375.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="379.5" text-anchor="end">37.5</text>
+<path d="M116 325.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="329.0" text-anchor="end">76.69</text>
+<path d="M116 274.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="278.5" text-anchor="end">115.9</text>
+<path d="M116 224.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="228.0" text-anchor="end">155.1</text>
+<text class="axis" font-size="12" x="127.31297709923658" y="447" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="447" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="447" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="447" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="447" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="447" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="472" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 406.96L221.59 405.43L315.86 400.97L410.14 392.62L504.41 353.72L598.69 240.83" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="406.96" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 13.091</title></circle>
+<circle cx="221.59" cy="405.43" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 14.275</title></circle>
+<circle cx="315.86" cy="400.97" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 17.734</title></circle>
+<circle cx="410.14" cy="392.62" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 24.22</title></circle>
+<circle cx="504.41" cy="353.72" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 54.403</title></circle>
+<circle cx="598.69" cy="240.83" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 142.01</title></circle>
+<path d="M127.31 407.98L221.59 406.30L315.86 405.44L410.14 401.16L504.41 392.97L598.69 355.31" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="407.98" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 12.294</title></circle>
+<circle cx="221.59" cy="406.30" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 13.602</title></circle>
+<circle cx="315.86" cy="405.44" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 14.271</title></circle>
+<circle cx="410.14" cy="401.16" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 17.588</title></circle>
+<circle cx="504.41" cy="392.97" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 23.947</title></circle>
+<circle cx="598.69" cy="355.31" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 53.169</title></circle>
+<path d="M127.31 409.01L221.59 407.36L315.86 406.56L410.14 403.62L504.41 396.37L598.69 378.93" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="409.01" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 11.502</title></circle>
+<circle cx="221.59" cy="407.36" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 12.78</title></circle>
+<circle cx="315.86" cy="406.56" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 13.396</title></circle>
+<circle cx="410.14" cy="403.62" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 15.683</title></circle>
+<circle cx="504.41" cy="396.37" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 21.308</title></circle>
+<circle cx="598.69" cy="378.93" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 34.84</title></circle>
+<path d="M127.31 409.08L221.59 407.95L315.86 407.03L410.14 405.13L504.41 399.69L598.69 386.85" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="409.08" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 11.442</title></circle>
+<circle cx="221.59" cy="407.95" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 12.323</title></circle>
+<circle cx="315.86" cy="407.03" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 13.036</title></circle>
+<circle cx="410.14" cy="405.13" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 14.51</title></circle>
+<circle cx="504.41" cy="399.69" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 18.734</title></circle>
+<circle cx="598.69" cy="386.85" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 28.697</title></circle>
+<path d="M127.31 408.91L221.59 407.52L315.86 406.67L410.14 403.68L504.41 396.46L598.69 377.54" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="408.91" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 11.575</title></circle>
+<circle cx="221.59" cy="407.52" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 12.653</title></circle>
+<circle cx="315.86" cy="406.67" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 13.317</title></circle>
+<circle cx="410.14" cy="403.68" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 15.633</title></circle>
+<circle cx="504.41" cy="396.46" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 21.237</title></circle>
+<circle cx="598.69" cy="377.54" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 35.92</title></circle>
+<path d="M127.31 408.95L221.59 407.49L315.86 406.91L410.14 405.05L504.41 399.27L598.69 386.03" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="408.95" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 11.545</title></circle>
+<circle cx="221.59" cy="407.49" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 12.678</title></circle>
+<circle cx="315.86" cy="406.91" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 13.127</title></circle>
+<circle cx="410.14" cy="405.05" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 14.574</title></circle>
+<circle cx="504.41" cy="399.27" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 19.057</title></circle>
+<circle cx="598.69" cy="386.03" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 29.329</title></circle>
+<path d="M127.31 409.17L221.59 407.77L315.86 407.07L410.14 405.93L504.41 401.99L598.69 393.28" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="409.17" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 11.377</title></circle>
+<circle cx="221.59" cy="407.77" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 12.461</title></circle>
+<circle cx="315.86" cy="407.07" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 13</title></circle>
+<circle cx="410.14" cy="405.93" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 13.892</title></circle>
+<circle cx="504.41" cy="401.99" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 16.943</title></circle>
+<circle cx="598.69" cy="393.28" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 23.703</title></circle>
+<path d="M127.31 408.79L221.59 406.85L315.86 406.65L410.14 402.96L504.41 394.94L598.69 370.64" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="408.79" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 11.668</title></circle>
+<circle cx="221.59" cy="406.85" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 13.178</title></circle>
+<circle cx="315.86" cy="406.65" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 13.327</title></circle>
+<circle cx="410.14" cy="402.96" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 16.195</title></circle>
+<circle cx="504.41" cy="394.94" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 22.414</title></circle>
+<circle cx="598.69" cy="370.64" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 41.273</title></circle>
+<path d="M127.31 408.68L221.59 407.23L315.86 406.97L410.14 405.38L504.41 394.92L598.69 393.12" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="408.68" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 11.756</title></circle>
+<circle cx="221.59" cy="407.23" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 12.878</title></circle>
+<circle cx="315.86" cy="406.97" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 13.079</title></circle>
+<circle cx="410.14" cy="405.38" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 14.317</title></circle>
+<circle cx="504.41" cy="394.92" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 22.434</title></circle>
+<circle cx="598.69" cy="393.12" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 23.832</title></circle>
+<path d="M127.31 409.13L221.59 408.07L315.86 407.16L410.14 405.28L504.41 399.77L598.69 388.78" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="409.13" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 11.402</title></circle>
+<circle cx="221.59" cy="408.07" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 12.225</title></circle>
+<circle cx="315.86" cy="407.16" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 12.932</title></circle>
+<circle cx="410.14" cy="405.28" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 14.395</title></circle>
+<circle cx="504.41" cy="399.77" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 18.666</title></circle>
+<circle cx="598.69" cy="388.78" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 27.196</title></circle>
+<path d="M127.31 408.79L221.59 407.27L315.86 406.62L410.14 403.08L504.41 394.95L598.69 370.64" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="127.31" cy="408.79" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 11.671</title></circle>
+<circle cx="221.59" cy="407.27" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 12.85</title></circle>
+<circle cx="315.86" cy="406.62" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 13.353</title></circle>
+<circle cx="410.14" cy="403.08" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 16.102</title></circle>
+<circle cx="504.41" cy="394.95" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 22.407</title></circle>
+<circle cx="598.69" cy="370.64" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 41.273</title></circle>
+<rect x="670" y="166" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="197" text-anchor="start">长程键值  ·  整体困惑度</text>
+<path d="M748 426.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="430.0" text-anchor="end">-9.841</text>
+<path d="M748 375.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="379.5" text-anchor="end">37.29</text>
+<path d="M748 325.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="329.0" text-anchor="end">84.42</text>
+<path d="M748 274.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="278.5" text-anchor="end">131.5</text>
+<path d="M748 224.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="228.0" text-anchor="end">178.7</text>
+<text class="axis" font-size="12" x="759.3129770992366" y="447" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="447" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="447" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="447" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="447" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="447" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="472" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 409.07L853.59 408.45L947.86 405.13L1042.14 388.14L1136.41 336.00L1230.69 240.83" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.07" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 5.9557</title></circle>
+<circle cx="853.59" cy="408.45" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 6.5344</title></circle>
+<circle cx="947.86" cy="405.13" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 9.6405</title></circle>
+<circle cx="1042.14" cy="388.14" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 25.491</title></circle>
+<circle cx="1136.41" cy="336.00" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 74.15</title></circle>
+<circle cx="1230.69" cy="240.83" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 162.97</title></circle>
+<path d="M759.31 409.12L853.59 408.60L947.86 405.84L1042.14 391.47L1136.41 386.13L1230.69 332.29" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.12" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 5.9114</title></circle>
+<circle cx="853.59" cy="408.60" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 6.3938</title></circle>
+<circle cx="947.86" cy="405.84" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 8.976</title></circle>
+<circle cx="1042.14" cy="391.47" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 22.386</title></circle>
+<circle cx="1136.41" cy="386.13" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 27.367</title></circle>
+<circle cx="1230.69" cy="332.29" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 77.617</title></circle>
+<path d="M759.31 409.16L853.59 408.58L947.86 406.72L1042.14 396.01L1136.41 361.20L1230.69 300.02" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.16" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 5.8739</title></circle>
+<circle cx="853.59" cy="408.58" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 6.4206</title></circle>
+<circle cx="947.86" cy="406.72" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 8.1545</title></circle>
+<circle cx="1042.14" cy="396.01" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 18.152</title></circle>
+<circle cx="1136.41" cy="361.20" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 50.632</title></circle>
+<circle cx="1230.69" cy="300.02" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 107.73</title></circle>
+<path d="M759.31 409.10L853.59 408.58L947.86 406.81L1042.14 395.80L1136.41 366.99L1230.69 303.23" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.10" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 5.9293</title></circle>
+<circle cx="853.59" cy="408.58" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 6.4164</title></circle>
+<circle cx="947.86" cy="406.81" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 8.0657</title></circle>
+<circle cx="1042.14" cy="395.80" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 18.34</title></circle>
+<circle cx="1136.41" cy="366.99" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 45.234</title></circle>
+<circle cx="1230.69" cy="303.23" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 104.74</title></circle>
+<path d="M759.31 409.16L853.59 408.59L947.86 407.98L1042.14 396.45L1136.41 360.20L1230.69 291.58" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.16" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 5.8781</title></circle>
+<circle cx="853.59" cy="408.59" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 6.4037</title></circle>
+<circle cx="947.86" cy="407.98" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 6.9752</title></circle>
+<circle cx="1042.14" cy="396.45" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 17.739</title></circle>
+<circle cx="1136.41" cy="360.20" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 51.57</title></circle>
+<circle cx="1230.69" cy="291.58" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 115.61</title></circle>
+<path d="M759.31 409.16L853.59 408.58L947.86 407.93L1042.14 400.22L1136.41 370.59L1230.69 291.34" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.16" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 5.8766</title></circle>
+<circle cx="853.59" cy="408.58" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 6.4177</title></circle>
+<circle cx="947.86" cy="407.93" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 7.0216</title></circle>
+<circle cx="1042.14" cy="400.22" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 14.219</title></circle>
+<circle cx="1136.41" cy="370.59" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 41.869</title></circle>
+<circle cx="1230.69" cy="291.34" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 115.83</title></circle>
+<path d="M759.31 409.17L853.59 408.59L947.86 407.68L1042.14 402.39L1136.41 377.92L1230.69 325.70" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.17" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 5.8686</title></circle>
+<circle cx="853.59" cy="408.59" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 6.408</title></circle>
+<circle cx="947.86" cy="407.68" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 7.2529</title></circle>
+<circle cx="1042.14" cy="402.39" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 12.19</title></circle>
+<circle cx="1136.41" cy="377.92" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 35.031</title></circle>
+<circle cx="1230.69" cy="325.70" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 83.77</title></circle>
+<path d="M759.31 409.13L853.59 408.57L947.86 407.92L1042.14 393.46L1136.41 389.39L1230.69 284.72" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.13" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 5.9014</title></circle>
+<circle cx="853.59" cy="408.57" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 6.429</title></circle>
+<circle cx="947.86" cy="407.92" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 7.0342</title></circle>
+<circle cx="1042.14" cy="393.46" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 20.524</title></circle>
+<circle cx="1136.41" cy="389.39" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 24.328</title></circle>
+<circle cx="1230.69" cy="284.72" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 122.01</title></circle>
+<path d="M759.31 409.17L853.59 408.64L947.86 406.23L1042.14 404.56L1136.41 389.39L1230.69 346.14" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="409.17" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 5.8698</title></circle>
+<circle cx="853.59" cy="408.64" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 6.363</title></circle>
+<circle cx="947.86" cy="406.23" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 8.6098</title></circle>
+<circle cx="1042.14" cy="404.56" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 10.164</title></circle>
+<circle cx="1136.41" cy="389.39" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 24.328</title></circle>
+<circle cx="1230.69" cy="346.14" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 64.694</title></circle>
+<path d="M759.31 408.91L853.59 408.28L947.86 407.47L1042.14 400.88L1136.41 376.06L1230.69 320.17" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="408.91" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 6.1094</title></circle>
+<circle cx="853.59" cy="408.28" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 6.6947</title></circle>
+<circle cx="947.86" cy="407.47" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 7.4553</title></circle>
+<circle cx="1042.14" cy="400.88" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 13.601</title></circle>
+<circle cx="1136.41" cy="376.06" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 36.764</title></circle>
+<circle cx="1230.69" cy="320.17" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 88.926</title></circle>
+<path d="M759.31 409.13L853.59 408.56L947.86 406.39L1042.14 393.65L1136.41 353.33L1230.69 346.14" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="759.31" cy="409.13" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 5.8994</title></circle>
+<circle cx="853.59" cy="408.56" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 6.4377</title></circle>
+<circle cx="947.86" cy="406.39" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 8.4584</title></circle>
+<circle cx="1042.14" cy="393.65" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 20.351</title></circle>
+<circle cx="1136.41" cy="353.33" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 57.978</title></circle>
+<circle cx="1230.69" cy="346.14" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 64.694</title></circle>
+<rect x="38" y="518" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="549" text-anchor="start">连续原文  ·  最长组困惑度</text>
+<path d="M116 778.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="782.0" text-anchor="end">-1.793</text>
+<path d="M116 727.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="731.5" text-anchor="end">37.4</text>
+<path d="M116 677.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="681.0" text-anchor="end">76.6</text>
+<path d="M116 626.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="630.5" text-anchor="end">115.8</text>
+<path d="M116 576.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="580.0" text-anchor="end">155</text>
+<text class="axis" font-size="12" x="127.31297709923658" y="799" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="799" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="799" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="799" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="799" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="799" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="824" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 759.00L221.59 757.53L315.86 752.38L410.14 743.97L504.41 705.42L598.69 592.83" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="759.00" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 12.952</title></circle>
+<circle cx="221.59" cy="757.53" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 14.097</title></circle>
+<circle cx="315.86" cy="752.38" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 18.092</title></circle>
+<circle cx="410.14" cy="743.97" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 24.62</title></circle>
+<circle cx="504.41" cy="705.42" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 54.54</title></circle>
+<circle cx="598.69" cy="592.83" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 141.92</title></circle>
+<path d="M127.31 760.02L221.59 758.39L315.86 757.24L410.14 752.67L504.41 744.64L598.69 707.21" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="760.02" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 12.16</title></circle>
+<circle cx="221.59" cy="758.39" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 13.427</title></circle>
+<circle cx="315.86" cy="757.24" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 14.323</title></circle>
+<circle cx="410.14" cy="752.67" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 17.87</title></circle>
+<circle cx="504.41" cy="744.64" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 24.096</title></circle>
+<circle cx="598.69" cy="707.21" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 53.149</title></circle>
+<path d="M127.31 761.02L221.59 759.49L315.86 758.41L410.14 755.24L504.41 748.04L598.69 730.80" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="761.02" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 11.386</title></circle>
+<circle cx="221.59" cy="759.49" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 12.571</title></circle>
+<circle cx="315.86" cy="758.41" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 13.413</title></circle>
+<circle cx="410.14" cy="755.24" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 15.875</title></circle>
+<circle cx="504.41" cy="748.04" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 21.46</title></circle>
+<circle cx="598.69" cy="730.80" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 34.844</title></circle>
+<path d="M127.31 761.07L221.59 760.11L315.86 758.92L410.14 756.86L504.41 751.39L598.69 738.70" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="761.07" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 11.346</title></circle>
+<circle cx="221.59" cy="760.11" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 12.096</title></circle>
+<circle cx="315.86" cy="758.92" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 13.019</title></circle>
+<circle cx="410.14" cy="756.86" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 14.618</title></circle>
+<circle cx="504.41" cy="751.39" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 18.861</title></circle>
+<circle cx="598.69" cy="738.70" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 28.709</title></circle>
+<path d="M127.31 760.91L221.59 759.68L315.86 758.52L410.14 755.31L504.41 748.13L598.69 729.41" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="760.91" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 11.469</title></circle>
+<circle cx="221.59" cy="759.68" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 12.426</title></circle>
+<circle cx="315.86" cy="758.52" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 13.325</title></circle>
+<circle cx="410.14" cy="755.31" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 15.815</title></circle>
+<circle cx="504.41" cy="748.13" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 21.387</title></circle>
+<circle cx="598.69" cy="729.41" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 35.922</title></circle>
+<path d="M127.31 760.97L221.59 759.65L315.86 758.80L410.14 756.79L504.41 750.99L598.69 737.89" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="760.97" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 11.429</title></circle>
+<circle cx="221.59" cy="759.65" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 12.449</title></circle>
+<circle cx="315.86" cy="758.80" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 13.106</title></circle>
+<circle cx="410.14" cy="756.79" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 14.671</title></circle>
+<circle cx="504.41" cy="750.99" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 19.171</title></circle>
+<circle cx="598.69" cy="737.89" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 29.341</title></circle>
+<path d="M127.31 761.17L221.59 759.92L315.86 758.98L410.14 757.70L504.41 753.75L598.69 745.15" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="761.17" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 11.272</title></circle>
+<circle cx="221.59" cy="759.92" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 12.238</title></circle>
+<circle cx="315.86" cy="758.98" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 12.967</title></circle>
+<circle cx="410.14" cy="757.70" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 13.96</title></circle>
+<circle cx="504.41" cy="753.75" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 17.028</title></circle>
+<circle cx="598.69" cy="745.15" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 23.706</title></circle>
+<path d="M127.31 760.81L221.59 759.00L315.86 758.52L410.14 754.58L504.41 746.62L598.69 722.52" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="760.81" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 11.547</title></circle>
+<circle cx="221.59" cy="759.00" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 12.952</title></circle>
+<circle cx="315.86" cy="758.52" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 13.323</title></circle>
+<circle cx="410.14" cy="754.58" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 16.387</title></circle>
+<circle cx="504.41" cy="746.62" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 22.565</title></circle>
+<circle cx="598.69" cy="722.52" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 41.268</title></circle>
+<path d="M127.31 760.70L221.59 759.38L315.86 758.86L410.14 757.15L504.41 746.59L598.69 744.96" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="760.70" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 11.632</title></circle>
+<circle cx="221.59" cy="759.38" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 12.663</title></circle>
+<circle cx="315.86" cy="758.86" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 13.062</title></circle>
+<circle cx="410.14" cy="757.15" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 14.388</title></circle>
+<circle cx="504.41" cy="746.59" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 22.584</title></circle>
+<circle cx="598.69" cy="744.96" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 23.848</title></circle>
+<path d="M127.31 760.78L221.59 760.07L315.86 759.04L410.14 757.03L504.41 751.47L598.69 740.64" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="760.78" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 11.569</title></circle>
+<circle cx="221.59" cy="760.07" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 12.122</title></circle>
+<circle cx="315.86" cy="759.04" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 12.919</title></circle>
+<circle cx="410.14" cy="757.03" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 14.485</title></circle>
+<circle cx="504.41" cy="751.47" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 18.798</title></circle>
+<circle cx="598.69" cy="740.64" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 27.204</title></circle>
+<path d="M127.31 760.78L221.59 759.44L315.86 758.51L410.14 754.70L504.41 746.63L598.69 722.52" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="127.31" cy="760.78" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 11.576</title></circle>
+<circle cx="221.59" cy="759.44" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 12.612</title></circle>
+<circle cx="315.86" cy="758.51" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 13.333</title></circle>
+<circle cx="410.14" cy="754.70" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 16.29</title></circle>
+<circle cx="504.41" cy="746.63" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 22.558</title></circle>
+<circle cx="598.69" cy="722.52" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 41.268</title></circle>
+<rect x="670" y="518" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="549" text-anchor="start">长程键值  ·  最长组困惑度</text>
+<path d="M748 778.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="782.0" text-anchor="end">-9.776</text>
+<path d="M748 727.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="731.5" text-anchor="end">37.84</text>
+<path d="M748 677.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="681.0" text-anchor="end">85.45</text>
+<path d="M748 626.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="630.5" text-anchor="end">133.1</text>
+<path d="M748 576.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="580.0" text-anchor="end">180.7</text>
+<text class="axis" font-size="12" x="759.3129770992366" y="799" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="799" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="799" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="799" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="799" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="799" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="824" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 761.12L853.59 760.37L947.86 756.92L1042.14 738.93L1136.41 686.90L1230.69 592.83" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.12" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 6.1426</title></circle>
+<circle cx="853.59" cy="760.37" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 6.8463</title></circle>
+<circle cx="947.86" cy="756.92" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 10.095</title></circle>
+<circle cx="1042.14" cy="738.93" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 27.055</title></circle>
+<circle cx="1136.41" cy="686.90" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 76.117</title></circle>
+<circle cx="1230.69" cy="592.83" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 164.8</title></circle>
+<path d="M759.31 761.14L853.59 760.48L947.86 757.70L1042.14 742.26L1136.41 737.13L1230.69 682.78" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.14" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 6.1218</title></circle>
+<circle cx="853.59" cy="760.48" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 6.7393</title></circle>
+<circle cx="947.86" cy="757.70" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 9.3649</title></circle>
+<circle cx="1042.14" cy="742.26" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 23.921</title></circle>
+<circle cx="1136.41" cy="737.13" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 28.754</title></circle>
+<circle cx="1230.69" cy="682.78" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 79.998</title></circle>
+<path d="M759.31 761.13L853.59 760.46L947.86 758.56L1042.14 746.37L1136.41 711.13L1230.69 650.02" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.13" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 6.1334</title></circle>
+<circle cx="853.59" cy="760.46" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 6.7609</title></circle>
+<circle cx="947.86" cy="758.56" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 8.5486</title></circle>
+<circle cx="1042.14" cy="746.37" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 20.048</title></circle>
+<circle cx="1136.41" cy="711.13" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 53.273</title></circle>
+<circle cx="1230.69" cy="650.02" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 110.89</title></circle>
+<path d="M759.31 761.13L853.59 760.47L947.86 758.81L1042.14 746.65L1136.41 717.87L1230.69 654.23" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.13" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 6.1298</title></circle>
+<circle cx="853.59" cy="760.47" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 6.7488</title></circle>
+<circle cx="947.86" cy="758.81" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 8.3196</title></circle>
+<circle cx="1042.14" cy="746.65" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 19.782</title></circle>
+<circle cx="1136.41" cy="717.87" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 46.918</title></circle>
+<circle cx="1230.69" cy="654.23" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 106.91</title></circle>
+<path d="M759.31 761.11L853.59 760.48L947.86 760.00L1042.14 747.23L1136.41 710.77L1230.69 642.36" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.11" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 6.1469</title></circle>
+<circle cx="853.59" cy="760.48" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 6.7409</title></circle>
+<circle cx="947.86" cy="760.00" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 7.1913</title></circle>
+<circle cx="1042.14" cy="747.23" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 19.233</title></circle>
+<circle cx="1136.41" cy="710.77" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 53.606</title></circle>
+<circle cx="1230.69" cy="642.36" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 118.11</title></circle>
+<path d="M759.31 761.15L853.59 760.46L947.86 759.90L1042.14 751.20L1136.41 721.12L1230.69 642.12" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.15" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 6.1139</title></circle>
+<circle cx="853.59" cy="760.46" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 6.7638</title></circle>
+<circle cx="947.86" cy="759.90" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 7.2905</title></circle>
+<circle cx="1042.14" cy="751.20" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 15.496</title></circle>
+<circle cx="1136.41" cy="721.12" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 43.849</title></circle>
+<circle cx="1230.69" cy="642.12" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 118.34</title></circle>
+<path d="M759.31 761.16L853.59 760.46L947.86 759.66L1042.14 753.59L1136.41 728.19L1230.69 675.58" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.16" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 6.0991</title></circle>
+<circle cx="853.59" cy="760.46" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 6.7581</title></circle>
+<circle cx="947.86" cy="759.66" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 7.5145</title></circle>
+<circle cx="1042.14" cy="753.59" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 13.24</title></circle>
+<circle cx="1136.41" cy="728.19" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 37.187</title></circle>
+<circle cx="1230.69" cy="675.58" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 86.789</title></circle>
+<path d="M759.31 761.11L853.59 760.45L947.86 759.94L1042.14 744.17L1136.41 740.30L1230.69 635.57" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.11" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 6.1496</title></circle>
+<circle cx="853.59" cy="760.45" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 6.7697</title></circle>
+<circle cx="947.86" cy="759.94" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 7.2536</title></circle>
+<circle cx="1042.14" cy="744.17" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 22.121</title></circle>
+<circle cx="1136.41" cy="740.30" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 25.767</title></circle>
+<circle cx="1230.69" cy="635.57" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 124.51</title></circle>
+<path d="M759.31 761.17L853.59 760.52L947.86 758.11L1042.14 756.09L1136.41 740.30L1230.69 696.54" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="761.17" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 6.0946</title></circle>
+<circle cx="853.59" cy="760.52" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 6.7074</title></circle>
+<circle cx="947.86" cy="758.11" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 8.9719</title></circle>
+<circle cx="1042.14" cy="756.09" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 10.878</title></circle>
+<circle cx="1136.41" cy="740.30" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 25.767</title></circle>
+<circle cx="1230.69" cy="696.54" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 67.026</title></circle>
+<path d="M759.31 760.60L853.59 759.73L947.86 759.15L1042.14 751.78L1136.41 726.82L1230.69 670.94" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="760.60" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 6.6264</title></circle>
+<circle cx="853.59" cy="759.73" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 7.4463</title></circle>
+<circle cx="947.86" cy="759.15" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 7.9928</title></circle>
+<circle cx="1042.14" cy="751.78" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 14.943</title></circle>
+<circle cx="1136.41" cy="726.82" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 38.478</title></circle>
+<circle cx="1230.69" cy="670.94" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 91.159</title></circle>
+<path d="M759.31 761.12L853.59 760.43L947.86 758.28L1042.14 744.33L1136.41 703.91L1230.69 696.54" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="759.31" cy="761.12" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 6.1359</title></circle>
+<circle cx="853.59" cy="760.43" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 6.7917</title></circle>
+<circle cx="947.86" cy="758.28" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 8.812</title></circle>
+<circle cx="1042.14" cy="744.33" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 21.968</title></circle>
+<circle cx="1136.41" cy="703.91" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 60.081</title></circle>
+<circle cx="1230.69" cy="696.54" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 67.026</title></circle>
+<rect x="38" y="870" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="901" text-anchor="start">连续原文  ·  末段困惑度</text>
+<path d="M116 1130.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1134.0" text-anchor="end">-2.09</text>
+<path d="M116 1079.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1083.5" text-anchor="end">37.15</text>
+<path d="M116 1029.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1033.0" text-anchor="end">76.38</text>
+<path d="M116 978.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="982.5" text-anchor="end">115.6</text>
+<path d="M116 928.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="932.0" text-anchor="end">154.9</text>
+<text class="axis" font-size="12" x="127.31297709923658" y="1151" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="1151" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="1151" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="1151" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="1151" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="1151" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="1176" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 1110.94L221.59 1109.12L315.86 1104.08L410.14 1095.69L504.41 1057.14L598.69 944.83" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1110.94" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 12.722</title></circle>
+<circle cx="221.59" cy="1109.12" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 14.13</title></circle>
+<circle cx="315.86" cy="1104.08" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 18.051</title></circle>
+<circle cx="410.14" cy="1095.69" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 24.567</title></circle>
+<circle cx="504.41" cy="1057.14" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 54.519</title></circle>
+<circle cx="598.69" cy="944.83" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 141.78</title></circle>
+<path d="M127.31 1112.00L221.59 1109.96L315.86 1108.54L410.14 1104.31L504.41 1096.37L598.69 1059.27" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1112.00" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 11.894</title></circle>
+<circle cx="221.59" cy="1109.96" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 13.478</title></circle>
+<circle cx="315.86" cy="1108.54" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 14.582</title></circle>
+<circle cx="410.14" cy="1104.31" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 17.869</title></circle>
+<circle cx="504.41" cy="1096.37" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 24.042</title></circle>
+<circle cx="598.69" cy="1059.27" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 52.864</title></circle>
+<path d="M127.31 1113.02L221.59 1110.99L315.86 1109.70L410.14 1106.79L504.41 1099.77L598.69 1082.89" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1113.02" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 11.105</title></circle>
+<circle cx="221.59" cy="1110.99" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 12.683</title></circle>
+<circle cx="315.86" cy="1109.70" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 13.679</title></circle>
+<circle cx="410.14" cy="1106.79" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 15.943</title></circle>
+<circle cx="504.41" cy="1099.77" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 21.401</title></circle>
+<circle cx="598.69" cy="1082.89" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 34.514</title></circle>
+<path d="M127.31 1113.08L221.59 1111.56L315.86 1110.15L410.14 1108.35L504.41 1103.13L598.69 1090.81" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1113.08" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 11.058</title></circle>
+<circle cx="221.59" cy="1111.56" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 12.236</title></circle>
+<circle cx="315.86" cy="1110.15" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 13.335</title></circle>
+<circle cx="410.14" cy="1108.35" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 14.734</title></circle>
+<circle cx="504.41" cy="1103.13" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 18.791</title></circle>
+<circle cx="598.69" cy="1090.81" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 28.357</title></circle>
+<path d="M127.31 1112.95L221.59 1111.17L315.86 1109.81L410.14 1106.86L504.41 1099.87L598.69 1081.51" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1112.95" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 11.154</title></circle>
+<circle cx="221.59" cy="1111.17" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 12.542</title></circle>
+<circle cx="315.86" cy="1109.81" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 13.597</title></circle>
+<circle cx="410.14" cy="1106.86" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 15.891</title></circle>
+<circle cx="504.41" cy="1099.87" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 21.322</title></circle>
+<circle cx="598.69" cy="1081.51" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 35.586</title></circle>
+<path d="M127.31 1112.99L221.59 1111.16L315.86 1110.05L410.14 1108.27L504.41 1102.74L598.69 1090.00" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1112.99" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 11.128</title></circle>
+<circle cx="221.59" cy="1111.16" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 12.552</title></circle>
+<circle cx="315.86" cy="1110.05" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 13.413</title></circle>
+<circle cx="410.14" cy="1108.27" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 14.795</title></circle>
+<circle cx="504.41" cy="1102.74" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 19.093</title></circle>
+<circle cx="598.69" cy="1090.00" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 28.991</title></circle>
+<path d="M127.31 1113.17L221.59 1111.40L315.86 1110.20L410.14 1109.16L504.41 1105.46L598.69 1097.25" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1113.17" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 10.989</title></circle>
+<circle cx="221.59" cy="1111.40" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 12.359</title></circle>
+<circle cx="315.86" cy="1110.20" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 13.294</title></circle>
+<circle cx="410.14" cy="1109.16" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 14.1</title></circle>
+<circle cx="504.41" cy="1105.46" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 16.978</title></circle>
+<circle cx="598.69" cy="1097.25" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 23.355</title></circle>
+<path d="M127.31 1112.82L221.59 1110.48L315.86 1109.78L410.14 1106.15L504.41 1098.35L598.69 1074.61" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1112.82" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 11.26</title></circle>
+<circle cx="221.59" cy="1110.48" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 13.077</title></circle>
+<circle cx="315.86" cy="1109.78" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 13.621</title></circle>
+<circle cx="410.14" cy="1106.15" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 16.441</title></circle>
+<circle cx="504.41" cy="1098.35" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 22.5</title></circle>
+<circle cx="598.69" cy="1074.61" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 40.949</title></circle>
+<path d="M127.31 1112.69L221.59 1110.89L315.86 1110.09L410.14 1108.61L504.41 1098.33L598.69 1097.08" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1112.69" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 11.359</title></circle>
+<circle cx="221.59" cy="1110.89" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 12.758</title></circle>
+<circle cx="315.86" cy="1110.09" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 13.378</title></circle>
+<circle cx="410.14" cy="1108.61" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 14.527</title></circle>
+<circle cx="504.41" cy="1098.33" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 22.519</title></circle>
+<circle cx="598.69" cy="1097.08" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 23.486</title></circle>
+<path d="M127.31 1112.62L221.59 1111.55L315.86 1110.28L410.14 1108.50L504.41 1103.20L598.69 1092.74" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1112.62" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 11.41</title></circle>
+<circle cx="221.59" cy="1111.55" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 12.247</title></circle>
+<circle cx="315.86" cy="1110.28" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 13.235</title></circle>
+<circle cx="410.14" cy="1108.50" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 14.617</title></circle>
+<circle cx="504.41" cy="1103.20" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 18.736</title></circle>
+<circle cx="598.69" cy="1092.74" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 26.859</title></circle>
+<path d="M127.31 1112.81L221.59 1110.91L315.86 1109.74L410.14 1106.28L504.41 1098.36L598.69 1074.61" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="127.31" cy="1112.81" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 11.264</title></circle>
+<circle cx="221.59" cy="1110.91" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 12.742</title></circle>
+<circle cx="315.86" cy="1109.74" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 13.649</title></circle>
+<circle cx="410.14" cy="1106.28" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 16.344</title></circle>
+<circle cx="504.41" cy="1098.36" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 22.493</title></circle>
+<circle cx="598.69" cy="1074.61" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 40.949</title></circle>
+<rect x="670" y="870" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="901" text-anchor="start">长程键值  ·  末段困惑度</text>
+<path d="M748 1130.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1134.0" text-anchor="end">-16.71</text>
+<path d="M748 1079.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1083.5" text-anchor="end">47</text>
+<path d="M748 1029.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1033.0" text-anchor="end">110.7</text>
+<path d="M748 978.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="982.5" text-anchor="end">174.4</text>
+<path d="M748 928.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="932.0" text-anchor="end">238.1</text>
+<text class="axis" font-size="12" x="759.3129770992366" y="1151" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="1151" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="1151" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="1151" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="1151" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="1151" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="1176" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 1113.02L853.59 1112.25L947.86 1108.21L1042.14 1086.37L1136.41 1029.41L1230.69 944.83" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.02" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 4.7068</title></circle>
+<circle cx="853.59" cy="1112.25" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 5.6798</title></circle>
+<circle cx="947.86" cy="1108.21" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 10.778</title></circle>
+<circle cx="1042.14" cy="1086.37" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 38.332</title></circle>
+<circle cx="1136.41" cy="1029.41" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 110.19</title></circle>
+<circle cx="1230.69" cy="944.83" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 216.9</title></circle>
+<path d="M759.31 1113.11L853.59 1112.38L947.86 1109.00L1042.14 1089.77L1136.41 1079.93L1230.69 1016.27" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.11" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 4.5949</title></circle>
+<circle cx="853.59" cy="1112.38" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 5.5149</title></circle>
+<circle cx="947.86" cy="1109.00" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 9.789</title></circle>
+<circle cx="1042.14" cy="1089.77" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 34.041</title></circle>
+<circle cx="1136.41" cy="1079.93" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 46.46</title></circle>
+<circle cx="1230.69" cy="1016.27" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 126.77</title></circle>
+<path d="M759.31 1113.15L853.59 1112.35L947.86 1110.03L1042.14 1095.21L1136.41 1052.83L1230.69 986.62" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.15" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 4.5432</title></circle>
+<circle cx="853.59" cy="1112.35" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 5.5553</title></circle>
+<circle cx="947.86" cy="1110.03" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 8.4893</title></circle>
+<circle cx="1042.14" cy="1095.21" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 27.177</title></circle>
+<circle cx="1136.41" cy="1052.83" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 80.653</title></circle>
+<circle cx="1230.69" cy="986.62" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 164.19</title></circle>
+<path d="M759.31 1113.07L853.59 1112.36L947.86 1110.09L1042.14 1093.62L1136.41 1047.22L1230.69 971.56" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.07" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 4.6554</title></circle>
+<circle cx="853.59" cy="1112.36" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 5.5511</title></circle>
+<circle cx="947.86" cy="1110.09" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 8.4091</title></circle>
+<circle cx="1042.14" cy="1093.62" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 29.19</title></circle>
+<circle cx="1136.41" cy="1047.22" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 87.725</title></circle>
+<circle cx="1230.69" cy="971.56" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 183.19</title></circle>
+<path d="M759.31 1113.12L853.59 1112.37L947.86 1111.50L1042.14 1095.36L1136.41 1049.27L1230.69 975.62" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.12" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 4.5844</title></circle>
+<circle cx="853.59" cy="1112.37" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 5.5288</title></circle>
+<circle cx="947.86" cy="1111.50" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 6.6327</title></circle>
+<circle cx="1042.14" cy="1095.36" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 26.996</title></circle>
+<circle cx="1136.41" cy="1049.27" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 85.14</title></circle>
+<circle cx="1230.69" cy="975.62" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 178.06</title></circle>
+<path d="M759.31 1113.13L853.59 1112.35L947.86 1111.46L1042.14 1100.40L1136.41 1058.83L1230.69 976.31" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.13" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 4.5682</title></circle>
+<circle cx="853.59" cy="1112.35" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 5.5616</title></circle>
+<circle cx="947.86" cy="1111.46" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 6.6868</title></circle>
+<circle cx="1042.14" cy="1100.40" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 20.639</title></circle>
+<circle cx="1136.41" cy="1058.83" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 73.076</title></circle>
+<circle cx="1230.69" cy="976.31" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 177.2</title></circle>
+<path d="M759.31 1113.12L853.59 1112.37L947.86 1111.14L1042.14 1103.74L1136.41 1066.45L1230.69 1000.98" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.12" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 4.5815</title></circle>
+<circle cx="853.59" cy="1112.37" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 5.5382</title></circle>
+<circle cx="947.86" cy="1111.14" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 7.0818</title></circle>
+<circle cx="1042.14" cy="1103.74" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 16.425</title></circle>
+<circle cx="1136.41" cy="1066.45" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 63.47</title></circle>
+<circle cx="1230.69" cy="1000.98" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 146.06</title></circle>
+<path d="M759.31 1113.13L853.59 1112.35L947.86 1111.43L1042.14 1091.78L1136.41 1083.43L1230.69 973.71" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.13" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 4.5699</title></circle>
+<circle cx="853.59" cy="1112.35" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 5.558</title></circle>
+<circle cx="947.86" cy="1111.43" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 6.7136</title></circle>
+<circle cx="1042.14" cy="1091.78" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 31.51</title></circle>
+<circle cx="1136.41" cy="1083.43" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 42.04</title></circle>
+<circle cx="1230.69" cy="973.71" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 180.47</title></circle>
+<path d="M759.31 1113.17L853.59 1112.41L947.86 1109.42L1042.14 1107.02L1136.41 1083.43L1230.69 1029.40" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1113.17" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 4.5279</title></circle>
+<circle cx="853.59" cy="1112.41" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 5.4789</title></circle>
+<circle cx="947.86" cy="1109.42" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 9.2518</title></circle>
+<circle cx="1042.14" cy="1107.02" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 12.288</title></circle>
+<circle cx="1136.41" cy="1083.43" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 42.04</title></circle>
+<circle cx="1230.69" cy="1029.40" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 110.21</title></circle>
+<path d="M759.31 1112.55L853.59 1111.37L947.86 1110.31L1042.14 1096.55L1136.41 1041.99L1230.69 975.31" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1112.55" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 5.311</title></circle>
+<circle cx="853.59" cy="1111.37" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 6.792</title></circle>
+<circle cx="947.86" cy="1110.31" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 8.1285</title></circle>
+<circle cx="1042.14" cy="1096.55" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 25.492</title></circle>
+<circle cx="1136.41" cy="1041.99" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 94.324</title></circle>
+<circle cx="1230.69" cy="975.31" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 178.45</title></circle>
+<path d="M759.31 1113.11L853.59 1112.35L947.86 1109.63L1042.14 1092.02L1136.41 1044.78L1230.69 1029.40" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="759.31" cy="1113.11" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 4.5997</title></circle>
+<circle cx="853.59" cy="1112.35" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 5.5561</title></circle>
+<circle cx="947.86" cy="1109.63" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 8.9947</title></circle>
+<circle cx="1042.14" cy="1092.02" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 31.203</title></circle>
+<circle cx="1136.41" cy="1044.78" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 90.805</title></circle>
+<circle cx="1230.69" cy="1029.40" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 110.21</title></circle>
+<rect x="38" y="1222" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="1253" text-anchor="start">连续原文  ·  整体准确率</text>
+<path d="M116 1482.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1486.0" text-anchor="end">10.0%</text>
+<path d="M116 1431.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1435.5" text-anchor="end">15.7%</text>
+<path d="M116 1381.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1385.0" text-anchor="end">21.3%</text>
+<path d="M116 1330.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1334.5" text-anchor="end">26.9%</text>
+<path d="M116 1280.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1284.0" text-anchor="end">32.6%</text>
+<text class="axis" font-size="12" x="127.31297709923658" y="1503" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="1503" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="1503" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="1503" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="1503" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="1503" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="1528" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 1330.88L221.59 1342.69L315.86 1362.54L410.14 1415.83L504.41 1421.23L598.69 1465.17" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1330.88" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 0.26896</title></circle>
+<circle cx="221.59" cy="1342.69" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 0.25579</title></circle>
+<circle cx="315.86" cy="1362.54" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 0.23365</title></circle>
+<circle cx="410.14" cy="1415.83" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 0.17421</title></circle>
+<circle cx="504.41" cy="1421.23" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 0.16818</title></circle>
+<circle cx="598.69" cy="1465.17" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 0.11918</title></circle>
+<path d="M127.31 1316.83L221.59 1336.63L315.86 1341.72L410.14 1363.58L504.41 1415.97L598.69 1417.35" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1316.83" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 0.28464</title></circle>
+<circle cx="221.59" cy="1336.63" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 0.26255</title></circle>
+<circle cx="315.86" cy="1341.72" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 0.25688</title></circle>
+<circle cx="410.14" cy="1363.58" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 0.23249</title></circle>
+<circle cx="504.41" cy="1415.97" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 0.17406</title></circle>
+<circle cx="598.69" cy="1417.35" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 0.17251</title></circle>
+<path d="M127.31 1298.76L221.59 1332.06L315.86 1337.59L410.14 1352.67L504.41 1399.50L598.69 1427.75" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1298.76" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 0.30479</title></circle>
+<circle cx="221.59" cy="1332.06" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 0.26765</title></circle>
+<circle cx="315.86" cy="1337.59" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 0.26148</title></circle>
+<circle cx="410.14" cy="1352.67" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 0.24466</title></circle>
+<circle cx="504.41" cy="1399.50" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 0.19243</title></circle>
+<circle cx="598.69" cy="1427.75" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 0.16091</title></circle>
+<path d="M127.31 1298.67L221.59 1321.72L315.86 1334.62L410.14 1345.80L504.41 1370.03L598.69 1423.91" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1298.67" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 0.3049</title></circle>
+<circle cx="221.59" cy="1321.72" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 0.27918</title></circle>
+<circle cx="315.86" cy="1334.62" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 0.2648</title></circle>
+<circle cx="410.14" cy="1345.80" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 0.25232</title></circle>
+<circle cx="504.41" cy="1370.03" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 0.2253</title></circle>
+<circle cx="598.69" cy="1423.91" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 0.16519</title></circle>
+<path d="M127.31 1303.65L221.59 1330.86L315.86 1336.27L410.14 1351.22L504.41 1401.34L598.69 1426.21" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1303.65" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 0.29933</title></circle>
+<circle cx="221.59" cy="1330.86" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 0.26899</title></circle>
+<circle cx="315.86" cy="1336.27" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 0.26295</title></circle>
+<circle cx="410.14" cy="1351.22" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 0.24628</title></circle>
+<circle cx="504.41" cy="1401.34" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 0.19038</title></circle>
+<circle cx="598.69" cy="1426.21" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 0.16263</title></circle>
+<path d="M127.31 1302.87L221.59 1331.11L315.86 1336.90L410.14 1347.38L504.41 1376.18L598.69 1423.14" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1302.87" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 0.30021</title></circle>
+<circle cx="221.59" cy="1331.11" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 0.26871</title></circle>
+<circle cx="315.86" cy="1336.90" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 0.26225</title></circle>
+<circle cx="410.14" cy="1347.38" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 0.25056</title></circle>
+<circle cx="504.41" cy="1376.18" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 0.21844</title></circle>
+<circle cx="598.69" cy="1423.14" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 0.16605</title></circle>
+<path d="M127.31 1297.41L221.59 1328.40L315.86 1335.94L410.14 1343.81L504.41 1363.17L598.69 1408.11" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1297.41" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 0.3063</title></circle>
+<circle cx="221.59" cy="1328.40" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 0.27173</title></circle>
+<circle cx="315.86" cy="1335.94" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 0.26332</title></circle>
+<circle cx="410.14" cy="1343.81" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 0.25454</title></circle>
+<circle cx="504.41" cy="1363.17" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 0.23295</title></circle>
+<circle cx="598.69" cy="1408.11" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 0.18282</title></circle>
+<path d="M127.31 1305.59L221.59 1335.29L315.86 1336.63L410.14 1357.07L504.41 1412.91L598.69 1425.99" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1305.59" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 0.29717</title></circle>
+<circle cx="221.59" cy="1335.29" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 0.26405</title></circle>
+<circle cx="315.86" cy="1336.63" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 0.26256</title></circle>
+<circle cx="410.14" cy="1357.07" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 0.23975</title></circle>
+<circle cx="504.41" cy="1412.91" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 0.17747</title></circle>
+<circle cx="598.69" cy="1425.99" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 0.16288</title></circle>
+<path d="M127.31 1306.41L221.59 1333.68L315.86 1337.99L410.14 1344.81L504.41 1412.80L598.69 1420.03" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1306.41" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 0.29626</title></circle>
+<circle cx="221.59" cy="1333.68" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 0.26584</title></circle>
+<circle cx="315.86" cy="1337.99" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 0.26103</title></circle>
+<circle cx="410.14" cy="1344.81" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 0.25342</title></circle>
+<circle cx="504.41" cy="1412.80" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 0.17759</title></circle>
+<circle cx="598.69" cy="1420.03" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 0.16952</title></circle>
+<path d="M127.31 1296.83L221.59 1320.56L315.86 1334.01L410.14 1343.44L504.41 1371.33L598.69 1423.73" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1296.83" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 0.30694</title></circle>
+<circle cx="221.59" cy="1320.56" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 0.28047</title></circle>
+<circle cx="315.86" cy="1334.01" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 0.26548</title></circle>
+<circle cx="410.14" cy="1343.44" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 0.25496</title></circle>
+<circle cx="504.41" cy="1371.33" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 0.22385</title></circle>
+<circle cx="598.69" cy="1423.73" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 0.1654</title></circle>
+<path d="M127.31 1305.36L221.59 1334.40L315.86 1337.21L410.14 1354.51L504.41 1412.87L598.69 1425.99" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="127.31" cy="1305.36" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 0.29743</title></circle>
+<circle cx="221.59" cy="1334.40" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 0.26504</title></circle>
+<circle cx="315.86" cy="1337.21" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 0.26191</title></circle>
+<circle cx="410.14" cy="1354.51" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 0.24261</title></circle>
+<circle cx="504.41" cy="1412.87" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 0.17751</title></circle>
+<circle cx="598.69" cy="1425.99" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 0.16288</title></circle>
+<rect x="670" y="1222" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="1253" text-anchor="start">长程键值  ·  整体准确率</text>
+<path d="M748 1482.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1486.0" text-anchor="end">6.9%</text>
+<path d="M748 1431.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1435.5" text-anchor="end">19.4%</text>
+<path d="M748 1381.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1385.0" text-anchor="end">32.0%</text>
+<path d="M748 1330.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1334.5" text-anchor="end">44.5%</text>
+<path d="M748 1280.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1284.0" text-anchor="end">57.1%</text>
+<text class="axis" font-size="12" x="759.3129770992366" y="1503" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="1503" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="1503" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="1503" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="1503" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="1503" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="1528" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 1297.96L853.59 1310.71L947.86 1331.29L1042.14 1352.29L1136.41 1405.87L1230.69 1465.17" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1297.96" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 0.52628</title></circle>
+<circle cx="853.59" cy="1310.71" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 0.49459</title></circle>
+<circle cx="947.86" cy="1331.29" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 0.44346</title></circle>
+<circle cx="1042.14" cy="1352.29" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 0.39126</title></circle>
+<circle cx="1136.41" cy="1405.87" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 0.25812</title></circle>
+<circle cx="1230.69" cy="1465.17" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 0.11075</title></circle>
+<path d="M759.31 1297.76L853.59 1310.66L947.86 1330.91L1042.14 1349.09L1136.41 1355.79L1230.69 1399.92" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1297.76" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 0.52679</title></circle>
+<circle cx="853.59" cy="1310.66" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 0.49473</title></circle>
+<circle cx="947.86" cy="1330.91" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 0.44439</title></circle>
+<circle cx="1042.14" cy="1349.09" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 0.39921</title></circle>
+<circle cx="1136.41" cy="1355.79" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 0.38258</title></circle>
+<circle cx="1230.69" cy="1399.92" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 0.27289</title></circle>
+<path d="M759.31 1296.94L853.59 1310.91L947.86 1329.93L1042.14 1345.34L1136.41 1389.37L1230.69 1423.13" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1296.94" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 0.52882</title></circle>
+<circle cx="853.59" cy="1310.91" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 0.4941</title></circle>
+<circle cx="947.86" cy="1329.93" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 0.44683</title></circle>
+<circle cx="1042.14" cy="1345.34" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 0.40854</title></circle>
+<circle cx="1136.41" cy="1389.37" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 0.29912</title></circle>
+<circle cx="1230.69" cy="1423.13" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 0.21523</title></circle>
+<path d="M759.31 1297.32L853.59 1310.79L947.86 1329.71L1042.14 1351.52L1136.41 1412.91L1230.69 1448.27" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1297.32" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 0.52787</title></circle>
+<circle cx="853.59" cy="1310.79" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 0.4944</title></circle>
+<circle cx="947.86" cy="1329.71" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 0.44738</title></circle>
+<circle cx="1042.14" cy="1351.52" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 0.39319</title></circle>
+<circle cx="1136.41" cy="1412.91" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 0.24061</title></circle>
+<circle cx="1230.69" cy="1448.27" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 0.15274</title></circle>
+<path d="M759.31 1297.01L853.59 1310.92L947.86 1328.38L1042.14 1345.28L1136.41 1396.62L1230.69 1437.45" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1297.01" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 0.52865</title></circle>
+<circle cx="853.59" cy="1310.92" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 0.49407</title></circle>
+<circle cx="947.86" cy="1328.38" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 0.45069</title></circle>
+<circle cx="1042.14" cy="1345.28" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 0.40868</title></circle>
+<circle cx="1136.41" cy="1396.62" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 0.2811</title></circle>
+<circle cx="1230.69" cy="1437.45" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 0.17964</title></circle>
+<path d="M759.31 1296.83L853.59 1310.93L947.86 1328.53L1042.14 1343.29L1136.41 1387.49L1230.69 1429.16" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1296.83" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 0.52909</title></circle>
+<circle cx="853.59" cy="1310.93" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 0.49405</title></circle>
+<circle cx="947.86" cy="1328.53" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 0.45031</title></circle>
+<circle cx="1042.14" cy="1343.29" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 0.41363</title></circle>
+<circle cx="1136.41" cy="1387.49" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 0.30379</title></circle>
+<circle cx="1230.69" cy="1429.16" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 0.20022</title></circle>
+<path d="M759.31 1297.28L853.59 1310.72L947.86 1328.50L1042.14 1342.55L1136.41 1379.52L1230.69 1435.70" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1297.28" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 0.52798</title></circle>
+<circle cx="853.59" cy="1310.72" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 0.49456</title></circle>
+<circle cx="947.86" cy="1328.50" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 0.45038</title></circle>
+<circle cx="1042.14" cy="1342.55" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 0.41547</title></circle>
+<circle cx="1136.41" cy="1379.52" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 0.3236</title></circle>
+<circle cx="1230.69" cy="1435.70" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 0.18397</title></circle>
+<path d="M759.31 1297.20L853.59 1310.85L947.86 1328.36L1042.14 1346.87L1136.41 1352.42L1230.69 1433.00" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1297.20" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 0.52817</title></circle>
+<circle cx="853.59" cy="1310.85" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 0.49426</title></circle>
+<circle cx="947.86" cy="1328.36" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 0.45073</title></circle>
+<circle cx="1042.14" cy="1346.87" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 0.40473</title></circle>
+<circle cx="1136.41" cy="1352.42" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 0.39093</title></circle>
+<circle cx="1230.69" cy="1433.00" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 0.19069</title></circle>
+<path d="M759.31 1297.00L853.59 1310.81L947.86 1330.52L1042.14 1341.53L1136.41 1352.42L1230.69 1397.01" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1297.00" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 0.52868</title></circle>
+<circle cx="853.59" cy="1310.81" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 0.49435</title></circle>
+<circle cx="947.86" cy="1330.52" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 0.44537</title></circle>
+<circle cx="1042.14" cy="1341.53" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 0.418</title></circle>
+<circle cx="1136.41" cy="1352.42" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 0.39093</title></circle>
+<circle cx="1230.69" cy="1397.01" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 0.28013</title></circle>
+<path d="M759.31 1299.21L853.59 1310.74L947.86 1328.70L1042.14 1354.48L1136.41 1379.80L1230.69 1420.48" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1299.21" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 0.52318</title></circle>
+<circle cx="853.59" cy="1310.74" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 0.49453</title></circle>
+<circle cx="947.86" cy="1328.70" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 0.44989</title></circle>
+<circle cx="1042.14" cy="1354.48" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 0.38581</title></circle>
+<circle cx="1136.41" cy="1379.80" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 0.32291</title></circle>
+<circle cx="1230.69" cy="1420.48" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 0.22181</title></circle>
+<path d="M759.31 1297.49L853.59 1310.83L947.86 1330.36L1042.14 1346.67L1136.41 1400.71L1230.69 1397.01" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="759.31" cy="1297.49" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 0.52746</title></circle>
+<circle cx="853.59" cy="1310.83" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 0.49429</title></circle>
+<circle cx="947.86" cy="1330.36" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 0.44576</title></circle>
+<circle cx="1042.14" cy="1346.67" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 0.40524</title></circle>
+<circle cx="1136.41" cy="1400.71" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 0.27094</title></circle>
+<circle cx="1230.69" cy="1397.01" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 0.28013</title></circle>
+<rect x="38" y="1574" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="58" y="1605" text-anchor="start">连续原文  ·  末段准确率</text>
+<path d="M116 1834.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1838.0" text-anchor="end">10.1%</text>
+<path d="M116 1783.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1787.5" text-anchor="end">15.9%</text>
+<path d="M116 1733.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1737.0" text-anchor="end">21.7%</text>
+<path d="M116 1682.5H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1686.5" text-anchor="end">27.5%</text>
+<path d="M116 1632.0H610" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="108" y="1636.0" text-anchor="end">33.3%</text>
+<text class="axis" font-size="12" x="127.31297709923658" y="1855" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="221.58778625954193" y="1855" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="315.8625954198473" y="1855" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="410.1374045801527" y="1855" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="504.41221374045807" y="1855" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="598.6870229007634" y="1855" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="363.0" y="1880" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M127.31 1684.76L221.59 1696.75L315.86 1719.19L410.14 1770.23L504.41 1774.90L598.69 1817.17" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1684.76" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 0.27254</title></circle>
+<circle cx="221.59" cy="1696.75" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 0.25874</title></circle>
+<circle cx="315.86" cy="1719.19" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 0.23292</title></circle>
+<circle cx="410.14" cy="1770.23" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 0.17418</title></circle>
+<circle cx="504.41" cy="1774.90" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 0.16881</title></circle>
+<circle cx="598.69" cy="1817.17" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 0.12016</title></circle>
+<path d="M127.31 1669.17L221.59 1689.89L315.86 1697.93L410.14 1719.09L504.41 1771.38L598.69 1771.80" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1669.17" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 0.29049</title></circle>
+<circle cx="221.59" cy="1689.89" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 0.26664</title></circle>
+<circle cx="315.86" cy="1697.93" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 0.25739</title></circle>
+<circle cx="410.14" cy="1719.09" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 0.23303</title></circle>
+<circle cx="504.41" cy="1771.38" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 0.17286</title></circle>
+<circle cx="598.69" cy="1771.80" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 0.17237</title></circle>
+<path d="M127.31 1649.73L221.59 1685.76L315.86 1694.08L410.14 1708.85L504.41 1754.17L598.69 1782.10" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1649.73" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 0.31287</title></circle>
+<circle cx="221.59" cy="1685.76" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 0.27139</title></circle>
+<circle cx="315.86" cy="1694.08" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 0.26182</title></circle>
+<circle cx="410.14" cy="1708.85" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 0.24482</title></circle>
+<circle cx="504.41" cy="1754.17" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 0.19266</title></circle>
+<circle cx="598.69" cy="1782.10" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 0.16052</title></circle>
+<path d="M127.31 1650.96L221.59 1676.29L315.86 1691.73L410.14 1701.03L504.41 1725.27L598.69 1778.32" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1650.96" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 0.31144</title></circle>
+<circle cx="221.59" cy="1676.29" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 0.2823</title></circle>
+<circle cx="315.86" cy="1691.73" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 0.26452</title></circle>
+<circle cx="410.14" cy="1701.03" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 0.25383</title></circle>
+<circle cx="504.41" cy="1725.27" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 0.22593</title></circle>
+<circle cx="598.69" cy="1778.32" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 0.16486</title></circle>
+<path d="M127.31 1654.81L221.59 1685.09L315.86 1692.16L410.14 1707.14L504.41 1756.41L598.69 1781.05" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1654.81" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 0.30702</title></circle>
+<circle cx="221.59" cy="1685.09" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 0.27217</title></circle>
+<circle cx="315.86" cy="1692.16" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 0.26403</title></circle>
+<circle cx="410.14" cy="1707.14" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 0.24679</title></circle>
+<circle cx="504.41" cy="1756.41" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 0.19008</title></circle>
+<circle cx="598.69" cy="1781.05" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 0.16172</title></circle>
+<path d="M127.31 1654.65L221.59 1684.64L315.86 1693.32L410.14 1702.38L504.41 1730.74L598.69 1777.49" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1654.65" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 0.3072</title></circle>
+<circle cx="221.59" cy="1684.64" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 0.27268</title></circle>
+<circle cx="315.86" cy="1693.32" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 0.2627</title></circle>
+<circle cx="410.14" cy="1702.38" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 0.25226</title></circle>
+<circle cx="504.41" cy="1730.74" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 0.21963</title></circle>
+<circle cx="598.69" cy="1777.49" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 0.16582</title></circle>
+<path d="M127.31 1648.83L221.59 1682.58L315.86 1692.41L410.14 1699.11L504.41 1718.29L598.69 1762.64" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1648.83" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 0.31389</title></circle>
+<circle cx="221.59" cy="1682.58" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 0.27506</title></circle>
+<circle cx="315.86" cy="1692.41" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 0.26374</title></circle>
+<circle cx="410.14" cy="1699.11" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 0.25603</title></circle>
+<circle cx="504.41" cy="1718.29" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 0.23395</title></circle>
+<circle cx="598.69" cy="1762.64" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 0.18291</title></circle>
+<path d="M127.31 1657.61L221.59 1688.73L315.86 1692.92L410.14 1711.61L504.41 1768.38L598.69 1780.21" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1657.61" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 0.30379</title></circle>
+<circle cx="221.59" cy="1688.73" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 0.26797</title></circle>
+<circle cx="315.86" cy="1692.92" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 0.26316</title></circle>
+<circle cx="410.14" cy="1711.61" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 0.24164</title></circle>
+<circle cx="504.41" cy="1768.38" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 0.17631</title></circle>
+<circle cx="598.69" cy="1780.21" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 0.1627</title></circle>
+<path d="M127.31 1657.47L221.59 1686.91L315.86 1695.02L410.14 1699.81L504.41 1768.19L598.69 1775.46" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1657.47" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 0.30396</title></circle>
+<circle cx="221.59" cy="1686.91" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 0.27008</title></circle>
+<circle cx="315.86" cy="1695.02" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 0.26074</title></circle>
+<circle cx="410.14" cy="1699.81" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 0.25522</title></circle>
+<circle cx="504.41" cy="1768.19" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 0.17653</title></circle>
+<circle cx="598.69" cy="1775.46" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 0.16815</title></circle>
+<path d="M127.31 1653.54L221.59 1676.19L315.86 1691.66L410.14 1699.46L504.41 1726.75L598.69 1778.64" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="127.31" cy="1653.54" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 0.30848</title></circle>
+<circle cx="221.59" cy="1676.19" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 0.28241</title></circle>
+<circle cx="315.86" cy="1691.66" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 0.2646</title></circle>
+<circle cx="410.14" cy="1699.46" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 0.25563</title></circle>
+<circle cx="504.41" cy="1726.75" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 0.22422</title></circle>
+<circle cx="598.69" cy="1778.64" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 0.1645</title></circle>
+<path d="M127.31 1657.21L221.59 1689.08L315.86 1693.84L410.14 1709.35L504.41 1768.20L598.69 1780.21" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="127.31" cy="1657.21" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 0.30425</title></circle>
+<circle cx="221.59" cy="1689.08" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 0.26757</title></circle>
+<circle cx="315.86" cy="1693.84" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 0.2621</title></circle>
+<circle cx="410.14" cy="1709.35" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 0.24425</title></circle>
+<circle cx="504.41" cy="1768.20" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 0.17651</title></circle>
+<circle cx="598.69" cy="1780.21" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 0.1627</title></circle>
+<rect x="670" y="1574" width="610" height="328" rx="11" fill="white"/>
+<text class="h" font-size="16" x="690" y="1605" text-anchor="start">长程键值  ·  末段准确率</text>
+<path d="M748 1834.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1838.0" text-anchor="end">-4.5%</text>
+<path d="M748 1783.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1787.5" text-anchor="end">11.1%</text>
+<path d="M748 1733.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1737.0" text-anchor="end">26.7%</text>
+<path d="M748 1682.5H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1686.5" text-anchor="end">42.3%</text>
+<path d="M748 1632.0H1242" stroke="#e6ebea"/>
+<text class="axis" font-size="12" x="740" y="1636.0" text-anchor="end">57.9%</text>
+<text class="axis" font-size="12" x="759.3129770992366" y="1855" text-anchor="middle">512</text>
+<text class="axis" font-size="12" x="853.587786259542" y="1855" text-anchor="middle">1024</text>
+<text class="axis" font-size="12" x="947.8625954198474" y="1855" text-anchor="middle">2048</text>
+<text class="axis" font-size="12" x="1042.1374045801526" y="1855" text-anchor="middle">4096</text>
+<text class="axis" font-size="12" x="1136.4122137404581" y="1855" text-anchor="middle">8192</text>
+<text class="axis" font-size="12" x="1230.6870229007634" y="1855" text-anchor="middle">16384</text>
+<text class="axis" font-size="13" x="995.0" y="1880" text-anchor="middle">最大窗口 L（字节词元）</text>
+<path d="M759.31 1651.84L853.59 1672.21L947.86 1706.10L1042.14 1735.06L1136.41 1780.13L1230.69 1813.17" fill="none" stroke="#4462a0" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1651.84" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 512 · 0.51773</title></circle>
+<circle cx="853.59" cy="1672.21" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 1024 · 0.45485</title></circle>
+<circle cx="947.86" cy="1706.10" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 2048 · 0.35022</title></circle>
+<circle cx="1042.14" cy="1735.06" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 4096 · 0.26081</title></circle>
+<circle cx="1136.41" cy="1780.13" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 8192 · 0.12169</title></circle>
+<circle cx="1230.69" cy="1813.17" r="2.7" stroke="white" stroke-width=".9" fill="#4462a0"><title>完整 4 · 16384 · 0.019684</title></circle>
+<path d="M759.31 1650.64L853.59 1671.94L947.86 1705.56L1042.14 1730.63L1136.41 1740.90L1230.69 1785.71" fill="none" stroke="#74889b" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1650.64" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 512 · 0.52142</title></circle>
+<circle cx="853.59" cy="1671.94" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 1024 · 0.45566</title></circle>
+<circle cx="947.86" cy="1705.56" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 2048 · 0.35189</title></circle>
+<circle cx="1042.14" cy="1730.63" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 4096 · 0.27448</title></circle>
+<circle cx="1136.41" cy="1740.90" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 8192 · 0.24279</title></circle>
+<circle cx="1230.69" cy="1785.71" r="2.7" stroke="white" stroke-width=".9" fill="#74889b"><title>完整 2 · 16384 · 0.10444</title></circle>
+<path d="M759.31 1648.83L853.59 1672.37L947.86 1703.74L1042.14 1724.49L1136.41 1761.55L1230.69 1800.66" fill="none" stroke="#805eba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1648.83" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 512 · 0.52701</title></circle>
+<circle cx="853.59" cy="1672.37" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 1024 · 0.45435</title></circle>
+<circle cx="947.86" cy="1703.74" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 2048 · 0.35751</title></circle>
+<circle cx="1042.14" cy="1724.49" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 4096 · 0.29343</title></circle>
+<circle cx="1136.41" cy="1761.55" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 8192 · 0.17905</title></circle>
+<circle cx="1230.69" cy="1800.66" r="2.7" stroke="white" stroke-width=".9" fill="#805eba"><title>长度优化 · 16384 · 0.058295</title></circle>
+<path d="M759.31 1650.62L853.59 1672.12L947.86 1703.68L1042.14 1744.33L1136.41 1814.13L1230.69 1817.17" fill="none" stroke="#c7aa5c" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1650.62" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 512 · 0.52148</title></circle>
+<circle cx="853.59" cy="1672.12" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 1024 · 0.45512</title></circle>
+<circle cx="947.86" cy="1703.68" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 2048 · 0.35769</title></circle>
+<circle cx="1042.14" cy="1744.33" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 4096 · 0.23219</title></circle>
+<circle cx="1136.41" cy="1814.13" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 8192 · 0.016731</title></circle>
+<circle cx="1230.69" cy="1817.17" r="2.7" stroke="white" stroke-width=".9" fill="#c7aa5c"><title>未校正 · 16384 · 0.007342</title></circle>
+<path d="M759.31 1649.42L853.59 1672.26L947.86 1701.59L1042.14 1726.37L1136.41 1778.70L1230.69 1809.44" fill="none" stroke="#b96b42" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1649.42" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 512 · 0.5252</title></circle>
+<circle cx="853.59" cy="1672.26" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 1024 · 0.45468</title></circle>
+<circle cx="947.86" cy="1701.59" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 2048 · 0.36415</title></circle>
+<circle cx="1042.14" cy="1726.37" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 4096 · 0.28765</title></circle>
+<circle cx="1136.41" cy="1778.70" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 8192 · 0.1261</title></circle>
+<circle cx="1230.69" cy="1809.44" r="2.7" stroke="white" stroke-width=".9" fill="#b96b42"><title>逆概率 · 16384 · 0.031209</title></circle>
+<path d="M759.31 1649.59L853.59 1672.25L947.86 1702.02L1042.14 1723.71L1136.41 1782.91L1230.69 1804.18" fill="none" stroke="#843b65" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1649.59" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 512 · 0.52468</title></circle>
+<circle cx="853.59" cy="1672.25" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 1024 · 0.45471</title></circle>
+<circle cx="947.86" cy="1702.02" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 2048 · 0.36281</title></circle>
+<circle cx="1042.14" cy="1723.71" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 4096 · 0.29585</title></circle>
+<circle cx="1136.41" cy="1782.91" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 8192 · 0.1131</title></circle>
+<circle cx="1230.69" cy="1804.18" r="2.7" stroke="white" stroke-width=".9" fill="#843b65"><title>随机延续 · 16384 · 0.047444</title></circle>
+<path d="M759.31 1650.17L853.59 1672.03L947.86 1701.75L1042.14 1722.51L1136.41 1786.05L1230.69 1813.08" fill="none" stroke="#20402f" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1650.17" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 512 · 0.52289</title></circle>
+<circle cx="853.59" cy="1672.03" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 1024 · 0.45541</title></circle>
+<circle cx="947.86" cy="1701.75" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 2048 · 0.36364</title></circle>
+<circle cx="1042.14" cy="1722.51" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 4096 · 0.29955</title></circle>
+<circle cx="1136.41" cy="1786.05" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 8192 · 0.10341</title></circle>
+<circle cx="1230.69" cy="1813.08" r="2.7" stroke="white" stroke-width=".9" fill="#20402f"><title>随机效应 · 16384 · 0.019953</title></circle>
+<path d="M759.31 1649.59L853.59 1672.22L947.86 1701.41L1042.14 1726.88L1136.41 1736.61L1230.69 1805.79" fill="none" stroke="#559fba" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1649.59" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 512 · 0.52468</title></circle>
+<circle cx="853.59" cy="1672.22" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 1024 · 0.45481</title></circle>
+<circle cx="947.86" cy="1701.41" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 2048 · 0.36471</title></circle>
+<circle cx="1042.14" cy="1726.88" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 4096 · 0.28606</title></circle>
+<circle cx="1136.41" cy="1736.61" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 8192 · 0.25603</title></circle>
+<circle cx="1230.69" cy="1805.79" r="2.7" stroke="white" stroke-width=".9" fill="#559fba"><title>残差 · 16384 · 0.042452</title></circle>
+<path d="M759.31 1648.92L853.59 1672.23L947.86 1704.84L1042.14 1720.16L1136.41 1736.61L1230.69 1778.36" fill="none" stroke="#196c93" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1648.92" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 512 · 0.52675</title></circle>
+<circle cx="853.59" cy="1672.23" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 1024 · 0.45479</title></circle>
+<circle cx="947.86" cy="1704.84" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 2048 · 0.3541</title></circle>
+<circle cx="1042.14" cy="1720.16" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 4096 · 0.30682</title></circle>
+<circle cx="1136.41" cy="1736.61" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 8192 · 0.25603</title></circle>
+<circle cx="1230.69" cy="1778.36" r="2.7" stroke="white" stroke-width=".9" fill="#196c93"><title>缩批 1 · 16384 · 0.12715</title></circle>
+<path d="M759.31 1654.42L853.59 1672.12L947.86 1702.42L1042.14 1760.44L1136.41 1807.72L1230.69 1815.19" fill="none" stroke="#009581" stroke-width="1.5" opacity=".92"/>
+<circle cx="759.31" cy="1654.42" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 512 · 0.50976</title></circle>
+<circle cx="853.59" cy="1672.12" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 1024 · 0.45513</title></circle>
+<circle cx="947.86" cy="1702.42" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 2048 · 0.36157</title></circle>
+<circle cx="1042.14" cy="1760.44" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 4096 · 0.18246</title></circle>
+<circle cx="1136.41" cy="1807.72" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 8192 · 0.036503</title></circle>
+<circle cx="1230.69" cy="1815.19" r="2.7" stroke="white" stroke-width=".9" fill="#009581"><title>固定截断 · 16384 · 0.01345</title></circle>
+<path d="M759.31 1650.63L853.59 1672.06L947.86 1704.58L1042.14 1726.65L1136.41 1771.06L1230.69 1778.36" fill="none" stroke="#db3c28" stroke-width="3" opacity=".92"/>
+<circle cx="759.31" cy="1650.63" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 512 · 0.52147</title></circle>
+<circle cx="853.59" cy="1672.06" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 1024 · 0.45531</title></circle>
+<circle cx="947.86" cy="1704.58" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 2048 · 0.35492</title></circle>
+<circle cx="1042.14" cy="1726.65" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 4096 · 0.28679</title></circle>
+<circle cx="1136.41" cy="1771.06" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 8192 · 0.14966</title></circle>
+<circle cx="1230.69" cy="1778.36" r="4.1" stroke="white" stroke-width=".9" fill="#db3c28"><title>联合 · 16384 · 0.12715</title></circle>
+<text class="s" font-size="13" x="44" y="1948" text-anchor="start">Context Length Scaling    /    单卡 FP32    /    点估计，完整区间及适用条件见结果表</text>
+</svg>

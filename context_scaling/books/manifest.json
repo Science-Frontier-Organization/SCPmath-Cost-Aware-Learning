@@ -1,0 +1,79 @@
+[
+  {
+    "n": 1400,
+    "title": "Great-Expectations",
+    "split": "train",
+    "path": "1400.txt",
+    "source": "https://raw.githubusercontent.com/GITenberg/Great-Expectations_1400/master/1400-0.txt",
+    "catalogue": "https://www.gutenberg.org/ebooks/1400",
+    "raw": "b58ce42c630e06314f2442d5937fa8a8556b6e3c5c16f4713c7332a4bb50b420",
+    "body": "ff481c191cd4965eb2c607b8232e7faf8b942ce2f7de945c6697f317917dd840",
+    "bytes": 1009854
+  },
+  {
+    "n": 158,
+    "title": "Emma",
+    "split": "train",
+    "path": "158.txt",
+    "source": "https://raw.githubusercontent.com/GITenberg/Emma_158/master/158-0.txt",
+    "catalogue": "https://www.gutenberg.org/ebooks/158",
+    "raw": "89b601ce13c21eca31766bdd1a554842fc9ecb7d3638cc769f41712a523e24cf",
+    "body": "474bc3d78f18b76e826ed364d8ab60fe543de4363fccf37537b3510850d251de",
+    "bytes": 891533
+  },
+  {
+    "n": 345,
+    "title": "Dracula",
+    "split": "train",
+    "path": "345.txt",
+    "source": "https://raw.githubusercontent.com/GITenberg/Dracula_345/master/345.txt",
+    "catalogue": "https://www.gutenberg.org/ebooks/345",
+    "raw": "c802711470ddb2aaca81432fc101ed29c154e7c3d32df4172478695c33f68eae",
+    "body": "b9bd49e0f942a30d547e56bffed59ac0eac17d153a7eb0c51d5c959896e24314",
+    "bytes": 847839
+  },
+  {
+    "n": 98,
+    "title": "A-Tale-of-Two-Cities",
+    "split": "dev",
+    "path": "98.txt",
+    "source": "https://raw.githubusercontent.com/GITenberg/A-Tale-of-Two-Cities_98/master/98-0.txt",
+    "catalogue": "https://www.gutenberg.org/ebooks/98",
+    "raw": "2fcfa071498b30724bd1bd714ba89e38477d632b86d74e87559f6259d3917e36",
+    "body": "ab8b79e184a5f4c0327396f6dafc9e74861d6c489c8c364659dc06458cc645d4",
+    "bytes": 768689
+  },
+  {
+    "n": 84,
+    "title": "Frankenstein",
+    "split": "dev",
+    "path": "84.txt",
+    "source": "https://raw.githubusercontent.com/GITenberg/Frankenstein_84/master/84-0.txt",
+    "catalogue": "https://www.gutenberg.org/ebooks/84",
+    "raw": "c29a4f56dd91aa894a3f17d5f96b356ccb499e3e2c5a27964de911845e39efab",
+    "body": "ad126a5671f8604633e151da0f017f4097dff2d9907b63a904c809b6bb37e240",
+    "bytes": 423514
+  },
+  {
+    "n": 1342,
+    "title": "Pride-and-Prejudice",
+    "split": "test",
+    "path": "1342.txt",
+    "source": "https://raw.githubusercontent.com/GITenberg/Pride-and-Prejudice_1342/master/1342-0.txt",
+    "catalogue": "https://www.gutenberg.org/ebooks/1342",
+    "raw": "48e0522844402a86a3ea98f0947ba85ea54838db3c59022299298ed968a5a163",
+    "body": "20037eb07beb9d8ba4b9cca9f88475c925b2df00d26b1be9637c5b405f478e15",
+    "bytes": 691959
+  },
+  {
+    "n": 2701,
+    "title": "Moby-Dick--Or-The-Whale",
+    "split": "test",
+    "path": "2701.txt",
+    "source": "https://raw.githubusercontent.com/GITenberg/Moby-Dick--Or-The-Whale_2701/master/2701-0.txt",
+    "catalogue": "https://www.gutenberg.org/ebooks/2701",
+    "raw": "baf9b04fcf6e0008f30eaaa6697277751448c1070b20175e0082f28cbb161fd3",
+    "body": "fb5d02a4803f770bc117a473ba0085a4dd0180d465141ab41cb7032a585c8787",
+    "bytes": 1234617
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "seed": 492188,
+  "pilots": 1024,
+  "n": 2232,
+  "z": 4.239503865109204,
+  "maxerr": 2.710505431213761e-19,
+  "dim": 32,
+  "files": "local row order. scores = [MSE contribution, actual bill], counts = [k,m] by group"
+}

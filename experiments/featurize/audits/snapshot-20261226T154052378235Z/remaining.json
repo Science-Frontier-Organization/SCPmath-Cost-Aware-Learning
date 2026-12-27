@@ -1,0 +1,537 @@
+{
+  "confirm_jobs_or_unselected_slots": [
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1901,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1901,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1901,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1902,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1902,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1902,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1903,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1903,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1903,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1904,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1904,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1904,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1905,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1905,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1905,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1906,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1906,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1906,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1907,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1907,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1907,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1908,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1908,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1908,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1909,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1909,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1909,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1910,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1910,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1910,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1911,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1911,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1911,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1912,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1912,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1912,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1913,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1913,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1913,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1914,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1914,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1914,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1915,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1915,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1915,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1916,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1916,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1916,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1917,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1917,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1917,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1918,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1918,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1918,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1919,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1919,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1919,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1920,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1920,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1920,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1921,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1921,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1921,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1922,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1922,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1922,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1923,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1923,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1923,
+      "slots": 2
+    },
+    {
+      "kind": "causal",
+      "resolve": "locked.json:choices",
+      "seed": 1924,
+      "slots": 13
+    },
+    {
+      "kind": "effects",
+      "resolve": "locked.json:choices",
+      "seed": 1924,
+      "slots": 2
+    },
+    {
+      "kind": "marginal",
+      "resolve": "locked.json:choices",
+      "seed": 1924,
+      "slots": 2
+    }
+  ],
+  "confirmation_frozen": false,
+  "counts": {
+    "confirmation": 408,
+    "tune": 0
+  },
+  "note": "Read phase receipts and per-unit logs before resuming any group. No confirmed task may be repeated.",
+  "other_original_groups": [
+    {
+      "backend": "CPU",
+      "group": "testinit",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "locked test2 initialization"
+    },
+    {
+      "backend": "CPU",
+      "group": "initial_exact",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "predeclared first-maximum equivalence check"
+    },
+    {
+      "backend": "CUDA",
+      "group": "cal_holdout",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "frozen model test2, no fitting"
+    },
+    {
+      "backend": "CUDA+CPU",
+      "group": "scatter",
+      "maximum": 3,
+      "minimum": 3,
+      "unit": "causal, initial, reset64"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "time64",
+      "maximum": 52,
+      "minimum": 52,
+      "unit": "4 paired seeds x 13"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "time512",
+      "maximum": 204,
+      "minimum": 204,
+      "unit": "12 paired seeds x 17, one interleaved schedule"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "timecal",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "12 paired orders x 2"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_tune",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "2 seeds x 2 arms x 6 execution layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_census",
+      "maximum": 1,
+      "minimum": 1,
+      "unit": "shared reference, once"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "catalog_pairs",
+      "maximum": 96,
+      "minimum": 64,
+      "unit": "16 seeds x 4–6 deduplicated layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "prior_tune",
+      "maximum": 24,
+      "minimum": 24,
+      "unit": "2 seeds x 2 arms x 6 execution layouts"
+    },
+    {
+      "backend": "serial CPU",
+      "group": "prior_pairs",
+      "maximum": 96,
+      "minimum": 64,
+      "unit": "16 seeds x 4–6 deduplicated layouts"
+    }
+  ],
+  "returned_phases": {
+    "audit_effects": "2026-12-26T15:40:02.671523+00:00",
+    "audit_marginal": "2026-12-26T15:40:00.451256+00:00",
+    "select_base": "2026-12-26T15:39:55.314643+00:00",
+    "select_effects": "2026-12-26T15:39:48.316334+00:00",
+    "select_marginal": "2026-12-26T15:39:48.069197+00:00"
+  },
+  "tune_jobs": [],
+  "utc": "2026-12-26T15:40:52.382247+00:00"
+}

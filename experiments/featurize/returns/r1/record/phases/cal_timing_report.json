@@ -1,0 +1,48 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/calibration/cpu/measured.npz": [
+      5761084,
+      "8340825a07c0033fa58c88c0ba97cedac583088caf9265ea2c2d2455387c7e3b"
+    ],
+    "results/calibration/cpu/pairs.csv": [
+      10467,
+      "6c248e209a9f02d6c068fda8cd6bed9945a6d610f9a1cf7a3da691d4cfafc203"
+    ],
+    "results/calibration/cpu/summary.csv": [
+      494,
+      "7a983307037d76905fe61e1757f8bd7ee959a1729c673514118252f871f347b9"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "cal_timing_report",
+  "seconds": 1.1923558060007053,
+  "utc": "2026-12-26T21:05:20.916095+00:00"
+}

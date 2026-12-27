@@ -1,0 +1,12 @@
+{
+  "elapsed_s": 30.923560222000106,
+  "files": {
+    "results/causal/initial_test2.npy": [
+      32896,
+      "0dda75880c3bb4525a993e288294bedaef94de25540a3b634683b286baa54bd2"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "phase": "testinit",
+  "utc": "2026-12-26T15:41:20.628389+00:00"
+}

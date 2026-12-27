@@ -1,0 +1,12 @@
+{
+  "elapsed_s": 52.696252775000175,
+  "files": {
+    "audit/causal_tune.csv": [
+      269761,
+      "29a8588194a5e833a2cef195246ff99245e9fb84c9869dc2d8a3a17ff09cd17c"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "phase": "audit_base",
+  "utc": "2026-12-26T15:40:48.385530+00:00"
+}

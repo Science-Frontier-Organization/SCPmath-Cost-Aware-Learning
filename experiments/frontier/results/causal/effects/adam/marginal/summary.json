@@ -1,0 +1,13 @@
+{
+  "n": 2048,
+  "seed": 911208,
+  "B": 6000,
+  "contrasts": 8008,
+  "families": 26,
+  "comparator_count": 154,
+  "critical": 3.9986292083904615,
+  "sec": 604.6565850999905,
+  "protocol": "11df000952a5807de3a8c1bb141fa5c2e56ee8f5a48c82b3cc69380fea41a93f",
+  "previous": "1148a2149ffb997ab1a90d1ab6463e9b22855206ae52f61564a34f7a5b2d6d59",
+  "source": "12353bb87b641b9a05d4837c06547ea7c4e11e3a1fc3e9bee8c123fcd4c6be9f"
+}

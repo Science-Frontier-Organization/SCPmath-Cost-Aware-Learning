@@ -1,0 +1,16 @@
+{
+  "contrasts": 15392,
+  "critical": 4.079128363735166,
+  "B": 6000,
+  "seed": 911226,
+  "draws": 2048,
+  "scale_error": 0.034067350991709766,
+  "controls": [
+    "zero",
+    "previous_first_moment"
+  ],
+  "largest_gap": 1.2505552149377763e-12,
+  "program": "6b878fb4c929714ac9fa07953155da997bca39407e7e4bb84219286fa70c31ac",
+  "plan": "e6bada95e273a422f9603490d930d425795f4fcad01768417455e62b0c1bc204",
+  "source": "e2d972ee3e2679db9d2a1823c129c9326dc97d07dac717cf4bda8806df7430ad"
+}

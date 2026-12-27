@@ -1,0 +1,16 @@
+{
+  "n": 2,
+  "lam": 512,
+  "arm": "stop",
+  "known_lower": "18.5009174511",
+  "initial_bound": "18.2674677077",
+  "minimum_lower": "18.2883097075",
+  "achieved_lower": "18.3910863168",
+  "achieved_upper": "18.3910865319",
+  "residue": "0.00000000000001",
+  "cost_lower": "6.4817847622",
+  "steps": 17,
+  "file": "539ab23a15957357d88375d047bdc6a9224c212201299574a33dff86dc6afd86",
+  "check": "3590a13489a014cd0bae92d418dbaf7c48a1ba68d060a96a0a9193f8855c070a",
+  "seconds": 4.8848091999971075
+}

@@ -1,0 +1,21 @@
+{
+  "split": "train",
+  "items": 11460,
+  "stories": 9500,
+  "tokens": 4078929,
+  "seconds": 299.04038829999627,
+  "model_sec": 280.29890759997943,
+  "padded_GF": 2184.068513792,
+  "nominal_GF": 2006.441550336,
+  "inputs": {
+    "cal_common.py": "17e98c167a7107a127275e5dfc52a2e7bfc9088da686581ffe245374b32e9097",
+    "cal_forward.py": "6efee8c0673f9a6c2b1c1a6489383d6f853ebb6cf093d8c5fe4f6e3f7e6abc18",
+    "docs/真实置信度后训练约定.md": "3325d41b296eb9f09d3bc5071356e8d1e1106e21ee9b0ce0a026152bad1e0e01",
+    "results/causal/replication/causal-4096.npz": "78ed3683eae2a734a4454a52ea37a3272bd767d6d6b9cdf3d65df605decbc5d1",
+    "chain.py": "5378c3a454c0b033b114bee26b1c975f2a6be18fcfe899fb3a40ae122eb90550",
+    "causal_data.py": "3c3381444dd6797d1cfc8b1851a05b474e1d86f7753c876b5bb1b5e2c35c7110",
+    "audit/splits.json": "9a79e4eb4720aed21d43e88a0c6f1890f8d6bdf821696a4dfce8c7082f4d29d2"
+  },
+  "file": "242573e561e8908e4b69ed13ec470828204768cc73a094fad8d486902b6a4ead",
+  "words_per_sec": 13640.060538939753
+}

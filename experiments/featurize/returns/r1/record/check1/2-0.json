@@ -1,0 +1,15 @@
+{
+  "begin": 481.416557268,
+  "end": 485.795183671,
+  "eval_seconds": 0.18794453300000669,
+  "main_units": 1023.762043006005,
+  "peak_allocated_MiB": 244.2314453125,
+  "peak_reserved_MiB": 534.0,
+  "steps": 48,
+  "steps_sec": 11.453983263110377,
+  "stories_sec": 1021.5779992919144,
+  "tokens": 49208,
+  "tokens_sec": 11742.241841898654,
+  "train_seconds": 4.190681869999992,
+  "units_sec": 244.29486054163473
+}

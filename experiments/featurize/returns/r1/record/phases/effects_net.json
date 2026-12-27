@@ -1,0 +1,64 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/causal/effects/report/evidence/comparison.csv": [
+      1549446,
+      "6ac2bf3bfa305eb8a3ff341f173eaf0dde998e32be8a79fafdcbd2c7bd5fd7ff"
+    ],
+    "results/causal/effects/report/evidence/cost.csv": [
+      120886,
+      "e5af5d2d38cd85ca25be185ac48279bd4bac89360b53f937ae58e5419d394e66"
+    ],
+    "results/causal/effects/report/evidence/net.csv": [
+      245126,
+      "36be28809986fd3830ad3a1799c3979b97e1fa01e3526c10dbf387c7a166bedf"
+    ],
+    "results/causal/effects/report/evidence/prices.csv": [
+      90752,
+      "5ca7bcebfdeb78aa6cae79f92719c5bbb0e4bfcf23c8c101a856a973575895af"
+    ],
+    "results/causal/effects/report/evidence/primary.csv": [
+      3032,
+      "619afc298a1e95172b8290d06e4b725928e7c3192358bce19939f769623cfe95"
+    ],
+    "results/causal/effects/report/evidence/quality.csv": [
+      184113,
+      "5089b2e76759d9e0cf3f00d15d7e21028173cfec299af206c7d3684ce3d62a2c"
+    ],
+    "results/causal/effects/report/evidence/summary.json": [
+      2290,
+      "e88933ac50c4b73b096d3395b3f371677a7405018fa18e93f757f728a0906eda"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "effects_net",
+  "seconds": 2.865511651001725,
+  "utc": "2026-12-26T21:04:31.649207+00:00"
+}

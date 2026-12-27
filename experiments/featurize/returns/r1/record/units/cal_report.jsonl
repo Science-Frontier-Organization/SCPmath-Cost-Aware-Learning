@@ -1,0 +1,10 @@
+{"key": "results/calibration/report/absolute.csv", "value": [73556, "cb0425125f5b09c78e5be3083f24e508b55610c2e775a8dfda97ca9658fbc2bd"], "utc": "2026-12-26T21:04:49.895683+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/bootstrap.npz", "value": [39301653, "eba447e34a6d25e26eab97ff59c327aa9c0a6e10c417dc0c5dc0c4e14014e86d"], "utc": "2026-12-26T21:04:50.093032+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/heads.csv", "value": [144096, "b506c3fb3a44e304d15ab190cf9078715405903c5893f5a7b75b78ab572589e5"], "utc": "2026-12-26T21:04:50.104796+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/metrics.csv", "value": [2210814, "a11e23336f60d5af7c50753bd20b5a40b0ddd9248e9b773ba9431cb612a5332e"], "utc": "2026-12-26T21:04:50.125809+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/net.csv", "value": [23173, "d849ce71391a49f3cddfda57ed090729ea69536005692a2e39a10ee7b109907a"], "utc": "2026-12-26T21:04:50.135532+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/risk.csv", "value": [766921, "c0d4853447370533fb0ef9fb8312e78c30549054aeec4fbe7d319ab0b56e2a67"], "utc": "2026-12-26T21:04:50.148496+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/runs.csv", "value": [33863, "5f7645c21763f63c845345cabdfc5f10853a2f531c83485ed0da712e734ac8de"], "utc": "2026-12-26T21:04:50.156450+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/sign.csv", "value": [2227825, "726ac4f2cfb302a25f484f8bb5e0abf0a81f1557228f7753adc17440a86dbc7b"], "utc": "2026-12-26T21:04:50.178330+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/summary.json", "value": [1001, "3728bee1ea0ef07dab5fb22eec783ecd5b7a97cc2184b0379a31d5b73f9bf8e9"], "utc": "2026-12-26T21:04:50.187020+00:00", "phase": "cal_report"}
+{"key": "results/calibration/report/thresholds.csv", "value": [34796, "122e8275647d542b671c37404c62dbc97d135a73f40b94473481985e39b3cb9f"], "utc": "2026-12-26T21:04:50.197196+00:00", "phase": "cal_report"}

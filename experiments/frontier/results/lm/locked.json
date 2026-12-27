@@ -1,0 +1,30 @@
+{
+  "protocol": "252153d24d7533acc33cb622ce67d95a181433f74ef47ed156992fcbaf767f82",
+  "source": "90857a42bdfb46fdab59e72bb8f9816cde2e7b19acec4359e93c8afd7e892ffc",
+  "raw_table": "bff0d0b25c850b9d924d1bc07cbc6174967c8ff0de07efd5092769405161673f",
+  "summary": "104a4465216b5224aadacf2e6359777f7af6a9b87a520d5f1e56853ae63ee489",
+  "criterion": "minimum paired mean criterion at 4096 blocks, earliest cell breaks ties",
+  "development": [
+    801,
+    802,
+    803
+  ],
+  "primary": "auto",
+  "simple": "iid",
+  "strong": "iid",
+  "choices": {
+    "full": 3,
+    "thin": 12,
+    "few": 3,
+    "fixed": 12,
+    "flat": 12,
+    "ipw": 12,
+    "rr": 12,
+    "lazy": 4,
+    "resid": 3,
+    "auto": 5,
+    "is": 5,
+    "crop": 12,
+    "iid": 12
+  }
+}

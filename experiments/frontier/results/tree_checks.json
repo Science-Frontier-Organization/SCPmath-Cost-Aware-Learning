@@ -1,0 +1,13 @@
+{
+  "seed": 153379,
+  "cases": 240,
+  "direct_checks": 1440,
+  "direct_error": 9.148436692199546e-16,
+  "regret_error": 1.3674124086655602e-15,
+  "total_perturbations": 122880,
+  "negative_D": 124,
+  "uniform_win": 184,
+  "extra_win": 184,
+  "two_stage": 72,
+  "solver_disagreement": 5.773159728050814e-15
+}

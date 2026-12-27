@@ -1,0 +1,140 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/causal/replication/timing/locked.json": [
+      390,
+      "c1c396da83c9c5846d514b11481860b8c6e8393f3a7ff9d7a22074cc5143b82f"
+    ],
+    "results/causal/replication/timing/tune.csv": [
+      8733,
+      "cea56ba502b1c4de937186049fccf811c75ec31b640c08dc67dd5a4aa2e81eb5"
+    ],
+    "results/causal/replication/timing/tune/equal_4201_16_1024.npz": [
+      631538,
+      "85485a04de7080ba09546663a6453d25c4d2d3e6a14b240b2d117e3310c20dab"
+    ],
+    "results/causal/replication/timing/tune/equal_4201_16_4096.npz": [
+      631450,
+      "71d0574d17f3a99379d471d432f3c2e71232d30fdf088e7c415758e550b75201"
+    ],
+    "results/causal/replication/timing/tune/equal_4201_1_1024.npz": [
+      631488,
+      "d8976d1cf4d7271453e8dd29a59100ca73ff89e15340200bf64a46a235187e48"
+    ],
+    "results/causal/replication/timing/tune/equal_4201_1_4096.npz": [
+      631483,
+      "ec27fe55521199749f36cb5ec77e8f2b708d755be5fd78d19cc66e714abbaa92"
+    ],
+    "results/causal/replication/timing/tune/equal_4201_64_1024.npz": [
+      631552,
+      "c590dc972ed7fab1780f9531adb5a6eb89099c889c3465a7b79b55825defb7b6"
+    ],
+    "results/causal/replication/timing/tune/equal_4201_64_4096.npz": [
+      631451,
+      "951b579af3d8778ba691d6eea562eb16274e4700ce598c67d88387845d6778e3"
+    ],
+    "results/causal/replication/timing/tune/equal_4202_16_1024.npz": [
+      631340,
+      "dd776bd6aeee7d45e7c536874121ec1c4b724f937f04fd286afb441ba5020c4f"
+    ],
+    "results/causal/replication/timing/tune/equal_4202_16_4096.npz": [
+      631298,
+      "880f21a1ec27b231b5edc789d683be84fb9e9d5fc820df3e64d8775e87201290"
+    ],
+    "results/causal/replication/timing/tune/equal_4202_1_1024.npz": [
+      631203,
+      "6357b9d8b4a296ccd3c1ffceb4dc2c46cf1e7127d67df4c288f0ee5bedff16d4"
+    ],
+    "results/causal/replication/timing/tune/equal_4202_1_4096.npz": [
+      631281,
+      "25b9ad0c536286ab1b5329918cf91b55d85b9f304291e37360896b644bce6087"
+    ],
+    "results/causal/replication/timing/tune/equal_4202_64_1024.npz": [
+      631258,
+      "f45fecf09ca4e74517987ee3bc1243779b76ee1339859c7ae2039ac6466d2c50"
+    ],
+    "results/causal/replication/timing/tune/equal_4202_64_4096.npz": [
+      631287,
+      "b232e7d45234dd61363b6d921f2c50d0cff266e65d3d5bc093777c23f74dc53a"
+    ],
+    "results/causal/replication/timing/tune/nested_4201_16_1024.npz": [
+      631547,
+      "2eabd153544db3264b232fc120d99d03fc04b7c74860fa24c85b3fd98d67df7a"
+    ],
+    "results/causal/replication/timing/tune/nested_4201_16_4096.npz": [
+      631509,
+      "441ca53c36b5b9b0656cb024ff953efffa35a8d2fe3ecfe4b58170821271cac4"
+    ],
+    "results/causal/replication/timing/tune/nested_4201_1_1024.npz": [
+      631569,
+      "6418b37693361a811f52c74564d2d9d70009bbe419064527015723b9b0a29a5a"
+    ],
+    "results/causal/replication/timing/tune/nested_4201_1_4096.npz": [
+      631601,
+      "438cecd502c6eb46341d6f5379064372cf9c77ffe09410074c243f39b8621cb4"
+    ],
+    "results/causal/replication/timing/tune/nested_4201_64_1024.npz": [
+      631594,
+      "b8aa4061a1247012ae666eff09d4afb3ea029220e6c39156d6bcc9318739a582"
+    ],
+    "results/causal/replication/timing/tune/nested_4201_64_4096.npz": [
+      631596,
+      "ea201497a47526f36f0e65386e20a28b7be9fbe53a4ab681960c13f07f1e3402"
+    ],
+    "results/causal/replication/timing/tune/nested_4202_16_1024.npz": [
+      631054,
+      "59527756c45f91bd09d3fa5c5f2344919ab4579e69eda08661a67cb841575812"
+    ],
+    "results/causal/replication/timing/tune/nested_4202_16_4096.npz": [
+      630878,
+      "bb82a39dfb12ceead7d8d5212f503c3542789a83beff39e797e1f13c94547b85"
+    ],
+    "results/causal/replication/timing/tune/nested_4202_1_1024.npz": [
+      630989,
+      "70924117e55ab4857dc7a972eb3c98403e83081546ce1174d184dde88e8125aa"
+    ],
+    "results/causal/replication/timing/tune/nested_4202_1_4096.npz": [
+      631023,
+      "6201ea6df9e0ed387308333a740e438626697d336bcc02e620e0dbebbc257921"
+    ],
+    "results/causal/replication/timing/tune/nested_4202_64_1024.npz": [
+      631060,
+      "f044bdafd7691710bf7be50a30cef585f01becaf58d981c95de28b7e5d16812c"
+    ],
+    "results/causal/replication/timing/tune/nested_4202_64_4096.npz": [
+      631112,
+      "1ae69fe47da5dcd832d80ea47b4c08b6c195f022dc9a8f4bb6069d5bf12a1cd2"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "catalog_tune",
+  "seconds": 401.5039775810001,
+  "utc": "2026-12-26T18:53:04.915481+00:00"
+}

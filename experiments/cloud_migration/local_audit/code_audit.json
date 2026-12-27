@@ -1,0 +1,24 @@
+{
+  "active_or_imported": 62,
+  "ast_categories": {
+    "CPU_EXACT": 33,
+    "CPU_INPUT": 4,
+    "CPU_POLICY": 17,
+    "CPU_REPORT": 22,
+    "CPU_TIME": 4,
+    "CUDA_FORWARD": 1,
+    "CUDA_GRAD": 3,
+    "CUDA_MODEL": 1,
+    "CUDA_TRAIN": 4,
+    "FROZEN_ARRAY": 53,
+    "LEGACY_CLOSED": 21,
+    "WINDOWS_ARCHIVE": 3
+  },
+  "external_imports": [
+    "numpy",
+    "sentencepiece",
+    "torch"
+  ],
+  "files": 166,
+  "runtime_modules": 142
+}

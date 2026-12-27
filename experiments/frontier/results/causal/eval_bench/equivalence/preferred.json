@@ -1,0 +1,15 @@
+{
+  "selected": 1,
+  "raw": 17.98558213333793,
+  "option": 17.361415766669477,
+  "eligible": [
+    0,
+    1,
+    256,
+    1024
+  ],
+  "fastest": 1,
+  "source": "b440b41e55dcead06ca665c565d937ae3d56af0431ba37a87f267b904916f409",
+  "rows": 512,
+  "draw_seed": 589411
+}

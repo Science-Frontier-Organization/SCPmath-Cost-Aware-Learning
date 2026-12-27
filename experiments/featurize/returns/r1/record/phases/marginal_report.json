@@ -1,0 +1,88 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/causal/marginal/report/absolute.csv": [
+      122756,
+      "c37cce47112da2430487689ba63386177c2f426c90d3e79d766df9b3d03ec09b"
+    ],
+    "results/causal/marginal/report/bootstrap.npz": [
+      53494481,
+      "13136449bb912865204a05e41512232a5835a813a5ec1262e2f5ea77724fb114"
+    ],
+    "results/causal/marginal/report/charge.csv": [
+      4181,
+      "0e64d235e17a552032856ff4c2ece8ae9e4476e47207f670bb71a848c643d551"
+    ],
+    "results/causal/marginal/report/control.csv": [
+      112797,
+      "99d2069dbeecc2b66100e22e2729112abfb6ceb1fc3537fec7bf50850ab5e783"
+    ],
+    "results/causal/marginal/report/inference.json": [
+      906,
+      "ebf4b8429873fb49f7c2f9d9e3cd76daa404c736e31321e8662478b489bf81a6"
+    ],
+    "results/causal/marginal/report/metrics.csv": [
+      1932362,
+      "572ca1fc7e93aec29e9b08b630c1212515f83233abfee21e5f0c06372ed563fb"
+    ],
+    "results/causal/marginal/report/net.csv": [
+      2568,
+      "f9bfd3a571b51446bfcf7f0c1134cbc26c2df4581e71545d023d0e81dc6e4ad9"
+    ],
+    "results/causal/marginal/report/net_all.csv": [
+      2709,
+      "1bfe20834187acb93b3eabe857a0129cb63c91510bd011131af792dd702d0bf1"
+    ],
+    "results/causal/marginal/report/risk.csv": [
+      654378,
+      "2bf314d053f033666a967e7ec352a36e8b7f9aab3ff1af151cbda23cfa91cc9e"
+    ],
+    "results/causal/marginal/report/runs.csv": [
+      4744097,
+      "9c55ff12f6c4bd983b53a6a46b72a9d898c6511710a2d864e0040c0cef442d09"
+    ],
+    "results/causal/marginal/report/sign.csv": [
+      1865786,
+      "ad45101729a3fa02f523cf69a940cceaee17d9bb7d471fdcfccb04af650f7aac"
+    ],
+    "results/causal/marginal/report/summary.csv": [
+      242778,
+      "c58f954d1ee38ba65468c4dc0580fdb3f61ca28cfdbebcdc5193728a6687d456"
+    ],
+    "results/causal/marginal/report/thresholds.csv": [
+      52225,
+      "f8ee8303802e6442240aab5ae950c4c5370624f76cf8d196323a96c67ceb908f"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "marginal_report",
+  "seconds": 16.902026384999772,
+  "utc": "2026-12-26T21:04:23.082488+00:00"
+}

@@ -1,0 +1,52 @@
+{
+  "original": "568537e0106852b86bf50757ede8c36f7a647a448966d506c7f19b2e77888e0f",
+  "partial_snapshots": [
+    {
+      "early": "revisions/1798319002208821000/new/frontier/results/lm/report/bootstrap.npz",
+      "official": "580203bda3c17b1aca0d9d688627d05152083727ccc24bf081597ab8d4aeb660",
+      "official_size": 35635013,
+      "sha256": "bdf909f56bd8493d71b2e2823acce3734c4497c4baeec4658631b53afe0d28f0",
+      "snapshot_size": 3423169
+    },
+    {
+      "early": "revisions/1798319035214498100/new/frontier/results/causal/report/bootstrap.npz",
+      "official": "4549b4eaeaaa3f0ccbe0fae27532517a645eb1f86e0e032b0f2d780a6e0cdbb4",
+      "official_size": 41954654,
+      "sha256": "41a0c7606e26ad45888f463d1e65e54470d10869125c72846b93998473510c8c",
+      "snapshot_size": 17949519
+    },
+    {
+      "early": "revisions/1798319070604302300/new/frontier/results/causal/marginal/report/bootstrap.npz",
+      "official": "13136449bb912865204a05e41512232a5835a813a5ec1262e2f5ea77724fb114",
+      "official_size": 53494481,
+      "sha256": "391b49a236d51eb8c5717b08ab3749bc50cda1f7eb1c722eace9aca2aca04e52",
+      "snapshot_size": 17990318
+    },
+    {
+      "early": "revisions/1798319072234680400/new/frontier/results/causal/effects/report/bootstrap.npz",
+      "official": "b6d23058d5058c63ac3d874eb187497da0c501a3c63132a582d6f5e7068f1eb5",
+      "official_size": 47727859,
+      "sha256": "eb613586dcfa7835e5bf3a246bd753f172d97d03ac68b5f96f5e2ac678c4753e",
+      "snapshot_size": 4543879
+    }
+  ],
+  "remapped": {
+    "audit_base": "audit_tune_base",
+    "audit_effects": "audit_tune_effects",
+    "audit_marginal": "audit_tune_marginal"
+  },
+  "transport_errors": [
+    {
+      "error": "UnicodeDecodeError",
+      "utc": "2026-12-26T21:03:15.049671+00:00"
+    },
+    {
+      "error": "UnicodeDecodeError",
+      "utc": "2026-12-26T21:03:46.749385+00:00"
+    },
+    {
+      "error": "UnicodeDecodeError",
+      "utc": "2026-12-26T21:04:20.334146+00:00"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/causal/report/absolute.csv": [
+      92740,
+      "6281e467348b35711feac4ea5e5e19d576eb4d161447724f5b4362c6b7950f34"
+    ],
+    "results/causal/report/bootstrap.npz": [
+      41954654,
+      "4549b4eaeaaa3f0ccbe0fae27532517a645eb1f86e0e032b0f2d780a6e0cdbb4"
+    ],
+    "results/causal/report/by_role.csv": [
+      200985,
+      "d0e0d65cbdddedc687b1e665b749102abfd73486444a152a80d6e88475a284d4"
+    ],
+    "results/causal/report/charge.csv": [
+      3122,
+      "865bda76f4bd130bf84220d95f07466bd3d39a4b59c46a66f1f7b0f7792340c6"
+    ],
+    "results/causal/report/inference.json": [
+      742,
+      "26aa9ab032f126db41da00324826256c91cb47f4c54466a5f21f0386b72af7c0"
+    ],
+    "results/causal/report/metrics.csv": [
+      1125830,
+      "c55c81b10f265b74d0153b03b563665e5bd3652560383396a2c5f490e5f5a784"
+    ],
+    "results/causal/report/net.csv": [
+      5100,
+      "025f69657f4ed0a96d1d5f95a4885efcb31eae5242b79dfe9150d1689bb7245c"
+    ],
+    "results/causal/report/risk.csv": [
+      384839,
+      "2847dd9c9b39c14ee168b51711d92111da5077f4d185353c16c32cf7aaada1f1"
+    ],
+    "results/causal/report/runs.csv": [
+      3490988,
+      "1677aa4a46c68e9e3e3bf1c8546f2dbf03bdfc8793d3fdb11fe3bdd79c1c42ae"
+    ],
+    "results/causal/report/sign.csv": [
+      1071949,
+      "75abb07c4e1c22e795985f722312c71080473f2e6c084eaec111d387945dab3b"
+    ],
+    "results/causal/report/summary.csv": [
+      186060,
+      "f28ab512ea62d9bd0ad7d02fd3535c71c9d326712e313e5be90262a1e250ccea"
+    ],
+    "results/causal/report/thresholds.csv": [
+      30358,
+      "22e5b45ce1920d0f86ecd77db23627ba7244d21cd3691a3d93136a648fb459f7"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "base_report",
+  "seconds": 28.317194000999734,
+  "utc": "2026-12-26T21:03:47.554375+00:00"
+}

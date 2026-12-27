@@ -1,0 +1,12 @@
+{
+  "files": {
+    "results/causal/locked.json": "7e73b692aaf13674d90b8fe208d6aedf420d7d222003b62810013913a53eca54",
+    "results/causal/effects/locked.json": "88bc9d72d2b1d260e28e1d5dc043ff6b5d1a93d52c2645e8186388127151f276",
+    "results/causal/marginal/locked.json": "d661b14a9f42e1d9a6722c92af1fed8490d20a9fb20269774af67ec86a6d8b93",
+    "results/causal/initial_test2.npy": "0dda75880c3bb4525a993e288294bedaef94de25540a3b634683b286baa54bd2",
+    "results/causal/replication/prior/guard.json": "25567b47ec0c31ec48098677ec6215b6efbc577e0ecf7c871e7c06e958ccd1c5",
+    "results/causal/replication/prior/fresh/scatter_causal.npz": "7b66660b128064903d5fcd1112179a1de088f8d62342ee729baac712364f1aad",
+    "results/causal/replication/prior/fresh/scatter_initial.npz": "0f2da8c08904c312f34eaa1a29f7792c807b5aba9e0235956c634b47c4c6e2df",
+    "results/causal/replication/prior/fresh/scatter_reset64.npz": "9c2004fb6f4a433de943a6a8361661d886c5960c339706cb0f719253af799d2b"
+  }
+}

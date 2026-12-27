@@ -1,0 +1,3 @@
+# Historical CPython 3.11.8 Linux runtime. Local CUDA 12.1 build identifier required.
+numpy==1.26.4
+torch==2.2.2+cu121

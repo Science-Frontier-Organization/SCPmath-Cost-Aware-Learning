@@ -1,0 +1,40 @@
+{
+  "device": "cpu",
+  "files": {
+    "audit/marginal_time.csv": [
+      3969,
+      "d6b477d8fbf3140940a92d9fcde83218fff93d29c3f6965db5e0b5317f960e73"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "audit_marginal_time",
+  "seconds": 1.6263694539993594,
+  "utc": "2026-12-26T21:02:56.790161+00:00"
+}

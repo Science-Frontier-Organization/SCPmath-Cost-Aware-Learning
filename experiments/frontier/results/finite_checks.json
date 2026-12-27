@@ -1,0 +1,7 @@
+{
+  "exact_rational": 3840,
+  "arbitrary_laws": 90,
+  "deterministic_derivatives": 44,
+  "max_derivative_or_risk_error": 3.941291737419306e-15,
+  "convex_pooling": 1000
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "frontier\quota_model.py", line 219, in <module>
+    globals()[a.parse_args().action]()
+  File "frontier\quota_model.py", line 205, in smoke
+    z=np.einsum('abc,pab->pc',data,coeff[np.argsort(perms,1)])
+                                   ~~~~~^^^^^^^^^^^^^^^^^^^^^
+IndexError: index 2 is out of bounds for axis 0 with size 2
+checks 96 permutations 22848 worst 1.1324274851176597e-14

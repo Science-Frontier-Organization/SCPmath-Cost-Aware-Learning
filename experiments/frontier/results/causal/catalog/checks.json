@@ -1,0 +1,9 @@
+{
+  "seed": 45861,
+  "permutations": 19812,
+  "scatter_error": 3.552713678800501e-15,
+  "systems": 900,
+  "integer_feasible_checked": 33120,
+  "unique_price_cases": 900,
+  "strict_reversals": 510
+}

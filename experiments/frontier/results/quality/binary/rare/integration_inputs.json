@@ -1,0 +1,10 @@
+{
+  "binary_integrate.py": "98ad99a1af7a76f12d7438a617e6f4c057de34cd4cdd64dff2bf890c8a025a06",
+  "binary_tails.py": "7d01f651c2d4fa08743c99f4e5a86bcf6ca1c0d22faa3302cfc5f0ed537726d5",
+  "binary_read.py": "b507903cd053f04a684dc50ba6dae859e0e9845e37c97002e0f92501f8a7ee53",
+  "binary_lab.py": "7a3281bdac1b02a35cc21820d0210603fd7d6dd566a669630e48747f759944e0",
+  "docs/稀有标签复核约定.md": "37407096f1b09692073d6c0550d8313d4d12298e45bef5df73348f83155d8ad9",
+  "results/quality/binary/lock.json": "a977bb30305469ad047311514d907a97ca1cef455c04a54bdacdf0cb4f97f2cb",
+  "results/quality/binary/report/verified.json": "b42fe55f23e46c0e3d2cfea57ff57263211b3efc727060b3ae88bc86ee6941ed",
+  "results/quality/binary/rare/precheck.csv": "f642dbde6b1bd8ecb6f12a8e275aa8bbfc9db0ca575981331b7e8b63d79884bf"
+}

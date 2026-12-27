@@ -1,0 +1,51 @@
+{
+  "protocol": "ab2e1cf4997a3eb67ab4f2ec24ce5c1a13233f8496e1d6e8c34ce9e163111b3b",
+  "source": "29865eb2b846b9f9aab2bd01f2ad16e633513f2bb2773a89878dd4b5d8a7fead",
+  "audit": "6b91e7fb8d0ae7f5d133cbe5bc398f8220f7dcb512e615ff24ab801ca1ef9b22",
+  "raw_table": "395c15c5fc7bc3f2a3f21f9e2af5a21100ffdde012a44f5043c0fc0f6daa0ab8",
+  "summary": "2592128a16fd235bb18e469d1b0adfe5f20423df44e158feb0a38e2d6e32ef7d",
+  "development": [
+    1801,
+    1802,
+    1803
+  ],
+  "fixed_budget": 4096,
+  "criterion": "minimum mean score at 4096, smaller cell first on ties",
+  "primary": "joint",
+  "strong": "fixed",
+  "complete": "length",
+  "choices": {
+    "uniform": 32,
+    "length": 33,
+    "history": 32,
+    "fixed": 25,
+    "flat": 24,
+    "ipw": 24,
+    "rr": 24,
+    "anchor": 24,
+    "raw": 35,
+    "residual": 25,
+    "joint": 25,
+    "full": 36,
+    "few": 14
+  },
+  "aliases": {
+    "thin": "uniform"
+  },
+  "all_choices": {
+    "uniform": 32,
+    "length": 33,
+    "history": 32,
+    "fixed": 25,
+    "flat": 24,
+    "ipw": 24,
+    "rr": 24,
+    "anchor": 24,
+    "raw": 35,
+    "residual": 25,
+    "joint": 25,
+    "thin": 32,
+    "full": 36,
+    "few": 14
+  }
+}

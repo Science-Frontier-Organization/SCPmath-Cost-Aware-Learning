@@ -1,0 +1,69 @@
+{
+  "picks": {
+    "prefix": 9,
+    "complete_K": 32,
+    "complete_mass": 49,
+    "complete_fine": 66,
+    "raw": 6,
+    "published_prior": 9
+  },
+  "specs": [
+    [
+      "prefix",
+      "fine",
+      0.5,
+      512
+    ],
+    [
+      "complete_K",
+      "K",
+      0.8235294117647058,
+      0
+    ],
+    [
+      "complete_mass",
+      "mass",
+      0.7058823529411764,
+      0
+    ],
+    [
+      "complete_fine",
+      "fine",
+      0.5882352941176471,
+      0
+    ],
+    [
+      "prefix",
+      "fine",
+      0.5,
+      0
+    ],
+    [
+      "prefix",
+      "fine",
+      0.5,
+      512
+    ]
+  ],
+  "inputs": {
+    "docs/目录先验复核约定.md": "1eccec9113857e278aa728093309c5c66d2e12288ea7b5e7843b17841f3e2d94",
+    "results/causal/replication/protocol.json": "939e05a5865c7b4a1c3881aca0eed46e584a9862fd7257b297267ccfb4d350f5",
+    "results/causal/replication/primary.json": "87dd190eccc95bd09911c22077605c77286d5d6bab086a576b0b71e0569610bf",
+    "quota_model.py": "380165e8e6ddb8d786fc69a8c9a1384036eff79fdd7bb7128ae9700e7689044a",
+    "quotas.py": "a186bab3b20c91d793570c911320399d4f21aa322556d90a31eedd2c7730f2b3",
+    "hard_catalog.py": "132d12d6837c14496e142c1f37d9d29c558ebbb3db4bb5c6302877ab5cd33e37",
+    "catalog_eval.py": "0a7746cb34d4cfb36c791861d710059b0b85cef30fdb1039e1012693346c1bfb",
+    "catalog_inverse.py": "21d79ec3e4de5d248b32dfc327f6b87944f4a611eb379405802539a5bf35ac23",
+    "catalog_extract.py": "fbc6b71fc609c02055799a8f7996b4bb8cd9c01f113edbe9aee31b9b73d257f7",
+    "replication_report.py": "2b634e96aa256910411c8fb5fb7366ffd79c5148d612a8d5aa867c218b039f01",
+    "catalog_replicate.py": "61c34fefeb85f9e3836c66939e8d8b0c680c38948ede5a6a9cd8cb5243924a63",
+    "causal_data.py": "3c3381444dd6797d1cfc8b1851a05b474e1d86f7753c876b5bb1b5e2c35c7110",
+    "chain.py": "5378c3a454c0b033b114bee26b1c975f2a6be18fcfe899fb3a40ae122eb90550",
+    "results/causal/replication/prior/grid.csv": "a25c087fed30a4d76b80af2d2f14a9566927ab2505cb99601629b4a08295e6a1",
+    "results/causal/replication/prior/dev.csv": "6247964ffa3215731cd49a032ce211b9e80557f702022ea095c9d9b052f03766",
+    "results/causal/replication/prior/dev_plans.npz": "9834ea965726013e0a9642cc1dc2f225c635c512d29687bd4c99db53ac59cf14",
+    "results/causal/replication/scatter_causal.npz": "696e102fe735990ead6d900fc24175782e59cacb02cb9cb7964f4d4f5b9d65dd",
+    "results/causal/replication/scatter_initial.npz": "fde7e76df998d915318fa42ab4177e95906c633b0be2512a2ca58e8b4d2374e8",
+    "results/causal/replication/scatter_reset64.npz": "3efab335d647e1655163c96dde2b2395b50ff3606a367d433fa764296cd2661d"
+  }
+}

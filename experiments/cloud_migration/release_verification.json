@@ -1,0 +1,20 @@
+{
+  "contents": "Entry counts exclude the archive index itself. Each archived payload was read back and matched by SHA-256 and CRC.",
+  "cuda_validated": false,
+  "full": {
+    "bytes": 19808837783,
+    "entries": 7353,
+    "name": "cloud_migration_full.zip",
+    "sha256": "5681142c1d9ebe136ded7bde3d0871ed5f3f74b71d3e1758ae9c56f0761201e4"
+  },
+  "manuscript": "local source only. Hash recorded.",
+  "preserved_legacy": 2351,
+  "runtime": {
+    "bytes": 993301962,
+    "entries": 2906,
+    "name": "cloud_migration_runtime.zip",
+    "sha256": "257636a190a71433d9915c860265e1ddaa58865617a059c8f94076009f682865"
+  },
+  "uploaded": false,
+  "verified_utc": "2026-12-26T10:10:34.672903+00:00"
+}

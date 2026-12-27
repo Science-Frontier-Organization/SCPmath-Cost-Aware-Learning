@@ -1,0 +1,12 @@
+{
+  "elapsed_s": 6.982245636999778,
+  "files": {
+    "audit/effects_tune.csv": [
+      55480,
+      "f145637444875027313bf640ba21a7e3fe516d37983a93c724c88abb9526b4ae"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "phase": "audit_effects",
+  "utc": "2026-12-26T15:40:02.671523+00:00"
+}

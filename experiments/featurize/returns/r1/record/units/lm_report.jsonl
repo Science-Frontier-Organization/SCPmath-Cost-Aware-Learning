@@ -1,0 +1,11 @@
+{"key": "results/lm/report/runs.csv", "value": [2038333, "8db54baf05d66504e9df9701e77ef4cf8bb1ed7080f95468658671c970606253"], "utc": "2026-12-26T21:03:10.833429+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/summary.csv", "value": [150472, "9911156bf4e82debf31e0efe5129aab9e7f02127ab66d21da0335427d21e20b0"], "utc": "2026-12-26T21:03:10.859526+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/charge.csv", "value": [2702, "a255673a0d396f86d0e6927ff66c3a038cf6adb7f60f2841248bc1ebdea52f0f"], "utc": "2026-12-26T21:03:10.866817+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/risk.csv", "value": [264338, "1ec0e375f6fdc96dbbe573aaafa725fb88c4fe4497b66ecbbe7a6b754487180f"], "utc": "2026-12-26T21:03:10.891892+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/metrics.csv", "value": [770083, "621d2ef39d9a61b1fd90140f68d4926f00f3cd142ba4e7ce98f19c98ab5677e2"], "utc": "2026-12-26T21:03:10.959647+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/absolute.csv", "value": [80266, "7a46e878e1933cefa63e600826912e9690e09be3cac1f80a9e9fd315b1ba4c77"], "utc": "2026-12-26T21:03:10.981709+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/sign.csv", "value": [686846, "5384869306c93f7231a8d02dbc0d06466cd7658fe96afd399340a68399970f84"], "utc": "2026-12-26T21:03:11.054765+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/thresholds.csv", "value": [14498, "fb68d15ae923739b9e17e5d449492954d9ef88b6c6e24873f16afeb52563ef5c"], "utc": "2026-12-26T21:03:11.064389+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/net.csv", "value": [2666, "c1c15c6e077ed9c025cabca05f44fc013256c0f4ee47582a0b0658fba821d2e1"], "utc": "2026-12-26T21:03:11.071542+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/inference.json", "value": [536, "7c29c561af308afdda63721594a9efcae9f2604edd896abdf623c46b4daa1296"], "utc": "2026-12-26T21:03:11.078677+00:00", "phase": "lm_report"}
+{"key": "results/lm/report/bootstrap.npz", "value": [35635013, "580203bda3c17b1aca0d9d688627d05152083727ccc24bf081597ab8d4aeb660"], "utc": "2026-12-26T21:03:17.363507+00:00", "phase": "lm_report"}

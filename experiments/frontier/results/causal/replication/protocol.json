@@ -1,0 +1,22 @@
+{
+  "files": {
+    "docs/有限目录复核约定.md": "65828ab6c7427e11024279c5eaf7106dc476eb752ffd7929f16825d8d31ae58e",
+    "catalog_replicate.py": "61c34fefeb85f9e3836c66939e8d8b0c680c38948ede5a6a9cd8cb5243924a63",
+    "catalog_extract.py": "fbc6b71fc609c02055799a8f7996b4bb8cd9c01f113edbe9aee31b9b73d257f7",
+    "catalog_eval.py": "0a7746cb34d4cfb36c791861d710059b0b85cef30fdb1039e1012693346c1bfb",
+    "catalog_inverse.py": "21d79ec3e4de5d248b32dfc327f6b87944f4a611eb379405802539a5bf35ac23",
+    "hard_catalog.py": "132d12d6837c14496e142c1f37d9d29c558ebbb3db4bb5c6302877ab5cd33e37",
+    "quotas.py": "a186bab3b20c91d793570c911320399d4f21aa322556d90a31eedd2c7730f2b3",
+    "causal_policy.py": "48f5e28fd2db1ac10cf210fae1d8b0925856b802cc5625b94b3fd7763c3517ac",
+    "causal_train.py": "5b8cafec65d12f14c808a07f254f28f8f74ff58054da6ab5f1349bfb144c9c25",
+    "causal_data.py": "3c3381444dd6797d1cfc8b1851a05b474e1d86f7753c876b5bb1b5e2c35c7110",
+    "chain.py": "5378c3a454c0b033b114bee26b1c975f2a6be18fcfe899fb3a40ae122eb90550",
+    "audit/splits.json": "9a79e4eb4720aed21d43e88a0c6f1890f8d6bdf821696a4dfce8c7082f4d29d2"
+  },
+  "created_utc": "2026-12-26 05:35",
+  "budget": 0.6,
+  "metric": "identity",
+  "policy": "nested_length0.5",
+  "robust": false,
+  "primary": "causal"
+}

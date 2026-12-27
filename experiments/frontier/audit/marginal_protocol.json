@@ -1,0 +1,15 @@
+{
+  "docs/逐位置校准约定.md": "d37c59b4f1e5837bbaa9702dd7e0d1b763eb4b8a7b3479c9eab2c0ce9f16191d",
+  "marginal_train.py": "e4b874c03184a42f7d73848b3b677e99991fc49058e6996438eb26125010a26f",
+  "marginal_policy.py": "3f6b3d4044db327c45b146306f284a4817f1b86763ff024cac7fb17b0159aa5c",
+  "marginal_audit.py": "d99b64906eb025ef57d67cac0938234b75fd1190867cc45b0e17248510ed45ee",
+  "token_calibration.py": "10722467e9309cdeade5ae8374c49fd6dc39e8f41207da948a7e132b220a57ae",
+  "token_bounds.py": "9e1821978db54e2003c5856f9f45d45b7446558c13f175ed902713d3e7ba398b",
+  "balance_opt.py": "d7cd85d23eb29beb2f1ea03b71ee0c71100494f9d75ef06e93844f938d66f034",
+  "effects_train.py": "5c48e97f02f4566c72ccc4cf013fd139b9fe163297192dd006e74dbf7c3c7bc7",
+  "effects_measure.py": "cc1df2f5bfa15f6bf52d76ca58930dd0768d3e468e585aaf3fb4efb23842d978",
+  "audit/effects_protocol.json": "997d61b847a401cf5785ff0e101640793cf3a951d66c0e8f8ed0adf560c13a5e",
+  "audit/causal_protocol.csv": "ab2e1cf4997a3eb67ab4f2ec24ce5c1a13233f8496e1d6e8c34ce9e163111b3b",
+  "causal_audit.py": "6b91e7fb8d0ae7f5d133cbe5bc398f8220f7dcb512e615ff24ab801ca1ef9b22",
+  "select_causal.py": "29865eb2b846b9f9aab2bd01f2ad16e633513f2bb2773a89878dd4b5d8a7fead"
+}

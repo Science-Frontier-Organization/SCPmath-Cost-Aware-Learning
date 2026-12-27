@@ -1,0 +1,56 @@
+{
+  "device": "cpu",
+  "files": {
+    "results/causal/replication/prior/fresh/evaluation/all.csv": [
+      1318478,
+      "a99a1a9f60d315fc0fc79724013b1f757b16d39ed24ee39e13b5cbb64e83e6d6"
+    ],
+    "results/causal/replication/prior/fresh/evaluation/focus.csv": [
+      27697,
+      "03775a96b463ca892393115e9c72a1c84deecfb3a5e7c25aa47b4d3eb2a67ef0"
+    ],
+    "results/causal/replication/prior/fresh/evaluation/integrity.json": [
+      435,
+      "6309d84dfd2c9526385f8d08387e93f08458aafb6c0b8e0c3d5841e74c56e560"
+    ],
+    "results/causal/replication/prior/fresh/evaluation/plans.npz": [
+      452211,
+      "f15b4d4f53b6284886116ff3db92604b28634ed22c0a5445287d52f87601e1be"
+    ],
+    "results/causal/replication/prior/fresh/evaluation/primary.json": [
+      984,
+      "606a0c015c47f86f6109f8a2c6e757b064744175a7484b08b936dc398f5ea709"
+    ]
+  },
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cpu": "AMD EPYC 9354 32-Core Processor",
+    "host": "featurize",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8 (main, Feb 26 2024, 21:39:34) [GCC 11.2.0]",
+    "threads": 1,
+    "torch": "2.2.2+cu121"
+  },
+  "phase": "quota_report",
+  "seconds": 21.006035559999873,
+  "utc": "2026-12-26T21:05:13.019318+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "synthetic_rows": 11000,
+  "grad_rows": 544,
+  "margin_rows": 200,
+  "tolerance": 1e-08,
+  "inputs": {
+    "synth/systems.csv": "f07989458338b4b0e0a7cb843668cdc6641dfbd415405fe65a154812447a3157",
+    "synth/cross/matched.csv": "934d2881f1ab2b3568f1faae76788ccedc74e277c21612ce24c5838a4402cef6",
+    "hold64/test.csv": "9efff6d01813b925876e94b0771b07531238142d05bed34856f0be690913516b",
+    "causal/holdout/contrasts.csv": "05f3a787e51c8eb2a420f8dc52d0582f74be2fb97137b12263a4b3fbf6683b29",
+    "synth/exact.csv": "d52c5a67cb756abe1daa98d52858b61c2e3b213ea8f4f5fde15ed5ebdbd3935b",
+    "grad/methods.csv": "33000db599b3e88b49595fbbb590d86bd816f9c90fe9e0254acecdd72065c698"
+  }
+}

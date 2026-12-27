@@ -1,0 +1,11 @@
+{
+  "n": 345,
+  "title": "Dracula",
+  "split": "train",
+  "path": "345.txt",
+  "source": "https://raw.githubusercontent.com/GITenberg/Dracula_345/master/345.txt",
+  "catalogue": "https://www.gutenberg.org/ebooks/345",
+  "raw": "c802711470ddb2aaca81432fc101ed29c154e7c3d32df4172478695c33f68eae",
+  "body": "b9bd49e0f942a30d547e56bffed59ac0eac17d153a7eb0c51d5c959896e24314",
+  "bytes": 847839
+}

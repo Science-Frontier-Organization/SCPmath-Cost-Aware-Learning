@@ -1,0 +1,25 @@
+{
+  "files": {
+    "docs/单步外部损失约定.md": "b249fe313d223571cb721aef33666e48f25d6bd38818b82603c6322b9f4410eb",
+    "audit/splits.json": "9a79e4eb4720aed21d43e88a0c6f1890f8d6bdf821696a4dfce8c7082f4d29d2",
+    "results/causal/effects/adam/external/arms.csv": "fddfaac2e4690075d39c179f5243eaa866b9542eaf83a97d995bf332fafa1810",
+    "results/causal/effects/adam/external/draws.npz": "22c509fbc0b1379173450fe8e06838cc7d40c6bcca833e84626daa61b079fbe5",
+    "results/causal/effects/adam/state.npz": "3c8e38b690eb4a31715bdc7485f3eb76d0bfd8429b2351d6ea4e20edbb99d1dc",
+    "shadow.py": "fea112708464a7189d518471af4723e38de0962c328ba2ba9f19e33b7374486f",
+    "shadow_report.py": "ca18c1f8c6218946b5436623c98e851050de0d3967754599a3cd0e1b6ed2f454",
+    "adam_marginal.py": "475af7c2eab1ae546336bd25a4415786740997a148614a8d9153fc26ec2ad2aa",
+    "adam_batch.py": "58f73d14f85c64235b53a1556758e92248b7d73d7235290775f4a9a33abf54f9",
+    "adam_exact.py": "b28d786c6d537b8a2dcaa189cfd97ede84cf1b818f331700fcab23ec0658f438",
+    "marginal_policy.py": "3f6b3d4044db327c45b146306f284a4817f1b86763ff024cac7fb17b0159aa5c"
+  },
+  "seed": 911209,
+  "permutation": 911210,
+  "ref": 2301,
+  "rates": [
+    0.00025047808159192554,
+    0.0025
+  ],
+  "items": 1878,
+  "story_count": 626,
+  "repeat": 3
+}

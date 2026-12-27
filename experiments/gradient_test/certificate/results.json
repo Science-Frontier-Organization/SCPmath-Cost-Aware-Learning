@@ -1,0 +1,565 @@
+{
+  "cost_variance_ratio_bound": 0.7,
+  "runs": [
+    {
+      "steps": 1,
+      "baseline": {
+        "budget": 50,
+        "q": 1.0,
+        "mean_n": 12.157699584960938,
+        "alpha": 0.0827249526977539,
+        "beta": 0.04220437809819982,
+        "gamma": 0.10382714174685381,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 57,
+        "q": 0.3333333333333333,
+        "mean_n": 28.541666666675667,
+        "alpha": 0.03578792050323461,
+        "beta": 0.006297808197365759,
+        "gamma": 0.06412805739138053,
+        "probability_mass": 1.0000000000000018
+      },
+      "baseline_total_budget": 50,
+      "corrected_total_budget": 57,
+      "budget_saving": -0.1399999999999999,
+      "baseline_loss": 0.7186270949803232,
+      "corrected_loss": 0.7057687593792974,
+      "gap_by_bellman": -0.012858335601025776,
+      "max_identity_error": 6.938893903907228e-18
+    },
+    {
+      "steps": 5,
+      "baseline": {
+        "budget": 50,
+        "q": 1.0,
+        "mean_n": 12.157699584960938,
+        "alpha": 0.0827249526977539,
+        "beta": 0.04220437809819982,
+        "gamma": 0.10382714174685381,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 57,
+        "q": 0.3333333333333333,
+        "mean_n": 28.541666666675667,
+        "alpha": 0.03578792050323461,
+        "beta": 0.006297808197365759,
+        "gamma": 0.06412805739138053,
+        "probability_mass": 1.0000000000000018
+      },
+      "baseline_total_budget": 250,
+      "corrected_total_budget": 285,
+      "budget_saving": -0.1399999999999999,
+      "baseline_loss": 0.18551084930102418,
+      "corrected_loss": 0.1669245502378987,
+      "gap_by_bellman": -0.018586299063125478,
+      "max_identity_error": 2.7755575615628914e-17
+    },
+    {
+      "steps": 20,
+      "baseline": {
+        "budget": 50,
+        "q": 1.0,
+        "mean_n": 12.157699584960938,
+        "alpha": 0.0827249526977539,
+        "beta": 0.04220437809819982,
+        "gamma": 0.10382714174685381,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 57,
+        "q": 0.3333333333333333,
+        "mean_n": 28.541666666675667,
+        "alpha": 0.03578792050323461,
+        "beta": 0.006297808197365759,
+        "gamma": 0.06412805739138053,
+        "probability_mass": 1.0000000000000018
+      },
+      "baseline_total_budget": 1000,
+      "corrected_total_budget": 1140,
+      "budget_saving": -0.1399999999999999,
+      "baseline_loss": 0.04862064322528327,
+      "corrected_loss": 0.029947516104500308,
+      "gap_by_bellman": -0.018673127120782965,
+      "max_identity_error": 6.938893903907228e-18
+    },
+    {
+      "steps": 50,
+      "baseline": {
+        "budget": 50,
+        "q": 1.0,
+        "mean_n": 12.157699584960938,
+        "alpha": 0.0827249526977539,
+        "beta": 0.04220437809819982,
+        "gamma": 0.10382714174685381,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 57,
+        "q": 0.3333333333333333,
+        "mean_n": 28.541666666675667,
+        "alpha": 0.03578792050323461,
+        "beta": 0.006297808197365759,
+        "gamma": 0.06412805739138053,
+        "probability_mass": 1.0000000000000018
+      },
+      "baseline_total_budget": 2500,
+      "corrected_total_budget": 2850,
+      "budget_saving": -0.1399999999999999,
+      "baseline_loss": 0.04803710762536548,
+      "corrected_loss": 0.029372102054913123,
+      "gap_by_bellman": -0.01866500557045235,
+      "max_identity_error": 6.938893903907228e-18
+    },
+    {
+      "steps": 1,
+      "baseline": {
+        "budget": 100,
+        "q": 1.0,
+        "mean_n": 24.656229098676704,
+        "alpha": 0.04066803717024462,
+        "beta": 0.020540678622237935,
+        "gamma": 0.05093837648136359,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 92,
+        "q": 0.3333333333333333,
+        "mean_n": 46.041666666666806,
+        "alpha": 0.022002871154068092,
+        "beta": 0.0037911694611294775,
+        "gamma": 0.03906313372915074,
+        "probability_mass": 1.0000000000000029
+      },
+      "baseline_total_budget": 100,
+      "corrected_total_budget": 92,
+      "budget_saving": 0.07999999999999996,
+      "baseline_loss": 0.7027763464434813,
+      "corrected_loss": 0.698640962879417,
+      "gap_by_bellman": -0.004135383564064244,
+      "max_identity_error": 1.1102230246251565e-16
+    },
+    {
+      "steps": 5,
+      "baseline": {
+        "budget": 100,
+        "q": 1.0,
+        "mean_n": 24.656229098676704,
+        "alpha": 0.04066803717024462,
+        "beta": 0.020540678622237935,
+        "gamma": 0.05093837648136359,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 92,
+        "q": 0.3333333333333333,
+        "mean_n": 46.041666666666806,
+        "alpha": 0.022002871154068092,
+        "beta": 0.0037911694611294775,
+        "gamma": 0.03906313372915074,
+        "probability_mass": 1.0000000000000029
+      },
+      "baseline_total_budget": 500,
+      "corrected_total_budget": 460,
+      "budget_saving": 0.07999999999999996,
+      "baseline_loss": 0.1614902493919315,
+      "corrected_loss": 0.1558597484482487,
+      "gap_by_bellman": -0.005630500943682769,
+      "max_identity_error": 1.214306433183765e-17
+    },
+    {
+      "steps": 20,
+      "baseline": {
+        "budget": 100,
+        "q": 1.0,
+        "mean_n": 24.656229098676704,
+        "alpha": 0.04066803717024462,
+        "beta": 0.020540678622237935,
+        "gamma": 0.05093837648136359,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 92,
+        "q": 0.3333333333333333,
+        "mean_n": 46.041666666666806,
+        "alpha": 0.022002871154068092,
+        "beta": 0.0037911694611294775,
+        "gamma": 0.03906313372915074,
+        "probability_mass": 1.0000000000000029
+      },
+      "baseline_total_budget": 2000,
+      "corrected_total_budget": 1840,
+      "budget_saving": 0.07999999999999996,
+      "baseline_loss": 0.023934035495292112,
+      "corrected_loss": 0.018414206042227738,
+      "gap_by_bellman": -0.005519829453064372,
+      "max_identity_error": 3.469446951953614e-18
+    },
+    {
+      "steps": 50,
+      "baseline": {
+        "budget": 100,
+        "q": 1.0,
+        "mean_n": 24.656229098676704,
+        "alpha": 0.04066803717024462,
+        "beta": 0.020540678622237935,
+        "gamma": 0.05093837648136359,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 92,
+        "q": 0.3333333333333333,
+        "mean_n": 46.041666666666806,
+        "alpha": 0.022002871154068092,
+        "beta": 0.0037911694611294775,
+        "gamma": 0.03906313372915074,
+        "probability_mass": 1.0000000000000029
+      },
+      "baseline_total_budget": 5000,
+      "corrected_total_budget": 4600,
+      "budget_saving": 0.07999999999999996,
+      "baseline_loss": 0.023355293614436938,
+      "corrected_loss": 0.017839240824256836,
+      "gap_by_bellman": -0.005516052790180104,
+      "max_identity_error": 1.0408340855860843e-17
+    },
+    {
+      "steps": 1,
+      "baseline": {
+        "budget": 200,
+        "q": 1.0,
+        "mean_n": 49.65624997472616,
+        "alpha": 0.020164722162869825,
+        "beta": 0.01013318775019824,
+        "gamma": 0.025231316037968944,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 162,
+        "q": 0.3333333333333333,
+        "mean_n": 81.04166666666707,
+        "alpha": 0.012429636564272642,
+        "beta": 0.002110766992845067,
+        "gamma": 0.021928088032075445,
+        "probability_mass": 1.0000000000000049
+      },
+      "baseline_total_budget": 200,
+      "corrected_total_budget": 162,
+      "budget_saving": 0.18999999999999995,
+      "baseline_loss": 0.6950681241446717,
+      "corrected_loss": 0.693758874293286,
+      "gap_by_bellman": -0.0013092498513856987,
+      "max_identity_error": 2.168404344971009e-18
+    },
+    {
+      "steps": 5,
+      "baseline": {
+        "budget": 200,
+        "q": 1.0,
+        "mean_n": 49.65624997472616,
+        "alpha": 0.020164722162869825,
+        "beta": 0.01013318775019824,
+        "gamma": 0.025231316037968944,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 162,
+        "q": 0.3333333333333333,
+        "mean_n": 81.04166666666707,
+        "alpha": 0.012429636564272642,
+        "beta": 0.002110766992845067,
+        "gamma": 0.021928088032075445,
+        "probability_mass": 1.0000000000000049
+      },
+      "baseline_total_budget": 1000,
+      "corrected_total_budget": 810,
+      "budget_saving": 0.18999999999999995,
+      "baseline_loss": 0.14995314502910104,
+      "corrected_loss": 0.14832454238604373,
+      "gap_by_bellman": -0.0016286026430572642,
+      "max_identity_error": 4.445228907190568e-17
+    },
+    {
+      "steps": 20,
+      "baseline": {
+        "budget": 200,
+        "q": 1.0,
+        "mean_n": 49.65624997472616,
+        "alpha": 0.020164722162869825,
+        "beta": 0.01013318775019824,
+        "gamma": 0.025231316037968944,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 162,
+        "q": 0.3333333333333333,
+        "mean_n": 81.04166666666707,
+        "alpha": 0.012429636564272642,
+        "beta": 0.002110766992845067,
+        "gamma": 0.021928088032075445,
+        "probability_mass": 1.0000000000000049
+      },
+      "baseline_total_budget": 4000,
+      "corrected_total_budget": 3240,
+      "budget_saving": 0.18999999999999995,
+      "baseline_loss": 0.012094444859208284,
+      "corrected_loss": 0.010568271954374747,
+      "gap_by_bellman": -0.001526172904833535,
+      "max_identity_error": 3.469446951953614e-18
+    },
+    {
+      "steps": 50,
+      "baseline": {
+        "budget": 200,
+        "q": 1.0,
+        "mean_n": 49.65624997472616,
+        "alpha": 0.020164722162869825,
+        "beta": 0.01013318775019824,
+        "gamma": 0.025231316037968944,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 162,
+        "q": 0.3333333333333333,
+        "mean_n": 81.04166666666707,
+        "alpha": 0.012429636564272642,
+        "beta": 0.002110766992845067,
+        "gamma": 0.021928088032075445,
+        "probability_mass": 1.0000000000000049
+      },
+      "baseline_total_budget": 10000,
+      "corrected_total_budget": 8100,
+      "budget_saving": 0.18999999999999995,
+      "baseline_loss": 0.011518057265986249,
+      "corrected_loss": 0.00999367220081936,
+      "gap_by_bellman": -0.001524385065166891,
+      "max_identity_error": 5.204170427930421e-18
+    },
+    {
+      "steps": 1,
+      "baseline": {
+        "budget": 400,
+        "q": 1.0,
+        "mean_n": 99.65625000000001,
+        "alpha": 0.010040900584685732,
+        "beta": 0.005033052732168021,
+        "gamma": 0.012557426950769742,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 302,
+        "q": 0.3333333333333333,
+        "mean_n": 151.04166666666802,
+        "alpha": 0.006646486818550698,
+        "beta": 0.0011188735994273344,
+        "gamma": 0.011681418015973704,
+        "probability_mass": 1.0000000000000093
+      },
+      "baseline_total_budget": 400,
+      "corrected_total_budget": 302,
+      "budget_saving": 0.245,
+      "baseline_loss": 0.6912669130242355,
+      "corrected_loss": 0.6908357599301529,
+      "gap_by_bellman": -0.0004311530940824493,
+      "max_identity_error": 1.4322310698533514e-16
+    },
+    {
+      "steps": 5,
+      "baseline": {
+        "budget": 400,
+        "q": 1.0,
+        "mean_n": 99.65625000000001,
+        "alpha": 0.010040900584685732,
+        "beta": 0.005033052732168021,
+        "gamma": 0.012557426950769742,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 302,
+        "q": 0.3333333333333333,
+        "mean_n": 151.04166666666802,
+        "alpha": 0.006646486818550698,
+        "beta": 0.0011188735994273344,
+        "gamma": 0.011681418015973704,
+        "probability_mass": 1.0000000000000093
+      },
+      "baseline_total_budget": 2000,
+      "corrected_total_budget": 1510,
+      "budget_saving": 0.245,
+      "baseline_loss": 0.14429821388792474,
+      "corrected_loss": 0.14382996880525248,
+      "gap_by_bellman": -0.0004682450826722677,
+      "max_identity_error": 2.7755575615628914e-17
+    },
+    {
+      "steps": 20,
+      "baseline": {
+        "budget": 400,
+        "q": 1.0,
+        "mean_n": 99.65625000000001,
+        "alpha": 0.010040900584685732,
+        "beta": 0.005033052732168021,
+        "gamma": 0.012557426950769742,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 302,
+        "q": 0.3333333333333333,
+        "mean_n": 151.04166666666802,
+        "alpha": 0.006646486818550698,
+        "beta": 0.0011188735994273344,
+        "gamma": 0.011681418015973704,
+        "probability_mass": 1.0000000000000093
+      },
+      "baseline_total_budget": 8000,
+      "corrected_total_budget": 6040,
+      "budget_saving": 0.245,
+      "baseline_loss": 0.006295336448097131,
+      "corrected_loss": 0.0058916008860881814,
+      "gap_by_bellman": -0.0004037355620089508,
+      "max_identity_error": 1.734723475976807e-18
+    },
+    {
+      "steps": 50,
+      "baseline": {
+        "budget": 400,
+        "q": 1.0,
+        "mean_n": 99.65625000000001,
+        "alpha": 0.010040900584685732,
+        "beta": 0.005033052732168021,
+        "gamma": 0.012557426950769742,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 302,
+        "q": 0.3333333333333333,
+        "mean_n": 151.04166666666802,
+        "alpha": 0.006646486818550698,
+        "beta": 0.0011188735994273344,
+        "gamma": 0.011681418015973704,
+        "probability_mass": 1.0000000000000093
+      },
+      "baseline_total_budget": 20000,
+      "corrected_total_budget": 15100,
+      "budget_saving": 0.245,
+      "baseline_loss": 0.005720114793679322,
+      "corrected_loss": 0.005317242253061306,
+      "gap_by_bellman": -0.000402872540618016,
+      "max_identity_error": 8.673617379884035e-19
+    },
+    {
+      "steps": 1,
+      "baseline": {
+        "budget": 800,
+        "q": 1.0,
+        "mean_n": 199.65625,
+        "alpha": 0.005010190563312796,
+        "beta": 0.0025082330315447116,
+        "gamma": 0.006264307079085152,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 582,
+        "q": 0.3333333333333333,
+        "mean_n": 291.0416666666716,
+        "alpha": 0.0034428524212174296,
+        "beta": 0.0005767834019054073,
+        "gamma": 0.006038377729791763,
+        "probability_mass": 1.0000000000000175
+      },
+      "baseline_total_budget": 800,
+      "corrected_total_budget": 582,
+      "budget_saving": 0.27249999999999996,
+      "baseline_loss": 0.6893792136799785,
+      "corrected_loss": 0.6892247727087741,
+      "gap_by_bellman": -0.00015444097120430767,
+      "max_identity_error": 9.432558900623889e-18
+    },
+    {
+      "steps": 5,
+      "baseline": {
+        "budget": 800,
+        "q": 1.0,
+        "mean_n": 199.65625,
+        "alpha": 0.005010190563312796,
+        "beta": 0.0025082330315447116,
+        "gamma": 0.006264307079085152,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 582,
+        "q": 0.3333333333333333,
+        "mean_n": 291.0416666666716,
+        "alpha": 0.0034428524212174296,
+        "beta": 0.0005767834019054073,
+        "gamma": 0.006038377729791763,
+        "probability_mass": 1.0000000000000175
+      },
+      "baseline_total_budget": 4000,
+      "corrected_total_budget": 2910,
+      "budget_saving": 0.27249999999999996,
+      "baseline_loss": 0.1414983662829971,
+      "corrected_loss": 0.14135841566913687,
+      "gap_by_bellman": -0.00013995061386025805,
+      "max_identity_error": 2.7755575615628914e-17
+    },
+    {
+      "steps": 20,
+      "baseline": {
+        "budget": 800,
+        "q": 1.0,
+        "mean_n": 199.65625,
+        "alpha": 0.005010190563312796,
+        "beta": 0.0025082330315447116,
+        "gamma": 0.006264307079085152,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 582,
+        "q": 0.3333333333333333,
+        "mean_n": 291.0416666666716,
+        "alpha": 0.0034428524212174296,
+        "beta": 0.0005767834019054073,
+        "gamma": 0.006038377729791763,
+        "probability_mass": 1.0000000000000175
+      },
+      "baseline_total_budget": 16000,
+      "corrected_total_budget": 11640,
+      "budget_saving": 0.27249999999999996,
+      "baseline_loss": 0.0034250934116110427,
+      "corrected_loss": 0.0033209519675475403,
+      "gap_by_bellman": -0.00010414144406350323,
+      "max_identity_error": 8.131516293641283e-19
+    },
+    {
+      "steps": 50,
+      "baseline": {
+        "budget": 800,
+        "q": 1.0,
+        "mean_n": 199.65625,
+        "alpha": 0.005010190563312796,
+        "beta": 0.0025082330315447116,
+        "gamma": 0.006264307079085152,
+        "probability_mass": 1.0
+      },
+      "corrected": {
+        "budget": 582,
+        "q": 0.3333333333333333,
+        "mean_n": 291.0416666666716,
+        "alpha": 0.0034428524212174296,
+        "beta": 0.0005767834019054073,
+        "gamma": 0.006038377729791763,
+        "probability_mass": 1.0000000000000175
+      },
+      "baseline_total_budget": 40000,
+      "corrected_total_budget": 29100,
+      "budget_saving": 0.27249999999999996,
+      "baseline_loss": 0.0028504518950085156,
+      "corrected_loss": 0.002746733299204999,
+      "gap_by_bellman": -0.00010371859580351691,
+      "max_identity_error": 1.3010426069826053e-18
+    }
+  ]
+}

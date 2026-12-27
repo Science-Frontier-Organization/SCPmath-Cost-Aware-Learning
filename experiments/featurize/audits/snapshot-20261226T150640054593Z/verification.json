@@ -1,0 +1,97 @@
+{
+  "claims": 253,
+  "counts_by_source": {
+    "calibration/confirm": 126,
+    "calibration/develop": 42,
+    "causal/tune": 681,
+    "effects/tune": 250,
+    "lm/confirm": 312,
+    "lm/tune": 702,
+    "marginal/tune": 184
+  },
+  "experiment_end": "2026-12-26T15:06:36.805383+00:00",
+  "gate": "b45bd6a5eb7f333dd49d2949741d05cb80c22acda88719c7f69f8dd2590f95fc",
+  "mirror_audits": [
+    {
+      "audit": 186,
+      "mismatches": [],
+      "utc": "2026-12-26T14:59:38.369759+00:00"
+    }
+  ],
+  "mirror_retries": [],
+  "mode": "snapshot",
+  "multiple_claims": {},
+  "open": [
+    "causal/tune/ipw-43-1803",
+    "causal/tune/ipw-33-1801",
+    "causal/tune/rr-01-1801",
+    "causal/tune/length-33-1802",
+    "marginal/tune/marginal-28-1802",
+    "causal/tune/anchor-02-1803",
+    "causal/tune/flat-06-1802",
+    "causal/tune/flat-40-1801"
+  ],
+  "phases": {},
+  "post_seal_files": [],
+  "received_files": 539,
+  "seconds_to_local_p95": 2.7756049633026123,
+  "utc": "2026-12-26T15:06:40.053593+00:00",
+  "verified": {
+    "active_workers": 8,
+    "arrival_delay_s_vs_receipt": {
+      "max": 3.449,
+      "mean": 1.808,
+      "median": 1.792,
+      "min": 0.729
+    },
+    "attempt_errors": 0,
+    "checked_sha256_and_crc": true,
+    "completed_pairs": 245,
+    "elapsed_s": 605.62,
+    "gpu_MiB": {
+      "max": 9469.0,
+      "mean": 9377.364,
+      "median": 9453.0,
+      "min": 5333.0
+    },
+    "gpu_power_W": {
+      "max": 187.83,
+      "mean": 143.6,
+      "median": 137.61,
+      "min": 90.62
+    },
+    "gpu_utilization": {
+      "max": 99.0,
+      "mean": 99.0,
+      "median": 99.0,
+      "min": 99.0
+    },
+    "host_cpu": {
+      "max": 55.116,
+      "mean": 50.091,
+      "median": 50.039,
+      "min": 34.906
+    },
+    "last_heartbeat_s": 5.2,
+    "recent_counts": {
+      "60": 27,
+      "180": 74,
+      "300": 126,
+      "600": 245
+    },
+    "stages": {
+      "causal/tune": 212,
+      "effects/tune": 9,
+      "marginal/tune": 24
+    },
+    "tag": "r1",
+    "total_formal_old_plus_new": 2542,
+    "tune_per_active_hour": 1456.4,
+    "unmatched_npz": [],
+    "unmatched_receipt": [],
+    "unverified_confirm": 408,
+    "unverified_tune": 800,
+    "utc": "2026-12-26T15:06:39.952260+00:00"
+  },
+  "verified_events": 245
+}

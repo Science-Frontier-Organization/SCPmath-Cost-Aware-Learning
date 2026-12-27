@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-26T10:03:47Z",
+  "exit_code": 0,
+  "files": {
+    "collect.sh": "a73f681f802ee5114b324041c17f282e05b7ca9ba15cb639c0b457b4ca3345cc",
+    "environment.sh": "62b57a99bd5650cccfd3f088ec0d453cddf1f4f5e6e70625430e0555baf1cfee",
+    "run_pending.sh": "61a9f16c4f76926ff5ff4d1d584e7d9aa88908c3b671545d540de3660013ca5f",
+    "setup.sh": "2ebb05c5dd31428a518a1192ea6e53e5305e63879ebeb0609d35f3f75e55f87d",
+    "stop_instance.sh": "264d5cd81f516cc05dc38d50794ad5faa0cef93d8c3bf8b9d58a1f47036e8041",
+    "sync.sh": "5563b7778dc9552d967d9013a6f355358d502621afec17da154ee41f365d1282"
+  },
+  "method": "Git Bash on Windows, bash -n only"
+}

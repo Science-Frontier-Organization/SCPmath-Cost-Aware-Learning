@@ -1,0 +1,3 @@
+{"key": "kahale", "url": "https://arxiv.org/pdf/1909.02876", "status": "error", "detail": "<urlopen error [Errno 11001] getaddrinfo failed>"}
+{"key": "ref_lazy", "url": "https://api.crossref.org/works?query.bibliographic=Lazy+ABC+continuation+probability+efficiency+Prangle&rows=8&select=title%2CDOI%2Cpublished", "status": "error", "detail": "<urlopen error [Errno 11001] getaddrinfo failed>"}
+{"key": "activepage", "url": "https://proceedings.mlr.press/v235/zrnic24a.html", "status": "error", "detail": "<urlopen error [Errno 11001] getaddrinfo failed>"}

@@ -1,0 +1,145 @@
+{
+  "track": "effects",
+  "main": 4096,
+  "primary": [
+    "effects",
+    "effects_full"
+  ],
+  "strong": "fixed",
+  "pool": [
+    "uniform",
+    "length",
+    "history",
+    "fixed",
+    "flat",
+    "rr",
+    "anchor",
+    "raw",
+    "full",
+    "few",
+    "effects_full"
+  ],
+  "complete": [
+    "uniform",
+    "full",
+    "few",
+    "length",
+    "history",
+    "effects_full"
+  ],
+  "choices": [
+    "effects",
+    "joint",
+    "residual",
+    "ipw"
+  ],
+  "names": [
+    "uniform",
+    "length",
+    "history",
+    "fixed",
+    "flat",
+    "ipw",
+    "rr",
+    "anchor",
+    "raw",
+    "residual",
+    "joint",
+    "full",
+    "few",
+    "effects",
+    "effects_full"
+  ],
+  "caps": [
+    1024,
+    2048,
+    3072,
+    3584,
+    3840,
+    3904,
+    3968,
+    4000,
+    4032,
+    4064,
+    4096,
+    4224,
+    4352,
+    4608,
+    5120
+  ],
+  "refs": [
+    "fixed",
+    "length",
+    "uniform",
+    "effects_full"
+  ],
+  "seeds": [
+    1901,
+    1902,
+    1903,
+    1904,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910,
+    1911,
+    1912,
+    1913,
+    1914,
+    1915,
+    1916,
+    1917,
+    1918,
+    1919,
+    1920,
+    1921,
+    1922,
+    1923,
+    1924
+  ],
+  "quality": {
+    "global95": 4.212340184976237,
+    "global975": 4.416458250270111,
+    "primary95": 2.4581020448527076,
+    "total_pairs": 1905
+  },
+  "cost": {
+    "work": {
+      "critical": 4.464087225939524,
+      "level": 0.9875,
+      "comparisons": 3360,
+      "B": 6000
+    },
+    "clock": {
+      "critical": 3.9642141931579236,
+      "level": 0.9875,
+      "comparisons": 3360,
+      "B": 6000
+    }
+  },
+  "source": "6087890978a430ace6ed90c1eb986aa54adeab4b1f187c926043a6242c7c341e",
+  "time_seeds": [
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112
+  ],
+  "timing_seed": 570805,
+  "inputs": {
+    "inference.json": "dcd34c78f81a466589b935c6e6fcd2d746eac33c437744d27cb22986d28118ee",
+    "runs.csv": "d0d7aaf0f2c2b639a77bfbc88ed4ced9972d954813c0f8b187c5dc8f9bb1a5fb",
+    "summary.csv": "71573ebe7c61fdf53dcd37e93ec1da86398f1a7d2e08b92187efd4dc4f7cdb01",
+    "bootstrap.npz": "b6d23058d5058c63ac3d874eb187497da0c501a3c63132a582d6f5e7068f1eb5"
+  },
+  "plan": "bc2f0153ea5dfe044149ecb12ed4e86a088d5e0693882992462d22575ab32ff1"
+}
