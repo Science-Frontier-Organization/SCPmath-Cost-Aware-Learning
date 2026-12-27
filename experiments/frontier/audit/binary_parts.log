@@ -1,0 +1,13 @@
+9 12.71
+19 25.01
+Traceback (most recent call last):
+  File "frontier\binary_parts.py", line 112, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "frontier\binary_parts.py", line 98, in run
+    a,b=parts(i,picks[i],lookup)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "frontier\binary_parts.py", line 83, in parts
+    assert abs(dif.mean())<8.*dif.std(ddof=1)/np.sqrt(len(dif))+1.e-9
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

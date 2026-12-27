@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "frontier\adam_complete.py", line 255, in <module>
+    globals()[a.parse_args().action]()
+  File "frontier\adam_complete.py", line 239, in test
+    for t in range(2):render(s[j][0][:,t],s[j][1][:,t],q,c,2.5,np.arange(4,44))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "frontier\adam_complete.py", line 152, in render
+    elif tag=='mid':out[k]=refs[v] if k.endswith(('_i','_j')) and v>=0 else v
+                           ~~~~^^^
+IndexError: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices
+512 7.20936524663112 7.210086125103909 7.379974184380979
+1024 7.1373613122900945 7.137809229849818 7.277288461527696
+checks ok 3.5947439386854603

@@ -80,6 +80,50 @@ def integrity():
     print("Indexed source hashes agree with four historical inventories. Offline bytes were not read.")
     return sources
 
+def crosswalk(sources):
+    lock=obj(A/"dataset.json")
+    assert lock["tag"]=="v1.0.0"
+    for name,h in lock["manifests"].items():
+        assert digest(A/name)==h
+    files={r["source"]:r for r in rows(A/"assets.csv")}
+    assert len(files)==25488
+    assert {s:[int(r["bytes"]),r["sha256"]] for s,r in files.items() if r["origin"]!="nested"}==sources
+    volumes={r["path"]:r for r in rows(A/"volumes.csv")}
+    assert len(volumes)==115 and sum(int(r["bytes"]) for r in volumes.values())==16901105176
+    counts=Counter()
+    chunks=defaultdict(list)
+    for r in rows(A/"members.csv"):
+        counts[r["volume"]]+=1
+        chunks[r["source"]].append(r)
+    assert counts=={k:int(v["members"]) for k,v in volumes.items()} and sum(counts.values())==18193
+    assert set(chunks)=={s for s,v in files.items() if v["disposition"]=="hub"}
+    assert len(chunks)==len({files[s]["sha256"] for s in chunks})==18166
+    for s,v in files.items():
+        assert (ROOT/v["github_source"]).is_file()
+        kind=v["disposition"]
+        if kind=="git":
+            assert digest(ROOT/v["github_copy"])==v["sha256"]
+        if kind in ("hub","hub-alias"):
+            canonical=v["canonical_source"]
+            assert canonical in chunks and files[canonical]["sha256"]==v["sha256"]
+            assert files[canonical]["bytes"]==v["bytes"]
+            assert v["first_volume"]==min(chunks[canonical],key=lambda x:int(x["offset"]))["volume"]
+    for s,bits in chunks.items():
+        offset=0
+        for r in sorted(bits,key=lambda x:int(x["offset"])):
+            assert int(r["offset"])==offset
+            offset+=int(r["bytes"])
+        assert offset==int(files[s]["bytes"])
+        if len(bits)==1:
+            assert bits[0]["sha256"]==files[s]["sha256"]
+    n=0
+    for v in rows(A/"container_members.csv"):
+        z=files[v["equivalent_source"]]
+        assert v["outer"] in files and z["sha256"]==v["sha256"] and z["bytes"]==v["bytes"]
+        n+=1
+    assert n==39558
+    print("Cross-references agree for 25,488 paths, 115 volumes and 39,558 historical members. No volume downloaded.")
+
 def proofs():
     claims=obj(ROOT/"theory/propositions.json")
     lookup={r["id"]:r for r in claims}
@@ -316,6 +360,7 @@ def comparison(designs,choices):
 
 if __name__=="__main__":
     sources=integrity()
+    crosswalk(sources)
     proofs()
     legacy(sources)
     comparison(*context())

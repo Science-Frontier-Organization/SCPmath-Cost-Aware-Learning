@@ -1,35 +1,39 @@
 # SCPmath Cost-Aware Learning
 
-**Private research archive for independent audit** · Frozen evidence through 27 December 2026
+[中文导读](README.zh-CN.md) · [Executive summary](reports/EXECUTIVE_SUMMARY.md) · [Technical brief, PDF](reports/TECHNICAL_BRIEF.pdf) · [Experiment archive](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/tree/v1.0.0) · [Version 1.0.0](https://github.com/Science-Frontier-Organization/SCPmath-Cost-Aware-Learning/releases/tag/v1.0.0)
 
-Can buying part of an observation reduce the cost of learning to a specified standard? The answer depends on what is known before payment, which alternatives are available and how success is measured. This archive follows the question from scalar mean estimation through gradient sampling to held-out model quality.
+**When is it worth paying for the rest of an observation?** A cheap prefix can predict some of a full gradient. Occasionally buying the remainder and reweighting the residual can preserve the mean. Its value depends on the prediction error, the price of continuing and what a well-tuned alternative could buy.
 
-**The training studies did not establish a saving over the strongest eligible alternatives at matched quality.** At a fixed model state, some estimators reduced both error and measured CPU time against equally budgeted complete sampling. In the separate length study, none of 48 comparisons established positive savings. In 25 cases both sides met the pointwise requirement and joint correction cost more in measured training time and dense matrix operations. In 23 cases no joint point qualified on the observed grid.
+**The training studies did not establish a saving over the strongest eligible baselines at matched quality.** The clearest gains were local. At a fixed model state, two policies reduced measured CPU time by 2.24% and 5.96% against equally budgeted complete draws when the plan was reused. In the separate context study, **0 of 48** quality-constrained comparisons established a positive saving. These endpoints measure different things.
 
-[Start the audit](AUDIT_GUIDE.md) · [Research status](RESEARCH_STATUS.md) · [Claim register](theory/README.md) · [Reproducibility](reproducibility/README.md) · [Offline inventory](archive_manifest/README.md)
+## Three results for mathematical review
 
-![Recorded length experiment showing fixed-budget quality and matched-quality time](context_scaling/findings/overview.svg)
+| Question | Result under the specified assumptions |
+|---|---|
+| [When does a batch become large enough?](theory/finite-batch.md) | The first winning sizes in a frozen working model are 2, 5 and 4 under three noise and stop-grid choices. The complete-sampling opponent may choose its own batch size. |
+| [Can an efficiency ranking switch repeatedly?](theory/reversals.md) | Under a hard cap a compound-Poisson limit gives arbitrarily many sign changes across a family of finite budgets. |
+| [What is the price of information in a tree?](theory/local-minimax.md) | A proposed local minimax result connects paid reach constraints to excess prediction loss. Read the [§32 correction](proofs/ERRATUM-32.md) with the original argument. |
 
-## What can be checked here
+Start from the [Xiao–Huang manuscript](theory/Xiao_Huang_2026_Minimax_Mean_Estimation_Manuscript.pdf). Its scalar observation model changes when a learner can see lengths and buy prefixes. The [claim register](theory/README.md) separates inherited results, proposed proofs, computations and counterexamples. These arguments await independent review.
 
-| Question | Entry point | What determines the answer |
-|---|---|---|
-| How much follows from the original scalar result? | [Manuscript](theory/Xiao_Huang_2026_Minimax_Mean_Estimation_Manuscript.pdf) and [proof map](proofs/README.md) | Observation rights, caps, support and loss |
-| When can residual correction beat complete sampling? | [Two-stage derivation](context_scaling/THEORY.md) and [strong proposals](experiments/frontier/docs/03_强基线.md) | Residual second moment, remaining price and competitor class |
-| Can the ranking switch? | [Finite certificates](experiments/frontier/docs/38_严格性审查.md) and [counterexamples](counterexamples/README.md) | Batch size, stop grid, lattice effects and sign constraints |
-| What happened in training and calibration? | [Earlier studies](experiments/README.md), [main report](experiments/featurize/audits/final-20261226T210556184535Z/REPORT.md) and [separate length report](context_scaling/REPORT.md) | Paired holdouts, reference selection, thresholds and timing boundaries |
-| What might merit a paper? | [Overlap and priority review](literature/README.md) | Exact scope of earlier results and independent proof checks |
+## Why length alone is insufficient
 
-## Read-only check
+At the same nominal matrix-compute cap, joint correction reduced natural-text perplexity by 3.23% to 6.01% relative to batch one. Fixed truncation achieved lower perplexity than joint correction at every anchor length. In the controlled task, remote-key accuracy stayed near the 6.25% chance level. [Read the design and inference limits](LIMITATIONS.md).
 
-From a clean checkout, with CPython 3.11 or 3.12 and the standard library, run
+![Two panels compare natural-text perplexity at a common compute cap and measured time savings at a common quality tolerance.](context_scaling/findings/overview.svg)
+
+## Audit in five minutes
+
+Run the following command from a clean checkout using CPython 3.11 or 3.12. It needs only the standard library.
 
 ```sh
 python -B reproducibility/verify.py
 ```
 
-This checks the file inventory, claim references, archived certificate pairs and training receipts. It reconstructs the paired quality bands on the compute grid and all four cost comparisons from retained summaries. It does not train a model. [Full reconstruction](reproducibility/README.md) requires separately authorised local inputs. Raw text, weights, original run arrays and redundant logs are held offline. Historical instructions refer to their original complete layouts. Consult the [link register](archive_manifest/withheld_links.md) for restricted targets.
+It checks the file inventory, claim references, archived certificate pairs and task receipts. It reconstructs the paired quality bands and all 192 cost rows from retained summaries. No model training is required.
 
-## Scope and attribution
+- [Audit guide](AUDIT_GUIDE.md) and [research status](RESEARCH_STATUS.md) connect each claim to its evidence and strongest comparison.
+- [Reproduction steps](REPRODUCIBILITY.md) and [artifact map](ARTIFACTS.md) cover selective downloads, exact certificates and the separate length-study analysis.
+- [Counterexamples](counterexamples/README.md), [priority review](literature/README.md), [AI and attribution disclosure](reports/DISCLOSURE.md) and [change log](CHANGELOG.md) delimit the claims.
 
-The two 512-position studies have different models, data and protocols. Keep them separate. A cost–variance product, a measured device time and the cost of reaching a quality target answer different questions. No industrial training speed-up, priority award or independent certification is claimed. The Chinese research record is retained for cross-checking. The [disclosure](reports/DISCLOSURE.md) describes AI assistance, attribution and the limits of this archive. No redistribution licence is granted here.
+Cite the [archive](CITATION.cff) and the original manuscript separately. The [Apache-2.0 licence](LICENSE) covers project-owned contributions within the contributors’ rights. [Third-party terms and exclusions](THIRD_PARTY_NOTICES.md) apply. The Chinese reports and original frozen protocols remain part of the record.

@@ -1,5 +1,8 @@
 # Independent audit guide
 
+Start with the [claim-to-file routes](ARTIFACTS.md), [public reproduction steps](REPRODUCIBILITY.md) and [boundaries of inference](LIMITATIONS.md). Record both revisions. The historical local-only inventory predates the companion dataset. Use the [current dispositions](archive_manifest/assets.csv) to decide what is still excluded.
+
+
 The central question is whether stopping a paid observation early and correcting the residual improves on the best eligible use of complete observations. The comparison changes when root selection, stratification, free batch sizes, biased policies or zero-cost decisions are allowed.
 
 ## First reading
@@ -58,3 +61,7 @@ The archived procedure spends 0.04 on simultaneous bands and 0.01 on 32 interact
 - [Core files](reports/README.md), [machine-readable results](results/README.md), [figures](figures/README.md) and [analysis workflow](analysis/README.md).
 - [Source lineage](archive_manifest/provenance.csv), [offline holdings](archive_manifest/local_only.csv), [integrity checks](archive_manifest/reconciliation.json), [historical diagnostics](experiments/cloud_migration/local_audit/diagnostic_tracebacks.csv) and [delivery history](context_scaling/analysis/receipt_audit.json).
 - For each issue, record commit, claim ID or table key, original row, assumptions, expected result, independent derivation or script, observed discrepancy, severity and which conclusions change. Distinguish a proof gap, a reproducibility gap, a statistical objection and a priority collision. Avoid changing archived evidence during review.
+
+## Correction for §32 and audit priority
+
+Read the [centring erratum](proofs/ERRATUM-32.md) alongside P42–43 and §38 V. A zero-count fallback need not be conditionally centred. The repair compares it with an auxiliary estimator on an event of exponentially small probability under the stated fixed-interior assumptions. The original section, claim numbering and grades remain available unchanged in substance. Section 32 refers to the document, not claim P32. See the separate reviews of [critical batches](theory/finite-batch.md), [hard budgets](theory/reversals.md) and [sequential prediction](theory/local-minimax.md).

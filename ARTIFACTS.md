@@ -1,0 +1,43 @@
+# From a claim to the recorded observation
+
+[Companion dataset v1.0.0](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/tree/v1.0.0) · [Revision lock](archive_manifest/dataset.json) · [Reconstruction commands](REPRODUCIBILITY.md) · [Release checks](reports/VALIDATION.md)
+
+The Git repository contains the mathematical record, protocols, analysis software, machine-readable summaries, figures and lightweight checks. The dataset supplies **18,166 distinct payloads** in **115 ZIP volumes**, 16,901,105,176 bytes compressed. Results from the main 512 experiment and the separate length study must remain distinct.
+
+## Evidence routes
+
+Start at the relevant row. Follow the source path or job ID in [assets.csv](archive_manifest/assets.csv), then match `canonical_source` to `source` in [members.csv](archive_manifest/members.csv). The [volume table](archive_manifest/volumes.csv) supplies the download path and SHA-256. For example, `frontier/tmp/blocks/train_lengths.npy` resolves to `artifacts/certificates/catalogue-001.zip`. Use the Git copy for rows marked `git`. The same four CSV indices are available under `artifacts/manifests` in the dataset.
+
+| Definition and assumptions | Protocol and implementation | Evidence to inspect | Analysis and conclusion |
+|---|---|---|---|
+| [Original manuscript](theory/Xiao_Huang_2026_Minimax_Mean_Estimation_Manuscript.pdf) and [observation rights](experiments/方法与证明.md) | [Evaluation sources](experiments/复现.md), [preparation](experiments/prepare.py) and [replay](experiments/replay.py) | Obtain the two original inputs separately. Check [hard-budget table](experiments/results/hard_budget.csv). | [Legacy results](experiments/README.md) |
+| [Gradient mapping](experiments/gradient_test/梯度推导.md) | [Protocol](experiments/gradient_test/DESIGN.md), [student code](experiments/gradient_test/experiment.py), [distillation](experiments/gradient_test/multifidelity/train.py) | `legacy`, `checkpoints`, `distillation` and [locked choices](experiments/gradient_test/multifidelity/results/frozen.json) | [By-seed outcomes](experiments/gradient_test/multifidelity/results/by_seed.csv), [strong comparisons](experiments/gradient_test/multifidelity/results/strong_pairs.csv) and [interpretation](RESEARCH_STATUS.md) |
+| [Finite batches](theory/finite-batch.md) | [Catalogue](experiments/frontier/corpus.py), [interval argument](experiments/frontier/docs/24_有理数证书.md), [checkers](experiments/frontier/docs/38_严格性审查.md) | `certificates`, [witness hierarchy](experiments/frontier/results/causal/effects/balance/relaxed/global/proof/) and [23 checks](experiments/frontier/audit/second-verification/match.json) | [Resolution effect](experiments/frontier/docs/26_停点分辨率的反转.md) and [non-negative repair](experiments/frontier/docs/28_非负权重的临界批量与修补.md) |
+| [Hard-budget switches](theory/reversals.md) | [Rare-event setup](experiments/frontier/docs/07_稀少截断与多次反转.md), [renewal code](experiments/frontier/renewal.py) and [enclosures](experiments/frontier/rare.py) | [Finite checks](experiments/frontier/results/rare_enclosures.csv), [compound law](experiments/frontier/results/renewal/compound.csv) | [Proof and boundaries](proofs/README.md). Finite checks are insufficient for the general limit. |
+| [Sequential prediction](theory/local-minimax.md) | [§32](experiments/frontier/docs/32_从付费观测到预测损失的局部极小极大界.md), [tree code](experiments/frontier/task_tree.py) | `frontier` and [numerical checks](experiments/frontier/results/quality/verified.json) | [Erratum E32](proofs/ERRATUM-32.md) and [prior art](literature/README.md) |
+| [Sampling competitors](experiments/frontier/docs/03_强基线.md), [optimisation counterexamples](counterexamples/README.md) | [Causal protocol](experiments/frontier/audit/causal_protocol.csv), [training](experiments/frontier/causal_train.py), [catalogue timing](experiments/frontier/catalog_times.py) | `gradients`, `frontier`, `timing`, [local jobs](experiments/cloud_migration/completed_tasks.json) and [returned jobs](experiments/featurize/audits/final-20261226T210556184535Z/gpu_fits.csv) | [Catalogues](experiments/featurize/audits/final-20261226T210556184535Z/catalog.csv), [all-pool comparisons](experiments/featurize/audits/final-20261226T210556184535Z/all_pools_net.csv) and [main report](experiments/featurize/audits/final-20261226T210556184535Z/REPORT.md) |
+| [Calibration scope](RESEARCH_STATUS.md) | [Lock](experiments/frontier/results/calibration/lock.json), [trial](experiments/frontier/cal_trial.py), [timing](experiments/frontier/cal_time.py) | `frontier` and `timing`, [verification](experiments/frontier/results/calibration/verification-confirm.csv) | [Net frontier](experiments/featurize/audits/final-20261226T210556184535Z/cal_net.csv) and [timings](experiments/featurize/audits/final-20261226T210556184535Z/cal_time.csv) |
+| [Length criterion](context_scaling/THEORY.md) | [Protocol](context_scaling/PROTOCOL.md), [scheduling](context_scaling/SCHEDULING.md), [implementation](context_scaling/driver.py) | `context_scaling`, [freeze](context_scaling/frozen.json), [seal](context_scaling/results/sealed.json), [receipts](context_scaling/analysis/receipt_audit.json) | [Analysis](context_scaling/evidence.py), [seeds](context_scaling/findings/seeds.csv), [savings](context_scaling/findings/savings.csv), [checks](context_scaling/findings/checks.json) and [report](context_scaling/REPORT.md) |
+
+## Volumes and custody
+
+| Group | Volumes | Compressed bytes | Contents |
+|---|---:|---:|---|
+| certificates | 1 | 147,409 | Length and split arrays. The actual proof witnesses and checkers are in Git. |
+| legacy | 1 | 616,111 | Early CPU probes and intermediate results |
+| distillation | 1 | 11,691,522 | Multi-fidelity run arrays |
+| checkpoints | 2 | 400,270,665 | Archived student states and associated arrays |
+| frontier | 48 | 6,309,208,838 | Synthetic, calibration, prediction, main study fits, resampling and receipts |
+| gradients | 38 | 8,878,072,642 | Gradient probes, catalogue, AdamW diagnostics and cache parts |
+| timing | 4 | 20,284,271 | CPU timings, logs, intermediate delivery records and nested snapshots |
+| context_scaling | 20 | 1,280,813,718 | Six lengths, two panels, separate development, test, gradient and interim records |
+
+The 18,193 member rows include 28 parts of one 7,507,642,368-byte float32 cache. Reassemble by byte offset and verify the entire digest. All other members are whole files. A group is a storage unit. Scientific classifications and comparison families come from the protocols.
+
+### Interpreting the register
+
+- The 25,373 physical paths total 52,339,575,822 bytes, including overlapping ZIPs and mirrors. The 617,980-byte supplied manuscript is counted separately. The 114 additional `nested` rows describe distinct historical members and package indices already inside those bytes. Names under `outer/` are virtual. [Container mapping](archive_manifest/container_members.csv) records the original ZIP and path for 39,558 members. Seven package-cache records have no research role.
+- `git` covers 1,851 physical paths. `hub` covers 18,053 and `hub-alias` another 5,282. A further 113 nested payloads are in the volumes. These are storage counts. The same job may have a result, a receipt and several mirrored paths.
+- `adapted` marks 64 physical paths represented by portable copies, including repeated mirrors. Original digests remain recorded alongside [published digests and transformations](archive_manifest/provenance.csv). `upstream` marks 56 paths for external data, token blocks, per-item replay inputs and literature materials. `local` marks 16 obsolete or environment-specific utilities and one nested runtime note. `container` marks 47 overlapping mixed bundles and their checksum sidecars. `fragment` marks four incomplete bootstrap transfers from earlier snapshots. Use the corresponding complete files beneath `featurize/returns/r1/record/new/frontier/results/`.
+- `experiment_id` preserves task IDs or relative run stems where available. A `collection/` key identifies shared material without an individual experimental ID. `github_source` gives the stage entry point at `code_commit`, the archived source snapshot. It does not claim that a post-study archive commit was the original runtime revision. Frozen code hashes, seeds and environment records take precedence.
+- The [original Git-only register](archive_manifest/local_only.csv) predates this delivery. Use current dispositions to assess recoverability. The [handling notes](archive_manifest/README.md) describe original sealed records and the [historical link map](archive_manifest/withheld_links.md) resolves references to omitted Git payloads.

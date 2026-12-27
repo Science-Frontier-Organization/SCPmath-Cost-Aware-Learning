@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "frontier\adam_summary.py", line 105, in <module>
+    if __name__=='__main__':analyze()
+                            ^^^^^^^^^
+  File "frontier\adam_summary.py", line 31, in analyze
+    pred=lookup[f,'zero' if m=='raw' else m]/n if m in ('raw','momentum') else affine[f,m,n]
+                                                                               ~~~~~~^^^^^^^
+KeyError: ('length05', 'positive', 10)
+2 raw effects_full_512 raw raw [10.258  6.718 13.798]
+2 momentum effects_full_512 raw raw [ 9.889  6.313 13.465]
+2 positive effects_full_512 raw raw [-11.597 -15.727  -7.467]
+2 signed effects_full_512 raw raw [-12.043 -16.908  -7.178]
+4 raw effects_full_512 raw raw [6.732 4.136 9.328]
+4 momentum effects_full_512 raw raw [6.471 3.851 9.092]
+4 positive effects_full_512 raw raw [-1.747 -4.251  0.756]
+4 signed effects_full_512 raw raw [-2.59  -5.351  0.172]
+8 raw effects_full_512 raw raw [4.529 2.842 6.216]
+8 momentum effects_full_512 raw raw [4.353 2.654 6.053]
+8 positive effects_full_512 raw raw [ 1.233 -0.33   2.796]
+8 signed effects_full_512 raw raw [ 0.56  -1.138  2.258]
+16 raw effects_full_512 raw raw [3.394 2.355 4.434]
+16 momentum effects_full_512 raw raw [3.272 2.226 4.318]
+16 positive effects_full_512 raw raw [1.891 0.931 2.85 ]
+16 signed effects_full_512 raw raw [1.532 0.531 2.533]
+{'seed': 911207, 'pairs': 896, 'contrasts': 1792, 'B': 6000, 'n': 2048, 'critical': np.float64(3.5500203335842277), 'supervisor_seconds': 1105.1333018000005, 'max_grad_z': np.float64(2.6961227370226024), 'max_n1_z': np.float64(0.7686160093542583), 'max_rel_work': np.float64(0.012466222570142627), 'exact_replay': '513ab6b56316f9b263f07e7fa0924fd86e10c57bef9ca09b1e104366562e0af8', 'protocol': '7a883a4a52bbbad98a68ff0c97f41c302732c8d9063bb55cac3d6f88044e3cd3'}

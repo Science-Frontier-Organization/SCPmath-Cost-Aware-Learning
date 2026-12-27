@@ -6,4 +6,4 @@ For the subsequent research, the researcher supplied the manuscript, research qu
 
 Historical statements about plans, hardware, candidate conclusions and debugging are retained in their original context. The original evidence takes precedence over navigational summaries. The scope corrections in §38 control broader formulations. Further assessment should document reviewers' own derivations, code, disclosures and disagreements separately.
 
-Access is restricted. The archive adds no open-source licence, external data release or institutional endorsement. Rights and redistribution terms of the manuscript and each third-party input must be assessed separately before any wider sharing.
+For v1.0.0, AI assistance also covered the §32 erratum, English summaries, file classification, safety checks, archiving and release preparation. These checks share project assumptions. See the [licence boundaries](../THIRD_PARTY_NOTICES.md) for project contributions, the original manuscript and external inputs.

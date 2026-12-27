@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "frontier\net_check.py", line 47, in <module>
+    run(4);run(12)
+    ^^^^^^
+  File "frontier\net_check.py", line 32, in run
+    prices,net=q.envelope(info,h,C)
+               ^^^^^^^^^^^^^^^^^^^^
+  File "frontier\net_evidence.py", line 210, in envelope
+    if low is not None and mid is not None:assert low<=mid+1.e-9
+                                                  ^^^^^^^^^^^^^^
+AssertionError
+4 15 12 {'global95': np.float64(3.2709467065329134), 'global975': np.float64(3.486016426991124), 'primary95': np.float64(2.5743734791091275), 'total_pairs': 21} 120 120 24 56 {'work': {'critical': np.float64(3.3510567292373623), 'level': 0.9875, 'comparisons': 28, 'B': 6000}, 'clock': {'critical': np.float64(2.9534882547430565), 'level': 0.9875, 'comparisons': 28, 'B': 256}}
+12 15 12 {'global95': np.float64(3.2709467065329134), 'global975': np.float64(3.486016426991124), 'primary95': np.float64(2.5743734791091275), 'total_pairs': 21} 120 120 24 56 {'work': {'critical': np.float64(3.3510567292373623), 'level': 0.9875, 'comparisons': 28, 'B': 6000}, 'clock': {'critical': np.float64(3.419922684575752), 'level': 0.9875, 'comparisons': 28, 'B': 6000}}
+4 20 12 {'global95': np.float64(3.2709467065329134), 'global975': np.float64(3.486016426991124), 'primary95': np.float64(2.5743734791091275), 'total_pairs': 21} 120 120 24 56 {'work': {'critical': np.float64(3.3510567292373623), 'level': 0.9875, 'comparisons': 28, 'B': 6000}, 'clock': {'critical': np.float64(2.9534882547430565), 'level': 0.9875, 'comparisons': 28, 'B': 256}}
+12 20 12 {'global95': np.float64(3.2709467065329134), 'global975': np.float64(3.486016426991124), 'primary95': np.float64(2.5743734791091275), 'total_pairs': 21} 120 120 24 56 {'work': {'critical': np.float64(3.3510567292373623), 'level': 0.9875, 'comparisons': 28, 'B': 6000}, 'clock': {'critical': np.float64(3.419922684575752), 'level': 0.9875, 'comparisons': 28, 'B': 6000}}

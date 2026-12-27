@@ -25,7 +25,7 @@
 
 当前能回答的是估计误差与开销的条件。对既有长度目录和二阶模型，双方固定四条时截断至少改善 2.18%。完整方案可以自由选择批量时，截断四条及以下至少差 0.00811%，五条已有至少改善 0.45717% 的可行解。详见[有限预算证书与假设](../../../frontier/docs/38_严格性审查.md)和[成文价值及文献归属](../../../frontier/docs/39_独立成文与优先权.md)。
 
-已有 64 位置独立训练在 4,096 块预算下，自动残差相对直接缩批的五项最大相对退化点估计为 8.99%，相对开发选出的独立单块基线为 26.80%。均超过 5%。置信度校准的初始梯度均方误差低 6.58%、训练超额负对数似然低 4.42%，还不能证明留出集质量不劣。详见[既有训练对比](../../../cloud_migration/local_audit/lm_fixed4096.csv)及[校准确认](../../../cloud_migration/project/frontier/results/calibration/verification-confirm.csv)。
+已有 64 位置独立训练在 4,096 块预算下，自动残差相对直接缩批的五项最大相对退化点估计为 8.99%，相对开发选出的独立单块基线为 26.80%。均超过 5%。置信度校准的初始梯度均方误差低 6.58%、训练超额负对数似然低 4.42%，还不能证明留出集质量不劣。详见[既有训练对比](../../../cloud_migration/local_audit/lm_fixed4096.csv)及[校准确认](../../../frontier/results/calibration/verification-confirm.csv)。
 
 最终需依照原方案比较相同预算的质量、首次满足质量门槛的总成本、长文和困难样本结果，以配对置信上界和多重比较校正分别判断 0%、1%、3%、5% 的非劣效。没有发现显著退化不足以证明非劣。暂不能给出同质量下的端到端算力节省率。
 
@@ -58,4 +58,4 @@
 
 按短测训练与评分吞吐量，后续并行训练和评估约 1.64 小时。沿用原有 10%–30% 额外开销和其他任务 3–7.5 小时的粗估，合计约 4.8–9.6 小时，按同一费率为 8.97–18.00 元。串行项尚未在本机型完整实测，这不是报价或耗时保证。未自动续费。
 
-[核验摘要](verification.json) · [剩余工作](remaining.json) · [逐次硬件和开销记录](gpu_fits.csv) · [原始数据](../../returns/r1/record/new/frontier/) · [一致性明细](../../returns/r1/record/check1/parity.json) · [并发短测](../../returns/r1/record/check1/picked.json) · [资源曲线数据](../../returns/r1/record/resources.jsonl) · [收发台账](../../returns/r1/mirror.jsonl)
+[核验摘要](verification.json) · [剩余工作](remaining.json) · [逐次硬件和开销记录](gpu_fits.csv) · [原始数据](../../returns/r1/record/new/frontier/) · [一致性明细](../../returns/r1/record/check1/parity.json) · [并发短测](../../returns/r1/record/check1/picked.json) · [资源曲线数据](../../../../archive_manifest/withheld_links.md) · [收发台账](../../../../archive_manifest/withheld_links.md)

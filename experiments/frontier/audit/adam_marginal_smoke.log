@@ -1,0 +1,4 @@
+frontier\adam_marginal.py:55: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at <build>/Context.cpp:960.)
+  return torch.sparse_coo_tensor(raw,values,(n,int(count))).coalesce()
+tested 40 480 worst 6.1918723e-07 total 4.440892098500626e-16 marginal 9.424494388024505e-12
+tested 40 480 worst 6.1918723e-07 total 4.440892098500626e-16 marginal 9.424494388024505e-12

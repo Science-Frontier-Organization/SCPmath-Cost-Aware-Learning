@@ -2078,3 +2078,7 @@ Glynn–Heidelberger, Glynn–Whitt, Liu–Wang and HeteRSGD on stopped averages
 
 **Paper assessment**  
 Lead candidate if the rare-event limit and alternating examples survive audit.
+
+## Correction for §32 and audit priority
+
+Read the [centring erratum](../proofs/ERRATUM-32.md) alongside P42–43 and §38 V. A zero-count fallback need not be conditionally centred. The repair compares it with an auxiliary estimator on an event of exponentially small probability under the stated fixed-interior assumptions. The original section, claim numbering and grades remain available unchanged in substance. Section 32 refers to the document, not claim P32. See the separate reviews of [critical batches](../theory/finite-batch.md), [hard budgets](../theory/reversals.md) and [sequential prediction](../theory/local-minimax.md).

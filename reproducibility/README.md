@@ -1,6 +1,6 @@
 # Reproducibility and custody
 
-## Level 1 · Private Git checkout only
+## Level 1 · Git checkout only
 
 Use a fresh checkout, with CPython 3.11 or 3.12, assertions enabled. The archive check uses the standard library. No package installation, remote account, network access, GPU or external data is required.
 
@@ -9,6 +9,10 @@ python -B reproducibility/verify.py
 ```
 
 The check covers all payload digests, Python syntax, register references, manuscript and source locks, the catalogue histogram, five historical certificate families, prior and later task identifiers, paired seeds and the length-study selection chain. It reconstructs the compute-grid paired t bands from [seed summaries](../context_scaling/findings/seeds.csv), the 192 cost rows and Holm adjustment of 32 supplied p-values. It uses independent arithmetic for the Student threshold. The archive does not let this check remeasure time, inspect the omitted texts or reconstruct an unobserved point between grid values.
+
+## Public artifact reconstruction
+
+Start with the [versioned public workflow](../REPRODUCIBILITY.md) for the companion dataset. The following alternative is for custodians who also have the original unfiltered directories.
 
 ## Level 2 · Authorised offline source
 

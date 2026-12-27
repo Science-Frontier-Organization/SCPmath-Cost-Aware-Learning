@@ -1,0 +1,16 @@
+guard 9 5.54
+guard 19 10.36
+Traceback (most recent call last):
+  File "frontier\binary_guard_report.py", line 136, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "frontier\binary_guard_report.py", line 114, in main
+    mu,v,H,r,a=replay(i,doc)
+               ^^^^^^^^^^^^^
+  File "frontier\binary_guard_report.py", line 47, in replay
+    out=head(t,q[:,j],m[:,j],pick[j],True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "frontier\binary_integrate.py", line 26, in head
+    assert prob.min()>1.e-7 and prob.max()<1.-1.e-7
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

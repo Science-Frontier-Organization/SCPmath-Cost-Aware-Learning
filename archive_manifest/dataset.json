@@ -1,0 +1,10 @@
+{
+  "repository": "https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts",
+  "tag": "v1.0.0",
+  "manifests": {
+    "assets.csv": "a404f2769a609ab26a2540d78a4bfdb14da2099e9fd67af788d9d3013b3b9d06",
+    "members.csv": "7d28ab4e60b032d21cfecda83e766e22846057720d1d3ef8a79206f1ca575292",
+    "container_members.csv": "fbae623993dfcb5a2b562e43ecf72688035601548c1bf7ed3dbfcc6e6dfddce0",
+    "volumes.csv": "131de8d617395c45bbab4e7c55d4061a0d2094f4bfecb79daececef9195576e3"
+  }
+}

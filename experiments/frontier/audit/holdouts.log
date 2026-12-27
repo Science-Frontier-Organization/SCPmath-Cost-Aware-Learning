@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "frontier\holdouts_extract.py", line 7, in <module>
+    import probe,storygram
+  File "gradient_test\probe.py", line 7, in <module>
+    from experiment import P,L,CUT,rollout,token_loss,BASE,counts
+  File "gradient_test\experiment.py", line 24, in <module>
+    torch.set_num_interop_threads(1)
+RuntimeError: Error: cannot set number of interop threads after parallel work has started or set_num_interop_threads called
+causal gradients 0 0 0.78
+causal gradients 0 100 24.81
+causal gradients 0 200 51.72
+causal gradients 0 300 77.28
+causal gradients 0 400 102.99
+causal gradients 0 500 128.57
+causal gradients 0 600 157.44
+causal gradients 0 700 182.92
+causal gradients done 0 774 2.458572790886177e-06 1.9289891906026924e-10 217.86
+causal gradients 4096 0 0.81
+causal gradients 4096 100 27.64
+causal gradients 4096 200 62.48
+causal gradients 4096 300 99.59
+causal gradients 4096 400 137.11
+causal gradients 4096 500 173.86
+causal gradients 4096 600 210.67
+causal gradients 4096 700 242.65
+causal gradients done 4096 774 1.2234909774795998e-06 1.504800062335221e-09 285.4
+snap 0 s 80.433 relative error 2.1036240127614292e-07 var [8.50535410e+01 5.95963309e-01 1.31492494e+00 4.92821168e-03]
+0 1.0914192575912054e-07 [3.30384697e-09 4.04785538e-10 3.08110248e-09 8.34501468e-10]
+snap 4096 s 79.087 relative error 2.2524714893279452e-07 var [9.19722744e+00 6.66747846e-02 6.34845001e-02 4.01897721e-03]
+4096 1.0768024941070355e-07 [1.56358260e-09 4.18861723e-10 7.14738491e-10 4.06318468e-09]

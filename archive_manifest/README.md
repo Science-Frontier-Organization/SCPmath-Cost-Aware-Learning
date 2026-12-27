@@ -1,6 +1,6 @@
 # Evidence custody and recovery
 
-The archive contains selected code, protocols, original Chinese analyses, figures, numerical tables and structured receipts. It does not contain the source corpora, third-party model files, weights, paid observation arrays, complete per-run raw records or redundant transfer logs. No external data repository or public release is implied.
+The archive contains selected code, protocols, original Chinese analyses, figures, numerical tables and structured receipts. It does not contain the source corpora, third-party model files, weights, paid observation arrays, complete per-run raw records or redundant transfer logs. This paragraph describes Git alone. For the public companion volumes and current availability, use [the dual archive](../ARTIFACTS.md). The original local-only list records custody when the Git archive was first assembled.
 
 ## What each file means
 
@@ -37,6 +37,8 @@ Use the corresponding full SHA-256 values in [large_files.csv](large_files.csv).
 
 ## Copy policy
 
-Fifteen copied files differ from their originals. Three protocol CSVs use relative paths, five diagnostic logs omit the machine prefix, three migration documents resolve repeated snapshot links, the preservation utility locates the supplied paper relative to the checkout, one runtime note abbreviates the home directory, one historical launcher replaces its private home check with an explicit opt-in and a compatibility record omits the storage mount table. No model, selection or evaluation rule was edited. The original protocol CSV digests remain the authoritative inputs for the signed-off historical locks. The verifier checks those references against the source inventory, and then checks the listed content against the tracked copies.
+At the initial Git revision, fifteen copied files differed from their originals. Three protocol CSVs use relative paths, five diagnostic logs omit the machine prefix, three migration documents resolve repeated snapshot links, the preservation utility locates the supplied paper relative to the checkout, one runtime note abbreviates the home directory, one historical launcher replaces its private home check with an explicit opt-in and a compatibility record omits the storage mount table. No model, selection or evaluation rule was edited. The original protocol CSV digests remain the authoritative inputs for the signed-off historical locks. The verifier checks those references against the source inventory, and then checks the listed content against the tracked copies.
 
 The 1,453 and 3,984 individual receipts were collected into [two JSON Lines files](../results/README.md). Original receipt byte hashes are retained. The archive has no live connection settings or raw transport credentials. Keep private reconstructions separate from tracked copies. An additional release would require a new rights, privacy and completeness review.
+
+The public revision adds twelve path-redacted diagnostics and resolves historical links in thirteen reports. The per-file handling field in [provenance.csv](provenance.csv) records these differences. Machine paths, overwritten snapshots and outside inputs cannot be reconstructed from the public copy alone.

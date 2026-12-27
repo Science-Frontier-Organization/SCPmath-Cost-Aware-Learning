@@ -1,0 +1,71 @@
+Traceback (most recent call last):
+  File "frontier\binary_guard.py", line 154, in <module>
+    {'test':test,'develop':develop,'confirm':confirm}[sys.argv[1]]()
+  File "frontier\binary_guard.py", line 107, in test
+    assert np.array_equal(a[:,9],q[:,j]) and np.array_equal(b[:,9],m[:,j])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+defence test 2686500 280
+dev 39
+dev 79
+dev 119
+dev 159
+dev 199
+dev 239
+dev 279
+confirm 4 2.08
+confirm 9 4.03
+confirm 14 5.97
+confirm 19 7.85
+confirm 24 9.75
+confirm 29 11.75
+confirm 34 13.76
+confirm 39 15.84
+confirm 44 17.95
+confirm 49 20.05
+confirm 54 22.0
+confirm 59 23.99
+confirm 64 25.94
+confirm 69 27.83
+confirm 74 29.73
+confirm 79 31.65
+confirm 84 33.65
+confirm 89 35.6
+confirm 94 37.55
+confirm 99 39.52
+confirm 104 41.44
+confirm 109 43.5
+confirm 114 45.57
+confirm 119 47.68
+confirm 124 49.7
+confirm 129 51.75
+confirm 134 53.77
+confirm 139 55.8
+confirm 144 57.75
+confirm 149 59.68
+confirm 154 61.59
+confirm 159 63.56
+confirm 164 65.55
+confirm 169 67.49
+confirm 174 69.45
+confirm 179 71.52
+confirm 184 73.59
+confirm 189 75.69
+confirm 194 77.76
+confirm 199 80.06
+confirm 204 82.24
+confirm 209 84.2
+confirm 214 86.13
+confirm 219 88.21
+confirm 224 90.2
+confirm 229 92.18
+confirm 234 94.16
+confirm 239 96.16
+confirm 244 98.13
+confirm 249 100.12
+confirm 254 102.07
+confirm 259 104.05
+confirm 264 106.04
+confirm 269 108.04
+confirm 274 110.13
+confirm 279 112.15

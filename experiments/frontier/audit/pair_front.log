@@ -1,0 +1,32 @@
+causal direction 4 product, MSE, inverse [-1.098  3.959  3.235]
+causal direction 8 product, MSE, inverse [3.657 4.67  4.725]
+causal direction 16 product, MSE, inverse [5.577 5.914 5.829]
+causal identity 4 product, MSE, inverse [-4.835 -2.456 -1.987]
+causal identity 8 product, MSE, inverse [1.474 2.17  2.048]
+causal identity 16 product, MSE, inverse [3.998 4.077 4.118]
+initial direction 4 product, MSE, inverse [-17.249 -11.33  -10.562]
+initial direction 8 product, MSE, inverse [-11.335 -10.275 -10.168]
+initial direction 16 product, MSE, inverse [-9.577 -9.065 -8.863]
+initial identity 4 product, MSE, inverse [-4.826 -0.193 -0.169]
+initial identity 8 product, MSE, inverse [0.657 1.603 1.64 ]
+initial identity 16 product, MSE, inverse [2.409 2.843 2.905]
+Traceback (most recent call last):
+  File "frontier\pair_front.py", line 143, in <module>
+    if __name__=='__main__':report()
+                            ^^^^^^^^
+  File "frontier\pair_front.py", line 137, in report
+    error=max(error,abs(v['gain_same_n']-prev[key]))
+                                         ~~~~^^^^^
+KeyError: ('causal', 'adam_diag', 'effects_512', 'zero', 2)
+causal direction 4 product, MSE, inverse [-1.098  3.959  3.235]
+causal direction 8 product, MSE, inverse [3.657 4.67  4.725]
+causal direction 16 product, MSE, inverse [5.577 5.914 5.829]
+causal identity 4 product, MSE, inverse [-4.835 -2.456 -1.987]
+causal identity 8 product, MSE, inverse [1.474 2.17  2.048]
+causal identity 16 product, MSE, inverse [3.998 4.077 4.118]
+initial direction 4 product, MSE, inverse [-17.249 -11.33  -10.562]
+initial direction 8 product, MSE, inverse [-11.335 -10.275 -10.168]
+initial direction 16 product, MSE, inverse [-9.577 -9.065 -8.863]
+initial identity 4 product, MSE, inverse [-4.826 -0.193 -0.169]
+initial identity 8 product, MSE, inverse [0.657 1.603 1.64 ]
+initial identity 16 product, MSE, inverse [2.409 2.843 2.905]

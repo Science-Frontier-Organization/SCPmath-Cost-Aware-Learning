@@ -1,0 +1,41 @@
+{'seed': 643992, 'tuples': 154800, 'trials': 300, 'maxerr': 8.28503932126523e-15} [(49, 1852, 8), (49, 1852, 8), (65, 1852, 8), (65, 1852, 8), (65, 1852, 8), (65, 1852, 8)]
+causal 200 s 52.1 5.88418203051333e-15
+causal 400 s 106.78 1.0658141036401503e-14
+causal 600 s 161.51 1.0658141036401503e-14
+causal 800 s 215.05 1.1879386363489175e-14
+causal 1000 s 269.13 3.8191672047105385e-14
+causal 1200 s 326.49 3.8191672047105385e-14
+causal 1400 s 379.85 3.8191672047105385e-14
+causal 1600 s 433.29 3.8191672047105385e-14
+causal 1800 s 490.88 3.8191672047105385e-14
+saved frontier\results\causal\effects\balance\real_gradient\causal.npz
+initial 200 s 61.8 2.398081733190338e-13
+initial 400 s 126.81 2.398081733190338e-13
+initial 600 s 194.19 2.398081733190338e-13
+initial 800 s 254.09 2.398081733190338e-13
+initial 1000 s 317.31 2.398081733190338e-13
+initial 1200 s 385.3 2.398081733190338e-13
+initial 1400 s 451.9 2.398081733190338e-13
+initial 1600 s 515.99 2.398081733190338e-13
+initial 1800 s 584.48 2.398081733190338e-13
+saved frontier\results\causal\effects\balance\real_gradient\initial.npz
+causal identity 2 effects_full_512_zero [-20.821 -26.917]
+causal identity 4 effects_full_512_zero [-2.413 -4.835]
+causal identity 8 effects_full_512_zero [3.024 1.474]
+causal identity 16 effects_full_512_zero [4.674 3.998]
+causal identity 64 effects_full_512_zero [5.791 5.681]
+causal direction 2 length05_positive [-17.225 -17.225]
+causal direction 4 length05_positive [-1.098 -1.098]
+causal direction 8 length05_positive [3.657 3.657]
+causal direction 16 length05_signed [5.578 5.577]
+causal direction 64 effects_full_512_signed [6.715 6.597]
+initial identity 2 length05_momentum [-23.407 -25.196]
+initial identity 4 length05_positive [-4.826 -4.826]
+initial identity 8 length05_positive [0.657 0.657]
+initial identity 16 effects_full_512_positive [2.409 2.409]
+initial identity 64 effects_full_512_positive [3.549 3.549]
+initial direction 2 length05_positive [-37.398 -37.398]
+initial direction 4 length05_positive [-17.249 -17.249]
+initial direction 8 effects_full_512_signed [-11.326 -11.335]
+initial direction 16 effects_full_512_signed [-9.515 -9.577]
+initial direction 64 effects_full_512_signed [-8.291 -8.387]

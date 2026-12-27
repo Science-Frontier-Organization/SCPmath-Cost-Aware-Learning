@@ -1,5 +1,8 @@
 # Reports in reading order
 
+[Executive summary](EXECUTIVE_SUMMARY.md) · [Three-page technical brief](TECHNICAL_BRIEF.pdf) · [Validation record](VALIDATION.md) · [Disclosure](DISCLOSURE.md)
+
+
 | Evidence | Original Chinese documents | Status |
 |---|---|---|
 | Evaluation logs and costs | [Replay](../experiments/README.md) · [Derivations](../experiments/方法与证明.md) · [Sources](../experiments/复现.md) | Earlier offline estimation and exact voting rules. Distinct objectives. |

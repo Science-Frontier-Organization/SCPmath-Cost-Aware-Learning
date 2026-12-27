@@ -16,7 +16,7 @@ $$
 
 枚举单条均匀完整提议时，梯度均值相对误差约 $2.81\times10^{-8}$。真实 AdamW 方向 MSE 为 4,841.08，其中方差 4,500.69，偏差平方 340.39，占 7.03%。$g^\top E A(z)$ 为 $g^\top A(g)$ 的 96.26%。梯度无偏并不要求这两个投影相等。
 
-**一个具体反例。** 零基编号 86 的段在目标中的概率为 0.06510%。它贡献了原始梯度中心平方误差的 0.05002%，用历史二阶矩做冻结线性缩放时占相关二阶矩的 91.17%，用实际 AdamW 方向误差却只占 0.05542%。在真实一步里贡献最大的段是 746，也只有 0.14847%。对角探针与更新的分母不同，真实分母会因当前坐标的大梯度增大。没有移除异常段。三个指标的分母各自单独计算。[完整枚举](../results/causal/effects/adam/exact.csv) · [每个可能结果](../results/causal/effects/adam/outcomes.npz)
+**一个具体反例。** 零基编号 86 的段在目标中的概率为 0.06510%。它贡献了原始梯度中心平方误差的 0.05002%，用历史二阶矩做冻结线性缩放时占相关二阶矩的 91.17%，用实际 AdamW 方向误差却只占 0.05542%。在真实一步里贡献最大的段是 746，也只有 0.14847%。对角探针与更新的分母不同，真实分母会因当前坐标的大梯度增大。没有移除异常段。三个指标的分母各自单独计算。[完整枚举](../results/causal/effects/adam/exact.csv) · [每个可能结果](../../../archive_manifest/withheld_links.md)
 
 ## 2　原定比较与扩大后的对手
 
@@ -64,6 +64,6 @@ $$
 ## 4　重放与审计限制
 
 - [初始状态与枚举](../adam_exact.py) · [首批抽样](../adam_batch.py) · [首批汇总](../adam_summary.py) · [边际校准重放](../adam_marginal.py) · [同时带与下凸包](../adam_envelope.py)
-- [首批抽签原件](../results/causal/effects/adam/batch/draws.npz) · [新增 40 项的系数与费用](../results/causal/effects/adam/marginal/draws.npz) · [8,008 个逐项比值](../results/causal/effects/adam/marginal/ratios.csv) · [全参数误差和重抽最大值](../results/causal/effects/adam/marginal/summary.npz)
+- [首批抽签原件](../../../archive_manifest/withheld_links.md) · [新增 40 项的系数与费用](../../../archive_manifest/withheld_links.md) · [8,008 个逐项比值](../results/causal/effects/adam/marginal/ratios.csv) · [全参数误差和重抽最大值](../../../archive_manifest/withheld_links.md)
 - 估计平方偏差时，先由重复平均向量算与真值的平方差 $b$，按 $(Nb-\widehat R)/(N-1)$ 扣除有限重复的方差偏移。真实梯度偏差为零时，估计可能略为负。分解中保留原值。单精度梯度缓存已按段总长度归一，新增重放先乘回长度再施加位置系数。对稀疏矩阵程序的 480 个坐标汇总核查最大偏离 $6.20\times10^{-7}$。首版下凸包会遗漏低价混合端点，已在模拟检查时修正。修正后的 1,250 个问题逐一与枚举解对照，最大绝对误差 $2.23\times10^{-16}$。[检查日志](../audit/adam_envelope_test.log)
 - 混合仍是离散菜单。相邻整数间的局部曲率能显著放大少量样本时的“等误差节省”。不能把这部分解释成连续批量算法或真机性能保证。16 条属于额外估计器检查，未追加 16 条的正式边际训练候选。

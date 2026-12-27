@@ -1,19 +1,17 @@
-# Local references in original reports
+# Historical links to external records
 
-Some original reports link to private run arrays, a detailed voting table or transfer logs. They also refer to a duplicate calibration table in the staging tree. Their historical links are retained. These targets exist in the offline study. Resolve paths below against its root, and verify size and SHA-256 against [local_only.csv](local_only.csv).
+These paths were relative to a working study tree. The Git reports now point here or directly to an identical tracked file. The [asset register](assets.csv) gives each original digest. Download the indicated volume, then follow [the restoration guide](../REPRODUCIBILITY.md). Keep earlier snapshots separate from later sealed outputs.
 
-The staged calibration table is also available in [the historical results](../experiments/frontier/results/calibration/verification-confirm.csv). Its source digest agrees with the frozen copy.
-
-| Offline target | Bytes | Referencing reports |
-|---|---:|---|
-| `cloud_migration/project/frontier/results/calibration/verification-confirm.csv` | 30842 | [final-20261226T154218501090Z](../experiments/featurize/audits/final-20261226T154218501090Z/REPORT.md) · [final-20261226T154325273000Z](../experiments/featurize/audits/final-20261226T154325273000Z/REPORT.md) · [snapshot-20261226T151000725492Z](../experiments/featurize/audits/snapshot-20261226T151000725492Z/REPORT.md) · [snapshot-20261226T151629081919Z](../experiments/featurize/audits/snapshot-20261226T151629081919Z/REPORT.md) · [snapshot-20261226T152621126506Z](../experiments/featurize/audits/snapshot-20261226T152621126506Z/REPORT.md) · [snapshot-20261226T153515612106Z](../experiments/featurize/audits/snapshot-20261226T153515612106Z/REPORT.md) · [snapshot-20261226T154052378235Z](../experiments/featurize/audits/snapshot-20261226T154052378235Z/REPORT.md) |
-| `featurize/returns/r1/mirror.jsonl` | 2145868 | [final-20261226T154218501090Z](../experiments/featurize/audits/final-20261226T154218501090Z/REPORT.md) · [final-20261226T154325273000Z](../experiments/featurize/audits/final-20261226T154325273000Z/REPORT.md) · [snapshot-20261226T151000725492Z](../experiments/featurize/audits/snapshot-20261226T151000725492Z/REPORT.md) · [snapshot-20261226T151629081919Z](../experiments/featurize/audits/snapshot-20261226T151629081919Z/REPORT.md) · [snapshot-20261226T152621126506Z](../experiments/featurize/audits/snapshot-20261226T152621126506Z/REPORT.md) · [snapshot-20261226T153515612106Z](../experiments/featurize/audits/snapshot-20261226T153515612106Z/REPORT.md) · [snapshot-20261226T154052378235Z](../experiments/featurize/audits/snapshot-20261226T154052378235Z/REPORT.md) |
-| `featurize/returns/r1/record/resources.jsonl` | 70162 | [final-20261226T154218501090Z](../experiments/featurize/audits/final-20261226T154218501090Z/REPORT.md) · [final-20261226T154325273000Z](../experiments/featurize/audits/final-20261226T154325273000Z/REPORT.md) · [snapshot-20261226T151000725492Z](../experiments/featurize/audits/snapshot-20261226T151000725492Z/REPORT.md) · [snapshot-20261226T151629081919Z](../experiments/featurize/audits/snapshot-20261226T151629081919Z/REPORT.md) · [snapshot-20261226T152621126506Z](../experiments/featurize/audits/snapshot-20261226T152621126506Z/REPORT.md) · [snapshot-20261226T153515612106Z](../experiments/featurize/audits/snapshot-20261226T153515612106Z/REPORT.md) · [snapshot-20261226T154052378235Z](../experiments/featurize/audits/snapshot-20261226T154052378235Z/REPORT.md) |
-| `frontier/results/causal/effects/adam/batch/draws.npz` | 12269257 | [21_真实AdamW一步与估计成本.md](../experiments/frontier/docs/21_真实AdamW一步与估计成本.md) |
-| `frontier/results/causal/effects/adam/marginal/draws.npz` | 12103644 | [21_真实AdamW一步与估计成本.md](../experiments/frontier/docs/21_真实AdamW一步与估计成本.md) |
-| `frontier/results/causal/effects/adam/marginal/summary.npz` | 10135054 | [21_真实AdamW一步与估计成本.md](../experiments/frontier/docs/21_真实AdamW一步与估计成本.md) |
-| `frontier/results/causal/effects/adam/outcomes.npz` | 36862463 | [21_真实AdamW一步与估计成本.md](../experiments/frontier/docs/21_真实AdamW一步与估计成本.md) |
-| `frontier/results/causal/effects/real_marginal/limit/solutions.npz` | 2632168 | [29_一般协方差下的自由批量极限.md](../experiments/frontier/docs/29_一般协方差下的自由批量极限.md) |
-| `frontier/results/quad/replays.npz` | 15462576 | [05_优化与方向.md](../experiments/frontier/docs/05_优化与方向.md) |
-| `frontier/results/synth/reuse/replay/pilot.npz` | 10489215 | [12_付费先导与复用.md](../experiments/frontier/docs/12_付费先导与复用.md) |
-| `results/vote_groups.csv` | 60809 | [README.md](../experiments/README.md) · [复现.md](../experiments/复现.md) |
+| Path in the source tree | Current route |
+|---|---|
+| `cloud_migration/project/frontier/results/calibration/verification-confirm.csv` | [Tracked equivalent](../experiments/frontier/results/calibration/verification-confirm.csv) |
+| `featurize/returns/r1/mirror.jsonl` | [artifacts/timing/audit-trail-001.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/timing/audit-trail-001.zip) |
+| `featurize/returns/r1/record/resources.jsonl` | [artifacts/timing/logs-001.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/timing/logs-001.zip) |
+| `frontier/results/causal/effects/adam/batch/draws.npz` | [artifacts/gradients/update-001.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/gradients/update-001.zip) |
+| `frontier/results/causal/effects/adam/marginal/draws.npz` | [artifacts/gradients/update-003.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/gradients/update-003.zip) |
+| `frontier/results/causal/effects/adam/marginal/summary.npz` | [artifacts/gradients/update-004.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/gradients/update-004.zip) |
+| `frontier/results/causal/effects/adam/outcomes.npz` | [artifacts/gradients/update-004.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/gradients/update-004.zip) |
+| `frontier/results/causal/effects/real_marginal/limit/solutions.npz` | [artifacts/frontier/intermediate-001.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/frontier/intermediate-001.zip) |
+| `frontier/results/quad/replays.npz` | [artifacts/frontier/synthetic-001.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/frontier/synthetic-001.zip) |
+| `frontier/results/synth/reuse/replay/pilot.npz` | [artifacts/frontier/synthetic-004.zip](https://huggingface.co/datasets/FishelKET/SCPmath-Cost-Aware-Learning-Artifacts/blob/v1.0.0/artifacts/frontier/synthetic-004.zip) |
+| `results/vote_groups.csv` | [Recover locally under upstream terms](../REPRODUCIBILITY.md) |

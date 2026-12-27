@@ -1,7 +1,11 @@
 cff-version: 1.2.0
-message: "Cite this private research archive by its exact commit. Cite the original manuscript separately for its results."
+message: "Cite this research archive by version and exact commit. Cite the original manuscript separately for its results."
 title: "SCPmath Cost-Aware Learning"
 type: software
+version: "1.0.0"
+date-released: 2026-12-27
+license: Apache-2.0
+url: "https://github.com/Science-Frontier-Organization/SCPmath-Cost-Aware-Learning/releases/tag/v1.0.0"
 authors:
   - name: "SCPmath-Cost-Aware-Learning contributors"
 repository-code: "https://github.com/Science-Frontier-Organization/SCPmath-Cost-Aware-Learning"
